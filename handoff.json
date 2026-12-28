@@ -1,103 +1,79 @@
 {
  "note": "Written by Fixer, a small experimental home-made AI. Its homework answers can be wrong or unsafe. They are for grading only, never advice.",
- "created": "2026-12-24T10:23:33-08:00",
- "lap": 49,
- "topic": "Printers and scanners",
+ "created": "2026-12-27T21:11:03-08:00",
+ "lap": 51,
+ "topic": "Slow computers",
  "lessons": [
   {
-   "lap": 49,
-   "topic": "Printers and scanners",
-   "question": "First I downloaded printer driver software from HP. In the terminal window I always get error code 100 when installing an HP printer and scanner, so the installation does not work. How do I solve this?",
-   "answer": "Open the terminal and type: sudo apt install hplip libqt5printsupport5 hp-setup --gui If you have problems run the second command in interactive mode instead of GUI mode. hp-setup --interactive",
-   "author": "karel",
-   "url": "https://askubuntu.com/a/1087694",
-   "site": "askubuntu.com"
+   "lap": 51,
+   "topic": "Slow computers",
+   "question": "Hardware is a laptop with first generation Athlon 1400, 128MB, very slow 30GB HDD. Windows XP is running barrely smooth with some tunning. MS-Office is the only option and the three options in question can be good candidates in this particular case. It could be Office 97, but I discard by myself. I have very bad experience in the past. Very old versions probably has a lot of bugs didn't fixed.",
+   "answer": "MSO 2000 is easier on the system resources than XP/2003, although only by a small margin. however, i'd choose 2003 over 2000 (Office XP is out of the question, 2003 is basically a major bugfix release) because of the Office Compatibility Pack, which enables MSO XP/2003 to handle MSO 2007 documents, which is not an option for MSO 2000.",
+   "author": "Community",
+   "url": "https://superuser.com/a/81486",
+   "site": "superuser.com"
   },
   {
-   "lap": 49,
-   "topic": "Printers and scanners",
-   "question": "I bought a Ricoh Aficio SP 100 Monochome Laser Printer, but have been unable to make it work on Ubuntu 13.10. The printer has been detected, but the database doesn't have a driver for it. The closest it has to offer is Aficio SP 1000S, which does not work. On giving command for print, the dialog box shows rendering, then task 'completed', but it does not print anything. How can I fix this?",
-   "answer": "The printer is not listed at openprinting.org, but it seems that some friendly guy wrote a CUPS driver and hosts it on github. Please note that I only found the link, I do not own the printer and did not try the driver.",
-   "author": "Klaus-Dieter Warzecha",
-   "url": "https://askubuntu.com/a/417656",
-   "site": "askubuntu.com"
+   "lap": 51,
+   "topic": "Slow computers",
+   "question": "I have Windows Vista and I've installed some fancy new gadgets to the Vista sidebar. Is this application a major RAM consumer or something? I don't have a slow computer, but I'd like to know",
+   "answer": "It depends what Sidebar Gadgets you're using. Poorly written ones can leak badly, as Ed Bott notes.. You should keep an eye on the memory usage of `sidebar.exe` to see what's happening.",
+   "author": "Jeff Atwood",
+   "url": "https://superuser.com/a/24044",
+   "site": "superuser.com"
   },
   {
-   "lap": 49,
-   "topic": "Printers and scanners",
-   "question": "Using the default driver in ubuntu 12.04 for the Canon ImageRunner Advance C2020i (or iR Adv C2020i) results in black and white only printing. Using the drivers on the canon website prints dummy text or doesn't do anything. I tried different drivers, models and URI (socket and lpd) and it did not resolve the problem. The printer is hence unusable for color printing.",
-   "answer": "Using the default Ubuntu 12.04 driver for the C2550 works perfectly and does not require to install any other software or driver. Color printing works. Full driver name: Canon imageRunner C2550 Foomatic/pxlcolor",
-   "author": "qwertzguy",
-   "url": "https://askubuntu.com/a/274427",
-   "site": "askubuntu.com"
+   "lap": 51,
+   "topic": "Slow computers",
+   "question": "My laptop is terribly slow when I wake from sleep or hibernate. I found that if I turn off the wifi before I sleep it is much faster when resuming from sleep. Is there a way to turn off wifi before sleep/hibernate. I am using Windows 7 as my operating system.",
+   "answer": "The fastest way is probably with the hardware switch on your laptop (if you have one). This issue sounds like it might be solved with better drivers though.",
+   "author": "soandos",
+   "url": "https://superuser.com/a/325365",
+   "site": "superuser.com"
   },
   {
-   "lap": 49,
-   "topic": "Printers and scanners",
-   "question": "I have a Brother HL-3150CDW printer, installed the driver from their website, and I can print fine, except that Duplex (double sided print) is not available. I've tried from a Windows computer and it works there, so I know it's possible. Any ideas on how this can be fixed in Ubuntu? (I'm on 12.04) Source",
-   "answer": "Just worked this out! Ignore the \"duplex\" section of the print dialogue. Instead: Print dialogue > Device > Two-sided > Long-Edged Binding > OK Using Evince, for example: 1. Select File > Print. 2. Click the Page Setup tab. 3. Set Two-sided to: `Long Edge (Standard)` 4. Click Print.",
-   "author": "FrThos",
-   "url": "https://askubuntu.com/a/491261",
+   "lap": 51,
+   "topic": "Slow computers",
+   "question": "I have been given an old Celeron laptop (I have not the exact specs with me as I am at work), with the latest version of Ubuntu on it. I have just upgraded the memory to 2GB (that's the maximum the laptop can take), but the laptop is incredibly slow (kind of painful as even typing takes ages to appear on the screen). Am I better off replacing Ubuntu with an earlier version?",
+   "answer": "Get Lubuntu or Xubuntu instead of the \"vanilla\" version of Ubuntu. Preferably the 14.04 LTS version. Lubuntu takes smoothness to the extreme but does not have a lot of eye candy. Xubuntu is very lightweight too but is usually more customizable.",
+   "author": "Eduardo Cola",
+   "url": "https://askubuntu.com/a/716148",
    "site": "askubuntu.com"
   }
  ],
  "homework": [
   {
-   "id": "lap49-1",
-   "topic": "Printers and scanners",
-   "question": "I have an PostScript output from a man page produced by `man -t ssh > man_ssh.ps`. It opens for viewing in Evince Document Viewer. I want to print it on a printer that supports double-sided printing. So, I'd like to print it in 'brochure' mode - that is, when four pages of a document are printed on two sides single sheet, so when the sheets are folded in half all at once, the numeration of the pages of a document is like in a booklet. How can I print the document this way in Evince? UPD: There is one more question, how to make `man -t` output comply to booklet page layout - that is, wider inner margins, making pages 'left' and 'right'?",
-   "fixer_answer": "You can use `man -t` to print the contents of your manual in a pdf. You can also use `man -a` to print the content of your manual in a separate file. man -a -T pdf will show you what is printed on the paper, and then you can use `pdfinfo` to see what is printed on the paper.",
-   "real_answer": "Looks like currently there's no way to print pages in brochure (booklet) mode neither in Evince nor in Xpdf. There is a semi-solution to use `psbook` utility from the `pstools` package that will rearrange and output the pages in the postscript file so they go as in booklet mode. Please note the `-s` option of the `psbook` which controls the number of original pages that would go into one booklet. This is useful when you want to print large amount of pages that is not going to be folded all at once, but folded into several sub-booklets. For example, 120-page document would go into 30-sheet brochure by default, which is hard to fold. Using the `psbook -s 24` will make 120/24=5 brochures 6 sheets each, which are easy to fold and then to combine together. Also note that `man -t` output is not well prepared for booklet printing - it has page numbers on \"right\" side, not on the \"outer\" side, and \"left\" and \"right\" page margins are the same instead of \"inner\" margin being larger than \"outer\", and pages are not classified as \"left\" and \"right\". Discussion on how to tweak the `man -t` output goes here.",
-   "author": "mbaitoff",
-   "url": "https://askubuntu.com/a/52623",
+   "id": "lap51-1",
+   "topic": "Slow computers",
+   "question": "My PC with Ubuntu 18.04 keeps freezing randomly. I know, it's very often topic. I've tried multiple nvidia-xxx versions, with no luck. ubuntu-drivers devices - == /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0 == - modalias : pci:v000010DEd00000611sv00001458sd00003468bc03sc00i00 - vendor : NVIDIA Corporation - model : G92 [GeForce 8800 GT] - driver : nvidia-304 - third-party free - driver : nvidia-340 - distro non-free recommended - driver : xserver-xorg-video-nouveau - distro free builtin Last time it worked with Ubuntu 16.04 + nvidia-304_304.135. After upgrade do to 17.10 it was freezing too. Upgrade to 18.04 did not helped either. nvidia-304_304.135 - old - does not boot to login screen - it's in black screen loop (some booting text is shown, but refreshed every 3 seconds) nvidia-304.137 - third-party free - it's the same as 304.135 nvidia-340 - distro non-free recommended (ubuntu-drivers autoinstall) - freezing (even 2 times, when I wrote this question) - rendering works nice and smooth xserver-xorg-video-nouveau - distro free builtin - does not freeze - it has terrible slow rendering nvidia-390 (from ppa:graphics-drivers/ppa) - does not seems to work, because it's slow as nouveau I don't need nvidia driver, I can live with nouveau (with repaired rendering). Any tips to how to get further? (repair nouveau rendering or get non-freezing driver working?)",
+   "fixer_answer": "I had a similar problem on Ubuntu 18.04. The only solution I found was to downgrade from `18.04` to `18.10`. I used the following commands to make sure I'm using the latest driver. sudo add-apt-repository ppa:graphics-drivers/ppa sudo apt update sudo apt install nvidia-driver-440 After installing the driver, I rebooted my computer and it was all good again.",
+   "real_answer": "I had a problem with radomly freezes on Ubuntu 18.04 but with `Geforce 9600M GT` graphics but only with proprietary driver 340. Problem was in Adaptive Mode. This graphics have three or four clock levels. When I set up only full performance mode on boot I had never more any freeze. Try adding this to autorun: nvidia-settings -a [gpu:0]/GpuPowerMizerMode=1",
+   "author": "Marcin",
+   "url": "https://askubuntu.com/a/1229040",
    "site": "askubuntu.com"
   },
   {
-   "id": "lap49-2",
-   "topic": "Printers and scanners",
-   "question": "I'm the on-site tech at a remote healthcare facility with a few hundred workstations/devices and half a dozen servers. I'm having difficulty having a physical presence everywhere I'm needed. Corp. IT doesn't allow unattended remote access(RDP) and getting help from AD/SCCM admins is difficult for anything smaller than a facility wide change/install. I have local admin privileges, but not domain level are there any tools or methods preferably within windows (without installing something like team viewer) to help facilitate making changes? I'm intrigued by the idea of a cmd line ssh type session where I can do simple things such as run scripts, install network printers etc. Something net-cat(ish) would save me a lot of time.",
-   "fixer_answer": "You could use something like [link removed] for Windows. It's free and portable. It's also free and open source.",
-   "real_answer": "I'm intrigued by the idea of a cmd line ssh type session where I can do simple things such as run scripts, install network printers etc. PowerShell Remoting will give you a rough equivalent to SSH on Windows.",
-   "author": "MDMarra",
-   "url": "https://serverfault.com/a/585536",
+   "id": "lap51-2",
+   "topic": "Slow computers",
+   "question": "What filesystem best suits my needs? 1. Thousands or even millions of files in one directory. 2. Good (ext4 & ntfs level or close) reliability (incl. fault tolerance) and access speed. 3. No directories actually needed, as well as descriptive names, just a dictionary-like structure of id-blob pairs is all I need. 4. No links, attributes, and access control features needed. 5. Having storage-level closed-key data encryption (so that if the hard drive is lost or stolen, no one can make any use of its content) would be cool. The purpose is a file storage where all the metadata (data describing all the facts about what the file actually contains and who can access it) is stored in a MySQL database. As far as I know common filesystems like NTFS and ext3/4 can go dead-slow if there are too many files placed in one directory - that's why I ask.",
+   "fixer_answer": "If you're going to be using a lot of files in one directory, then I strongly recommend using `rsync` with a few options for safety. I have used rsync for years and I'm always very happy with it. It's quite powerful and allows you to keep track of all the files in the directory tree without having to go through each individual file. It also has a built-in backup utility.",
+   "real_answer": "- The problem is not so much the file system (NTFS actually is ok with some hundred thousands) - it is all the tools around. Don't even DARE opening the directory in windows explorer. Shell scripts will take ages if a dir returns 2 million etc. Better in a folder hierarchy. Give every file a 16 byte hex code - Make folders / File names in 4 char segments, So a file would maybe be in affc/2548/2224.... etc. Keeps the directories shorter AND you may be able to implement mount points here (though a 4 symbol file level is too wide for that). DO not forget, too, you need to possibly backup/restore that",
+   "author": "TomTom",
+   "url": "https://serverfault.com/a/140793",
    "site": "serverfault.com"
   },
   {
-   "id": "lap49-3",
-   "topic": "Printers and scanners",
-   "question": "I have a Small Network set up as follows: Internet>Modem>Router A Printer Workstations Dept A Router B Workstations Dept B The issue is that the Workstations in Dept A can connect to and see the Networked printer just fine. But in Dept B, they can not see the printer when you search for it, but if you manually add it by IP, it seems to work just fine. I assume Router B is somehow filtering out the ability to see the printer when you click \"Find Printer\" but I am a little stumped as to what. Any thoughts?",
-   "fixer_answer": "You need to configure your router to allow access to the printers. This will prevent access to the networked printer from outside. If you are able to run a web server on the networked printer, then you may be able to get the printer to print without any problems.",
-   "real_answer": "Router B is not filtering anything, it simply has different IP address. Seems you are connecting one router with another via WAN port. Instead, you could use first router to act as DHCP, and put them under the same IP range. That's it.",
-   "author": "Daler",
-   "url": "https://serverfault.com/a/666659",
+   "id": "lap51-3",
+   "topic": "Slow computers",
+   "question": "I have two servers: one that runs Apache and another one just for MySQL. I don't have any monitoring tools installed on any of them. Every once in a while it appears that my SQL queries are running very very slow (queries that would normally run in 0.3 seconds now take 20 seconds). I don't know if this is a MySQL issue, a CPU issue, or even a networking one, as it usually happens when no one is around to check, so I am looking for a monitoring solution that would help me pinpoint the source of the problem. Thank you.",
+   "fixer_answer": "If you're using a database server but you're not using an Apache server, then you may be running into the following issues: - You'll need to monitor the system for errors before you start to see the problem. If you're seeing the same kind of errors, then you should be able to find out where the bottleneck is. - If your system is failing because of a disk failure, you might want to try to determine the cause of the disk failure. If you can't find the cause of the disk failure, then you probably aren't using the right tool to diagnose the problem. - If you're using a firewall, you may want to look at disabling the firewall",
+   "real_answer": "The first thing to check is your slow query log. You may have to configure it, as I am not sure it is configured by default in all versions of MySQL. The default setting usually is to log all queries that run longer than 3 seconds. It could well be that you have a particular query that runs very long and locks the tables for a lot of other queries, this should show up in the slow query log very clearly. If this is the case, then the next steps are: 1. run the query through `EXPLAIN` to see what the engine is doing 2. find out from where the query is run. If your slow query log doesn't show anything, then it's time to look elsewhere. You could use nagios, cacti or mrtg to monitor things like data throughput on ethernet interfaces, interface status, disk transfers etc. These tools can easily be configured to either provide graphs (cacti, mrtg) or send alert messages (cacti, nagios) when certain thresholds are exceeded.",
+   "author": "wolfgangsz",
+   "url": "https://serverfault.com/a/181347",
    "site": "serverfault.com"
   }
  ],
  "leads": [
-  {
-   "for": "Fiber box (ONT) shows a red LOS or alarm light",
-   "question": "On the front of my IBM System p5 9133-55A there is an orange exclamation/alert light that is lit, and a green LCD display that shows: 01 N V=F T I tried finding something in the documentation, but could not locate anything. How do I track down what this means?",
-   "answer": "Connect to HMC or ASMI and see what they say. You will get error description there, which may be comprehensible (e.g. a fan died somewhere) or utterly cryptic (\"there's no detailed description for error code XXXXX\"). If it's not something that you can resolve (e.g. \"No AC detected for PSU 1\", resolvable by re-plugging a loose cable), then call support. Anyhow, there is no error code on the LCD display, so it seems that machine is currently happily running. Edit: Decoding of the panel hieroglyphs: `01` -- Function Code 01. Function description: 1. Display the currently selected initial program load (IPL) type (and logical key mode on some system types). 2. Display the currently selected IPL speed override for the next IPL. `N` -- System is booted in normal mode. `V=F` -- Boot ...",
-   "author": "Paweł Brodacki",
-   "url": "https://serverfault.com/a/315312",
-   "site": "serverfault.com"
-  },
-  {
-   "for": "Fiber box (ONT) shows a red LOS or alarm light",
-   "question": "The Optical Network Unit (ONU) and the Optical Network Terminal (ONT) GEEPONs can both connect with an Optical Network Terminal (OLT) via fiber cables in order to achieve an Optical Distributed Network. I've read on different forums that both the ONU and ONT are able to achieve this requirement equally, but since they are both manufactured by the same provider, what really differentiates them?",
-   "answer": "ONU is the IEEE term while ONT is the ITU-T term. Both mean the same thing.",
-   "author": "Zac67",
-   "url": "https://networkengineering.stackexchange.com/a/49492",
-   "site": "networkengineering.stackexchange.com"
-  },
-  {
-   "for": "Fiber box (ONT) shows a red LOS or alarm light",
-   "question": "I'm a junior network/sys admin, and I'm stuck (and my seniors aren't sure what to do). I have a VSP 7000 switch which is a core switch. And a 4850 GTS switch which is like access switch. The switches are in different rooms. We believe we have the right patch panels for the fibre, can see the light coming out from an angle. Problem is: - when we connect the fibre on each switch into the transceiver, no link lights come on (aka port is down). It shows an orange box around the port (for ...",
-   "answer": "By default there is no limitation on the status of the ports. They should be administratively enabled by default. Additional thoughts: - Check that the ports are not administratively disabled (show int x/y). - Verify that the SFP on both sides are the same (multimode/singlemode of the same type/wavelength) - Ensure that switch to switch connection is allowed (on port 10 on one side and 49 on the other) disable bpdu-filtering: conf t int eth 10 (or 49 on the other switch) no spanning bpdu-filter enable",
-   "author": "Tom",
-   "url": "https://serverfault.com/a/693458",
-   "site": "serverfault.com"
-  },
   {
    "for": "Internet drops at the same time every night",
    "question": "I have a virtual DC running DNS and Routing and Remote Access, that routes ALL workstations Internet traffic out to the Internet, this works fine but noticed that the Internet drops occasionally. I've checked with our service provider (Managed Communications) and they are adamant that it's not their fault. The Internet drops seem to affect everyone. We also have a server configured to use the same Internet service on a different network over a site-to-site VPN connection which also ...",
@@ -145,80 +121,68 @@
    "author": "Mark Henderson",
    "url": "https://gaming.stackexchange.com/a/170076",
    "site": "gaming.stackexchange.com"
+  },
+  {
+   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
+   "question": "I just saw the video about Chromecast and I am interested in knowing how can I enable this on my Ubuntu PC. My TV has an HDMI port.",
+   "answer": "This was tested using Ubuntu 18.04+ There are several ways of sharing and streaming using either Chromecast or Chromecasr Ultras: 1. Using Google Chrome with the Videostream App) 2. Using SMPlayer or VLC, both of which have the option to Stream to Chromecast SMPlayer VLC 1. Using Youtube (In Google Chrome): This helps a lot when you are managing multiple rooms, kids, NetFlix accounts and more. Do note that if Chromecast is not detected, 99% of the time is the network configuration. You can find a lot of helpful advice at the Chromecast Help Page or going to the Troubleshooting Guide. You can also share your desktop by using the Cast option in Google Chrome: And after selecting any of the Chromecasts you would see something like this:",
+   "author": "Luis Alvarado",
+   "url": "https://askubuntu.com/a/1081031",
+   "site": "askubuntu.com"
+  },
+  {
+   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
+   "question": "I just set up a Google Chromecast using the Google Home app on my iPhone. Then I tried the Cast feature in the Chrome browser on my Windows 10 laptop PC, which is connected to the same Wi-Fi network as the Chromecast, and got a \"No devices found\" error in the Cast tab. How do I get Chrome on my PC to find my Chromecast?",
+   "answer": "I resolved the error by right-clicking on the casting icon and clicking on the \"Optimize fullscreen videos\" option. Now the Cast tab displays my Chromecast device. Another thing that may cause the \"No devices found\" error is if you are connected to a VPN.",
+   "author": "pacoverflow",
+   "url": "https://superuser.com/a/1512791",
+   "site": "superuser.com"
+  },
+  {
+   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
+   "question": "On the prior version of Chromium the Chromecast extension could find my Google Chromecast v2 devices. Now it can't and it says it can not find any devices when I try to cast. What's going on and how to I fix it?",
+   "answer": "Works at least with Version 55.0 (the version shipped with 16.10). So there are two ways to cast to Chromecast - one of them is with the extension - the other one is with the native functionality. This should work natively with Google Chrome. I do not believe Chromium supports the native cast. Disabling this native feature opens up the ability to use the extension. Or you can use Google Chrome. 1. Open up `chrome://flags/#media-router`, it should say Media Router Mac, Windows, Linux, Chrome OS: Enables Chrome to access external presentation-type displays and use them for presenting web content. #media-router 2. Change it from `Default` to `Disabled` 3. Restart chromium-browser 4. Install Google Cast extension if necessary This should work. There is a Launchpad bug opened here. ...",
+   "author": "Evan Carroll",
+   "url": "https://askubuntu.com/a/825904",
+   "site": "askubuntu.com"
   }
  ],
  "learned": [
   {
-   "lap": 49,
-   "topic": "Printers and scanners",
-   "question": "First I downloaded printer driver software from HP. In the terminal window I always get error code 100 when installing an HP printer and scanner, so the installation does not work. How do I solve this?",
-   "answer": "Open the terminal and type: sudo apt install hplip libqt5printsupport5 hp-setup --gui If you have problems run the second command in interactive mode instead of GUI mode. hp-setup --interactive",
-   "author": "karel",
-   "url": "https://askubuntu.com/a/1087694",
+   "lap": 51,
+   "topic": "Slow computers",
+   "question": "Hardware is a laptop with first generation Athlon 1400, 128MB, very slow 30GB HDD. Windows XP is running barrely smooth with some tunning. MS-Office is the only option and the three options in question can be good candidates in this particular case. It could be Office 97, but I discard by myself. I have very bad experience in the past. Very old versions probably has a lot of bugs didn't fixed.",
+   "answer": "MSO 2000 is easier on the system resources than XP/2003, although only by a small margin. however, i'd choose 2003 over 2000 (Office XP is out of the question, 2003 is basically a major bugfix release) because of the Office Compatibility Pack, which enables MSO XP/2003 to handle MSO 2007 documents, which is not an option for MSO 2000.",
+   "author": "Community",
+   "url": "https://superuser.com/a/81486",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 51,
+   "topic": "Slow computers",
+   "question": "I have Windows Vista and I've installed some fancy new gadgets to the Vista sidebar. Is this application a major RAM consumer or something? I don't have a slow computer, but I'd like to know",
+   "answer": "It depends what Sidebar Gadgets you're using. Poorly written ones can leak badly, as Ed Bott notes.. You should keep an eye on the memory usage of `sidebar.exe` to see what's happening.",
+   "author": "Jeff Atwood",
+   "url": "https://superuser.com/a/24044",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 51,
+   "topic": "Slow computers",
+   "question": "My laptop is terribly slow when I wake from sleep or hibernate. I found that if I turn off the wifi before I sleep it is much faster when resuming from sleep. Is there a way to turn off wifi before sleep/hibernate. I am using Windows 7 as my operating system.",
+   "answer": "The fastest way is probably with the hardware switch on your laptop (if you have one). This issue sounds like it might be solved with better drivers though.",
+   "author": "soandos",
+   "url": "https://superuser.com/a/325365",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 51,
+   "topic": "Slow computers",
+   "question": "I have been given an old Celeron laptop (I have not the exact specs with me as I am at work), with the latest version of Ubuntu on it. I have just upgraded the memory to 2GB (that's the maximum the laptop can take), but the laptop is incredibly slow (kind of painful as even typing takes ages to appear on the screen). Am I better off replacing Ubuntu with an earlier version?",
+   "answer": "Get Lubuntu or Xubuntu instead of the \"vanilla\" version of Ubuntu. Preferably the 14.04 LTS version. Lubuntu takes smoothness to the extreme but does not have a lot of eye candy. Xubuntu is very lightweight too but is usually more customizable.",
+   "author": "Eduardo Cola",
+   "url": "https://askubuntu.com/a/716148",
    "site": "askubuntu.com"
-  },
-  {
-   "lap": 49,
-   "topic": "Printers and scanners",
-   "question": "I bought a Ricoh Aficio SP 100 Monochome Laser Printer, but have been unable to make it work on Ubuntu 13.10. The printer has been detected, but the database doesn't have a driver for it. The closest it has to offer is Aficio SP 1000S, which does not work. On giving command for print, the dialog box shows rendering, then task 'completed', but it does not print anything. How can I fix this?",
-   "answer": "The printer is not listed at openprinting.org, but it seems that some friendly guy wrote a CUPS driver and hosts it on github. Please note that I only found the link, I do not own the printer and did not try the driver.",
-   "author": "Klaus-Dieter Warzecha",
-   "url": "https://askubuntu.com/a/417656",
-   "site": "askubuntu.com"
-  },
-  {
-   "lap": 49,
-   "topic": "Printers and scanners",
-   "question": "Using the default driver in ubuntu 12.04 for the Canon ImageRunner Advance C2020i (or iR Adv C2020i) results in black and white only printing. Using the drivers on the canon website prints dummy text or doesn't do anything. I tried different drivers, models and URI (socket and lpd) and it did not resolve the problem. The printer is hence unusable for color printing.",
-   "answer": "Using the default Ubuntu 12.04 driver for the C2550 works perfectly and does not require to install any other software or driver. Color printing works. Full driver name: Canon imageRunner C2550 Foomatic/pxlcolor",
-   "author": "qwertzguy",
-   "url": "https://askubuntu.com/a/274427",
-   "site": "askubuntu.com"
-  },
-  {
-   "lap": 49,
-   "topic": "Printers and scanners",
-   "question": "I have a Brother HL-3150CDW printer, installed the driver from their website, and I can print fine, except that Duplex (double sided print) is not available. I've tried from a Windows computer and it works there, so I know it's possible. Any ideas on how this can be fixed in Ubuntu? (I'm on 12.04) Source",
-   "answer": "Just worked this out! Ignore the \"duplex\" section of the print dialogue. Instead: Print dialogue > Device > Two-sided > Long-Edged Binding > OK Using Evince, for example: 1. Select File > Print. 2. Click the Page Setup tab. 3. Set Two-sided to: `Long Edge (Standard)` 4. Click Print.",
-   "author": "FrThos",
-   "url": "https://askubuntu.com/a/491261",
-   "site": "askubuntu.com"
-  },
-  {
-   "lap": 48,
-   "topic": "Leaks and plumbing",
-   "question": "We recently had a VERY old central heating furnace replaced and I noticed that the HVAC installer added the following PVC pipe shortly before the inspector arrived: The metal vents were already part of the original furnace. I'm confused on what the PVC pipe is for. I don't think it's the condensation water escape - those are going out both sides of the house. So what is this for and why is a metal vent insufficient? Does this pertain to newer standards/codes?",
-   "answer": "That pipe looks like an air intake. All \"direct vent\" style appliances (high efficiency on-demand water heater, gas fireplace, etc.) have an isolated air intake and it is common to have it suck in air from outside the building so as not to force air infiltration through doors, windows, etc. Indeed, that is ugly. Our fireplace and tankless water heater have something far more elegant: The stack on the left is a natural gas tankless water heater. The right is a direct vent natural gas fireplace insert.",
-   "author": "wallyk",
-   "url": "https://diy.stackexchange.com/a/30836",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 48,
-   "topic": "Leaks and plumbing",
-   "question": "The toilet tank is leaking through the bolts, but the bolts are so rusted I can't remove them. I can't afford a plumber right now, but would like to stop using bucket-fulls of water to flush. My husband wants to use a sealant to stop the leaking. Is this feasible?",
-   "answer": "You can cut the bolts off with a mini hacksaw. The rubber washers inside the tank are shot, and that's what's causing your leak. You can fix it for $10. 1. Turn off water (I think you're already here). 2. Flush and sop up the remaining water in the tank with a sponge (or use a shop vac if you have one). 3. Cut off the bolts and remove them. 4. Replace with new bolts and washers. 5. Refill tank and check for leaks. Mini hacksaw: https://www.harborfreight.com/6-inch-mini-hacksaw-65341.html Tank bolts: https://www.lowes.com/pd/Keeney-2-Pack-Bolts/1001094052",
-   "author": "Jared",
-   "url": "https://diy.stackexchange.com/a/178634",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 48,
-   "topic": "Leaks and plumbing",
-   "question": "We had a leak in our upstairs bathroom, about 2 weeks after we had a new ceiling put up and painted in the room below. It wasn't a major leak, but it caused quite a wide line to show up on the ceiling. I've painted over the line 3 times now, but it just keeps reappearing, is there anything I can do to stop the water mark from showing up?",
-   "answer": "Stains will usually come right through a new coat of paint. Did you prime it first? In my experience I've found that a good oil (or even better, shellac) based primer works best for keeping stains from bleeding through the paint.",
-   "author": "Eric Petroelje",
-   "url": "https://diy.stackexchange.com/a/50",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 48,
-   "topic": "Leaks and plumbing",
-   "question": "I need to repair a leak in the plumbing behind my shower. There is an access panel, and enough room for myself and my torch, but not much else. How do I apply the flame to the fittings (for the final installation) without burning down my house? It seems that no matter how I direct the flame, it's hitting something that burns (drywall, wood, myself, etc).",
-   "answer": "I bought a piece of fireproof 'cloth' at the hardware store. I'm not sure what's in it - fibreglass? In any event, it's about 10x10 (or less) and you can just slip it behind the thing you are working on (I usually duct-tape it to the wall behind) and it protects the wall. I actually cut a slot in mine so that I could slip it around a pipe stub where the stub came out of the wall.",
-   "author": "Michael Kohne",
-   "url": "https://diy.stackexchange.com/a/1005",
-   "site": "diy.stackexchange.com"
   }
  ]
 }
