@@ -1,27 +1,9 @@
 {
  "note": "Written by Fixer, a small experimental home-made AI. Its homework answers can be wrong or unsafe. They are for grading only, never advice.",
- "created": "2026-12-28T20:01:30-08:00",
- "lap": 55,
- "topic": "Phones and tablets",
+ "created": "2026-12-29T17:30:23-08:00",
+ "lap": 56,
+ "topic": "Appliances",
  "lessons": [
-  {
-   "lap": 51,
-   "topic": "Slow computers",
-   "question": "Hardware is a laptop with first generation Athlon 1400, 128MB, very slow 30GB HDD. Windows XP is running barrely smooth with some tunning. MS-Office is the only option and the three options in question can be good candidates in this particular case. It could be Office 97, but I discard by myself. I have very bad experience in the past. Very old versions probably has a lot of bugs didn't fixed.",
-   "answer": "MSO 2000 is easier on the system resources than XP/2003, although only by a small margin. however, i'd choose 2003 over 2000 (Office XP is out of the question, 2003 is basically a major bugfix release) because of the Office Compatibility Pack, which enables MSO XP/2003 to handle MSO 2007 documents, which is not an option for MSO 2000.",
-   "author": "Community",
-   "url": "https://superuser.com/a/81486",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 51,
-   "topic": "Slow computers",
-   "question": "I have Windows Vista and I've installed some fancy new gadgets to the Vista sidebar. Is this application a major RAM consumer or something? I don't have a slow computer, but I'd like to know",
-   "answer": "It depends what Sidebar Gadgets you're using. Poorly written ones can leak badly, as Ed Bott notes.. You should keep an eye on the memory usage of `sidebar.exe` to see what's happening.",
-   "author": "Jeff Atwood",
-   "url": "https://superuser.com/a/24044",
-   "site": "superuser.com"
-  },
   {
    "lap": 55,
    "topic": "Phones and tablets",
@@ -39,38 +21,56 @@
    "author": "WinEunuuchs2Unix",
    "url": "https://askubuntu.com/a/1158217",
    "site": "askubuntu.com"
+  },
+  {
+   "lap": 55,
+   "topic": "Phones and tablets",
+   "question": "My Samsung Galaxy S6 with Android 6.0.1 always dims the screen when hitting 5% remaining battery. This is very bad in bright sunlight because the screen gets so dark that it's impossible to use the phone and pure guesswork to brighten it again. This “feature“ seems to override both auto and manual brightness setting. It also happens irrespective of power saving mode on/off. How can I stop it from doing this?",
+   "answer": "That feature is built into the kernel. You would need an unlocked boot loader and a custom recovery. Then you could flash a different kernel or custom rom to achieve this.",
+   "author": "4in6",
+   "url": "https://android.stackexchange.com/a/234607",
+   "site": "android.stackexchange.com"
+  },
+  {
+   "lap": 54,
+   "topic": "Printers and scanners",
+   "question": "I recently got a Canon PIXMA MG6320 printer and I love it, but I can't seem to get it to print on Ubuntu 12.10. I went through the standard setup, and it connected fine, until time came to print. I looked online for drivers, but there were none for Ubuntu or Linux in general. Thanks in advance, Rain",
+   "answer": "This site is from Canon Australia and it has both scan and print drivers for Canon MG6300 series printers. For Ubuntu choose the Debian drivers. MG6360 printer driver download page - Australia MG6340 printer driver download page - UK It has been my experience that Canon USA doesn't support Linux, but often you can find suitable Linux drivers at other Canon locations.",
+   "author": "explorer716",
+   "url": "https://askubuntu.com/a/259725",
+   "site": "askubuntu.com"
   }
  ],
  "homework": [
   {
-   "id": "lap55-1",
-   "topic": "Phones and tablets",
-   "question": "I run Linux (Ubuntu 12.04), and I have a Galaxy Nexus running Android 4.0.4. (Purchased in December 2011.) When I plug the phone in to the PC via USB there is no detection whatsoever. Tailing /var/log/syslog when plugging or unplugging the phone there is ZERO activity in the logs. The phone however will charge. Plugging the phone into a Windows 7 machine, same deal. Phone charges off USB but Windows never prompts to say the device has been detected. Also same on MAC. Using the same micro USB cable, and an HTC One X. Linux, Windows and Mac all detect the HTC phone AND the phone charges. I have been to `Settings -> Storage` and changed the phone from PTP to MTP, still no change. From memory this is the first time I have ever wanted to plug the phone into the PC. So it may have never worked. Is there something I am missing (like a setting or something?) or can I assume that the phone is faulty?",
-   "fixer_answer": "If you are using a Nokia N900 phone you may need to disable USB debugging on your computer. You can do this by going to Settings > General > USB debugging, then uncheck the box next to \"USB debugging\" and click OK.",
-   "real_answer": "It turned out it was a faulty USB port on the phone. I have since purchased a new phone and everything works as expected on the new one.",
-   "author": "thepearson",
-   "url": "https://android.stackexchange.com/a/46706",
-   "site": "android.stackexchange.com"
+   "id": "lap56-1",
+   "topic": "Appliances",
+   "question": "On a Fisher & Paykel Aerocare dryer #DE7027J1US0: our dryer gets into an error state where Code \"151\" is displayed on the control panel, and the drum motor turns when the door is closed. The drum stops spinning when the door is open, but the drum turns ON again as soon as the door is closed (even when the dryer is not \"on\".) Local appliance company has quoted $300 for a new circuit-board and $200 for a service call. Is there a fix that costs less than $500?",
+   "fixer_answer": "It's a problem with the dryer that is causing the drum to stop spinning. I would start by replacing the dryer, and see if it starts working again. If it doesn't, then you need to replace the circuit board. If it does, then you need to replace the drum. If it still doesn't work, then you're probably on your own.",
+   "real_answer": "The same problem appears to affect both DE7027J1 and DE7027G1 models. In my case, my dryer already had the main circuit-board replaced ($200) and the same problem happened after a few years, on the new circuit-board. According to online postings, the problem is caused by a stuck relay on the main circuit board -- a $3 part. You may not even need to replace the $3 part. You also don't need to replace the $200-300 circuit board. A relay is a mechanical switch. Temporary Fix 1. Pull the dryer away from the wall. Unplug the dryer. 2. Open the control panel using two screws at the rear. 3. Set the control panel upside down on top of the dryer. There should be a yellow slip of paper taped to the inside of the panel. This has some service information for the repair technician, including troubleshooting tips, the error code and an electrical wiring diagram. According to this piece of paper, Code 151 is DRUM FAILURE. We already knew that. 1. Look at the control board, surrounded by white plastic box and attached to the dryer with two screws. Take a photo of the wire harnesses with your camera phone. 2. Carefully remove all the wiring harnesses from the control board. Most of the wiring plugs use rocker-style \"latches\" and need to be pinched in order to remove. 3. Remove the two screws holding down the control board & cover. Set aside (these should be shorter than the first screws, keep ...",
+   "author": "whiskeychief",
+   "url": "https://diy.stackexchange.com/a/238275",
+   "site": "diy.stackexchange.com"
   },
   {
-   "id": "lap55-2",
-   "topic": "Phones and tablets",
-   "question": "Is it possible to sync only some folders of Dropbox? I have 5GB+ files on Dropbox cloud, but only want a few folders to be synced to my Galaxy Tab 7.7.",
-   "fixer_answer": "If you are using Android 10, you can use the adb shell command in adb shell. 1. `adb shell ls /data/local/` 2. `adb shell ls /data/local/ -R` 3. `cd /data/local/` 4. `adb shell ls /data/local/ -R` 5. `cd /data/local/home/` 6. `adb shell ls -R /data/local/ -R` 7. `cd /data/local/share/` 8. `adb shell ls -R /data/local/ -R`",
-   "real_answer": "Yes there's a way. It's called Foldersync. It allows you to set up folder pairs to sync and the full version even allows you to sync on changes. It also supports several other cloud services.",
-   "author": "R R",
-   "url": "https://android.stackexchange.com/a/26729",
-   "site": "android.stackexchange.com"
+   "id": "lap56-2",
+   "topic": "Appliances",
+   "question": "For the second time in a month, I found that my washing machine had flooded the kitchen floor (and part of the basement via the hole for the water line to the fridge). The first time, I only noticed it at the end of the wash. This time, I know it happened during the spin cycle because I had just been in the kitchen a few minutes earlier and hadn't seen anything out of the ordinary. The washer is a Maytag LAT9706AAE and is at least eight years old (I bought it with the house) but has been reliable until this. The load size was set between medium and large (it's on a continuous slider); Extra Rinse (which uses more water in the rinse cycle) was turned off and Extra Spin (which causes it to spin for longer) was turned on. Why would it leak only during the spin cycle? Is this something I could repair easily, or is it time for a new washer?",
+   "fixer_answer": "It sounds like you have a drain line that is not properly connected to the washer. If this is the case, you need to get a new drain line from your washer manufacturer. You can also look up the washer manufacturer's website for their instructions on how to do this.",
+   "real_answer": "You have a crack somewhere in the drainage system. The most likely reason that it's leaking on the spin cycle is the vibration caused by the spin cycle is opening the crack to let the leaking occur.",
+   "author": "Cody C",
+   "url": "https://diy.stackexchange.com/a/9150",
+   "site": "diy.stackexchange.com"
   },
   {
-   "id": "lap55-3",
-   "topic": "Phones and tablets",
-   "question": "It takes a few minutes to shut down and restart the phone, it would sometimes be handy to be able to swap batteries without shutting down (i.e. swap in a fully charged battery before going out). Will the phone operate without a battery while connected to a wall charger? Is it safe to swap the battery without shutting down?",
-   "fixer_answer": "If you are using an iPhone, you can turn off the power if you don't need it. You can also change the charger from a USB to a battery, but this is not recommended as it will cause a problem. If you have a Mac, you can use the Apple Wireless Charger app to charge your phone. This is a paid app that allows you to swap the charging cord between the charger and the device.",
-   "real_answer": "I just tried this on two phones, a Samsung Galaxy 551 and a Samsung Galaxy S. It doesn't work. The phones typically just shut off. However, one time the Galaxy S didn't shut off right away but I wasn't able to put the battery back in before it shut off. My Google Nexus S is made so that you can't even take the back cover off without unplugging it. I suspect that this is simply not a supported feature in most phones and that you're not likely to find that it works anywhere. Not to mention the fact that power-loss may damage components or corrupt data. This is one reason why the phone monitors the battery life and shuts down if there isn't enough battery power.",
-   "author": "Mr. Shiny and New 安宇",
-   "url": "https://android.stackexchange.com/a/23979",
-   "site": "android.stackexchange.com"
+   "id": "lap56-3",
+   "topic": "Appliances",
+   "question": "I have what I think is a standard plumbing set up in my kitchen, with the laundry machine and dishwasher drains merging with the sink evacuation drain. There have been instances of water backing up. To prevent flooding of the kitchen I'm looking to fit the drain with a backwater valve. The specifications on the drain are: Tubular F 409 PP 1 1/2 tubular. Does there exist such backwater valves for this specification? UPDATE #1: Water is backing up due to a common drain problem. When that happens, it doesn't get fixed immediately. In the interim, one needs a fix UPDATE #2: I just spoke with a plumber who said it's trivial to install a check valve.",
+   "fixer_answer": "It's not like they have a \"backflow\" valve, which could be installed. They're not designed to handle back flow, but they can't handle back flow. For the bathtub, you'd need a \"backflow\" valve. That would be an \"inverse\" design, where the drain line would be connected to the main sink, and then the tub would be connected to the tub. The fact that the home was built in 2006 for your local building inspector suggests that the backflow valve is a \"backflow\" valve. They're designed for a common situation, and they can't handle back flow. So, if",
+   "real_answer": "I have what I think is a standard plumbing set up It appears that you have the dishwasher drain hose plumbed directly to the disposal instead of to an air gap. ALSO you have a washing machine plumbed to a tail piece with a dishwasher stub, Both are not \"standard\". (In the USA) Washing machines pump water at a significant rate and may be overwhelming your 1 1/2\" sink plumbing, 2\" is code for washing machine drains. Adding a check valve is not the correct solution. The first step it to plumb it properly and then if you still have the issue diagnose the problem.",
+   "author": "Alaska Man",
+   "url": "https://diy.stackexchange.com/a/219586",
+   "site": "diy.stackexchange.com"
   }
  ],
  "leads": [
@@ -100,19 +100,19 @@
   },
   {
    "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
-   "question": "I just set up a Google Chromecast using the Google Home app on my iPhone. Then I tried the Cast feature in the Chrome browser on my Windows 10 laptop PC, which is connected to the same Wi-Fi network as the Chromecast, and got a \"No devices found\" error in the Cast tab. How do I get Chrome on my PC to find my Chromecast?",
-   "answer": "I resolved the error by right-clicking on the casting icon and clicking on the \"Optimize fullscreen videos\" option. Now the Cast tab displays my Chromecast device. Another thing that may cause the \"No devices found\" error is if you are connected to a VPN.",
-   "author": "pacoverflow",
-   "url": "https://superuser.com/a/1512791",
-   "site": "superuser.com"
-  },
-  {
-   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
    "question": "I just saw the video about Chromecast and I am interested in knowing how can I enable this on my Ubuntu PC. My TV has an HDMI port.",
    "answer": "This was tested using Ubuntu 18.04+ There are several ways of sharing and streaming using either Chromecast or Chromecasr Ultras: 1. Using Google Chrome with the Videostream App) 2. Using SMPlayer or VLC, both of which have the option to Stream to Chromecast SMPlayer VLC 1. Using Youtube (In Google Chrome): This helps a lot when you are managing multiple rooms, kids, NetFlix accounts and more. Do note that if Chromecast is not detected, 99% of the time is the network configuration. You can find a lot of helpful advice at the Chromecast Help Page or going to the Troubleshooting Guide. You can also share your desktop by using the Cast option in Google Chrome: And after selecting any of the Chromecasts you would see something like this:",
    "author": "Luis Alvarado",
    "url": "https://askubuntu.com/a/1081031",
    "site": "askubuntu.com"
+  },
+  {
+   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
+   "question": "I just set up a Google Chromecast using the Google Home app on my iPhone. Then I tried the Cast feature in the Chrome browser on my Windows 10 laptop PC, which is connected to the same Wi-Fi network as the Chromecast, and got a \"No devices found\" error in the Cast tab. How do I get Chrome on my PC to find my Chromecast?",
+   "answer": "I resolved the error by right-clicking on the casting icon and clicking on the \"Optimize fullscreen videos\" option. Now the Cast tab displays my Chromecast device. Another thing that may cause the \"No devices found\" error is if you are connected to a VPN.",
+   "author": "pacoverflow",
+   "url": "https://superuser.com/a/1512791",
+   "site": "superuser.com"
   },
   {
    "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
@@ -148,6 +148,42 @@
   }
  ],
  "learned": [
+  {
+   "lap": 56,
+   "topic": "Appliances",
+   "question": "My refrigerator just today started periodically humming for about 10-15 seconds every 20 minutes or so (something low, 1kHz or lower, I'd wager, though I don't have an amazing ear), followed by a quiet pop. It has never done this before. Where should I start looking, and what can I do to diagnose this? The refrigerator is a Kenmore Coldspot (59592990). And no, the icemaker is not on. The noise appears to be coming from the rear of the fridge.",
+   "answer": "Our makes a weird noise when we have too much food in the freezer and it cannot circulate the air, causing the fan to run harder than normal. It also could be that the noise is a fan that needs to be cleaned out. There may be dust in it that has built up over the years. Pulling the fridge out and inspecting it would be the first thing to do.",
+   "author": "mohlsen",
+   "url": "https://diy.stackexchange.com/a/3227",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 56,
+   "topic": "Appliances",
+   "question": "My oven had mice in it and made a nest. So I took all the insulation out of it too look for the mouse. This was because it smelled like a dead animal every time I turned on the oven so I cleaned it out. I do not know if that was the problem in the first place, but due to the smell I was wondering if I can just throw away the insulation without putting it back. The old insulation is completely ruined due to mouse poop and their nest.",
+   "answer": "Um...in a word...ABSOLUTELY NOT!! You should without a doubt get the proper replacement insulation and put it back same as it came from the factory.",
+   "author": "Speedy Petey",
+   "url": "https://diy.stackexchange.com/a/49169",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 56,
+   "topic": "Appliances",
+   "question": "My dishwasher stopped working. I pulled it out and discovered a scorched plug with some carbon damage to the socket. Do you think this is a dishwasher fault? The socket still works... I want to know if it is worth going back to the shop I bought the dishwasher from -- it's only two months out of guarantee. Clearly, it's a worry.",
+   "answer": "Most likely, a poor connection in the plug has caused it to overheat. The 13A fuse gets warm in normal use. But if there is a bad connection, it can get really hot. The faulty plug has then damaged the socket. Both should be replaced. It doesn't indicate a fault in the dishwasher itself.",
+   "author": "Simon B",
+   "url": "https://diy.stackexchange.com/a/242980",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 56,
+   "topic": "Appliances",
+   "question": "My washer leaks when I use the hot water. I use cold water for both the wash and rinse cycles. I turned the hot water off at the faucet. This prevents the water from leaking out the water hose in the back. Can I safely use it this way? Or, is there a bigger problem that I haven't noticed yet? The machine is a Kenmore top loader and is approx. 15 years old. Thank you in advance.",
+   "answer": "It's fine to wash without hot water. Just set the setting on the machine for cold wash so it doesn't try an use hot water.",
+   "author": "Nathan",
+   "url": "https://diy.stackexchange.com/a/47925",
+   "site": "diy.stackexchange.com"
+  },
   {
    "lap": 55,
    "topic": "Phones and tablets",
@@ -255,78 +291,6 @@
    "author": "Nam Phung",
    "url": "https://superuser.com/a/543675",
    "site": "superuser.com"
-  },
-  {
-   "lap": 52,
-   "topic": "Heating and cooling",
-   "question": "We have a 30 gal water heater in our garage. The unit was turned off three+ years ago but the water was left inside. - Can mold, etc. grow inside it? - Do we need to replace it before using it again? - If not, do we have to sanitize it?",
-   "answer": "If the water supplied to your house is potable, there really isn't much in there to grow. That's the point of water supply treatment, followed by water distribution at sufficient pressure that leaks go out of the pipe, not into it. While a good flush is reasonable, there probably isn't much to get excited about in there in the first place, (it had clean, potable water in it, from the supply to your house - not ditchwater) and if the temperature is set correctly you'll kill anything in there (i.e. sanitize) with heat, anyway.",
-   "author": "Ecnerwal",
-   "url": "https://diy.stackexchange.com/a/265625",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 52,
-   "topic": "Heating and cooling",
-   "question": "When I turn my thermostat to the off position and my fan from auto to on the fan does not turn on. I have a Goodman electric furnace. Is this normal? The fan will run if I call for heat or cooling but not when I have system off. I was told the fan should come on when I switch from auto to run even if I am not calling for heat or cooling?",
-   "answer": "It depends on how many wires your thermostat has. If you only have 2 or 3 wires it is 100% normal for there to be No connection to turn on the fan. If you have more then it would be common to have a fan connected to the thermostat. It also depends on the model of Goodman some are only 2 wire units. A bypass switch can be added at the furnace location quite easily I have done this many times.",
-   "author": "Ed Beal",
-   "url": "https://diy.stackexchange.com/a/213692",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 52,
-   "topic": "Heating and cooling",
-   "question": "We bought our home in Dec. 2014, ten year old house. It started making a rumbling noises, as though it was thundering outside, and it seems to happen in the evening. However, sometimes during the day. We had the entire heating and air system checked out. We also just had a new 80 gallon water heater installed in February 2015. We just can't seem to figure out what is causing this noise?",
-   "answer": "I recently experienced the same issue. We just found out what it was and had it fixed. Apparently, there is a pipe that sticks out of the house from the HVAC system underneath the house that releases water that is formed during the cooling and evaporation process. We found out we needed to have the trap (device that collects debris) checked and cleaned annually. Because the trap was full of debris, water couldn’t leak out of the HVAC system and out the pipe causing the build up of pressure in the HVAC system (cause of the rumbling noise underneath the house). Eventually what happened was, our central air unit had pressure problem and could barely pumped out any AC. Once we had the trap cleaned, ever thing started to work again and the noise went away.",
-   "author": "Steve",
-   "url": "https://diy.stackexchange.com/a/144194",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 52,
-   "topic": "Heating and cooling",
-   "question": "My water heater is leaking from the top around the copper fittings. It seems to be filled to capacity. Will adjusting my pressure relief valve stop my water heater from leaking? I turned the main water valve off. I also opened the faucet near bottom of tank to drain.",
-   "answer": "Water heaters do not live forever. Start shopping. While it is possible that you have a leaky fitting near the water heater, (which could be fixed) the most common cause for a leaky water heater is that the water heater itself has started to fail, and the only option there is replacement, as the corroded tank is not a replaceable part. Depending where you are, there are some pretty good deals on more-efficient water heaters available in some areas. Most temperature and pressure relief valves are not adjustable, and in any case the pressure inside should just be the water pressure of your house, so if you could lower the relief pressure, it would leak all the time.",
-   "author": "Ecnerwal",
-   "url": "https://diy.stackexchange.com/a/55239",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 51,
-   "topic": "Slow computers",
-   "question": "Hardware is a laptop with first generation Athlon 1400, 128MB, very slow 30GB HDD. Windows XP is running barrely smooth with some tunning. MS-Office is the only option and the three options in question can be good candidates in this particular case. It could be Office 97, but I discard by myself. I have very bad experience in the past. Very old versions probably has a lot of bugs didn't fixed.",
-   "answer": "MSO 2000 is easier on the system resources than XP/2003, although only by a small margin. however, i'd choose 2003 over 2000 (Office XP is out of the question, 2003 is basically a major bugfix release) because of the Office Compatibility Pack, which enables MSO XP/2003 to handle MSO 2007 documents, which is not an option for MSO 2000.",
-   "author": "Community",
-   "url": "https://superuser.com/a/81486",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 51,
-   "topic": "Slow computers",
-   "question": "I have Windows Vista and I've installed some fancy new gadgets to the Vista sidebar. Is this application a major RAM consumer or something? I don't have a slow computer, but I'd like to know",
-   "answer": "It depends what Sidebar Gadgets you're using. Poorly written ones can leak badly, as Ed Bott notes.. You should keep an eye on the memory usage of `sidebar.exe` to see what's happening.",
-   "author": "Jeff Atwood",
-   "url": "https://superuser.com/a/24044",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 51,
-   "topic": "Slow computers",
-   "question": "My laptop is terribly slow when I wake from sleep or hibernate. I found that if I turn off the wifi before I sleep it is much faster when resuming from sleep. Is there a way to turn off wifi before sleep/hibernate. I am using Windows 7 as my operating system.",
-   "answer": "The fastest way is probably with the hardware switch on your laptop (if you have one). This issue sounds like it might be solved with better drivers though.",
-   "author": "soandos",
-   "url": "https://superuser.com/a/325365",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 51,
-   "topic": "Slow computers",
-   "question": "I have been given an old Celeron laptop (I have not the exact specs with me as I am at work), with the latest version of Ubuntu on it. I have just upgraded the memory to 2GB (that's the maximum the laptop can take), but the laptop is incredibly slow (kind of painful as even typing takes ages to appear on the screen). Am I better off replacing Ubuntu with an earlier version?",
-   "answer": "Get Lubuntu or Xubuntu instead of the \"vanilla\" version of Ubuntu. Preferably the 14.04 LTS version. Lubuntu takes smoothness to the extreme but does not have a lot of eye candy. Xubuntu is very lightweight too but is usually more customizable.",
-   "author": "Eduardo Cola",
-   "url": "https://askubuntu.com/a/716148",
-   "site": "askubuntu.com"
   }
  ]
 }
