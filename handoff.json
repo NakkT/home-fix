@@ -1,8 +1,8 @@
 {
  "note": "Written by Fixer, a small experimental home-made AI. Its homework answers can be wrong or unsafe. They are for grading only, never advice.",
- "created": "2026-12-27T21:11:03-08:00",
- "lap": 51,
- "topic": "Slow computers",
+ "created": "2026-12-28T20:01:30-08:00",
+ "lap": 55,
+ "topic": "Phones and tablets",
  "lessons": [
   {
    "lap": 51,
@@ -23,81 +23,57 @@
    "site": "superuser.com"
   },
   {
-   "lap": 51,
-   "topic": "Slow computers",
-   "question": "My laptop is terribly slow when I wake from sleep or hibernate. I found that if I turn off the wifi before I sleep it is much faster when resuming from sleep. Is there a way to turn off wifi before sleep/hibernate. I am using Windows 7 as my operating system.",
-   "answer": "The fastest way is probably with the hardware switch on your laptop (if you have one). This issue sounds like it might be solved with better drivers though.",
-   "author": "soandos",
-   "url": "https://superuser.com/a/325365",
-   "site": "superuser.com"
+   "lap": 55,
+   "topic": "Phones and tablets",
+   "question": "The battery percentage on my tablet has reached 30%, which is still reporting as about 11 hours left before it goes flat. However, my Dropbox app has stopped uploading files reporting: Camera Upload (x left): Low battery, charge to resume I'm not anywhere near anything I can use to start it but I want it to continue uploading screenshots I take in the mean time. How can I force Dropbox to upload even if the charge is low?",
+   "answer": "Currently the official Dropbox app doesn't support automatic camera upload if you have charge less than 30%. You can do it manually though or through a browser. Only 3rd party apps like DropSync can upload when it is at low charge.",
+   "author": "Karan Raj Baruah",
+   "url": "https://android.stackexchange.com/a/59407",
+   "site": "android.stackexchange.com"
   },
   {
-   "lap": 51,
-   "topic": "Slow computers",
-   "question": "I have been given an old Celeron laptop (I have not the exact specs with me as I am at work), with the latest version of Ubuntu on it. I have just upgraded the memory to 2GB (that's the maximum the laptop can take), but the laptop is incredibly slow (kind of painful as even typing takes ages to appear on the screen). Am I better off replacing Ubuntu with an earlier version?",
-   "answer": "Get Lubuntu or Xubuntu instead of the \"vanilla\" version of Ubuntu. Preferably the 14.04 LTS version. Lubuntu takes smoothness to the extreme but does not have a lot of eye candy. Xubuntu is very lightweight too but is usually more customizable.",
-   "author": "Eduardo Cola",
-   "url": "https://askubuntu.com/a/716148",
+   "lap": 54,
+   "topic": "Printers and scanners",
+   "question": "I'm using Samsung XPress 2070FW over WiFi and I cannot get the printer to scan using the on-the-printer scan to pc function. The error message is \"Scan to PC not available\". However, scanning using the PC (sane) works fine. The driver is the unified one for the model, but there's no interface like the one of windows so I cannot tweak scanning on Ubuntu. Anyone encountered a similar problem?",
+   "answer": "Your best bet is to ask HP to release an application similar to Windows for Linux. This is a good place to start: - HP Developers - HP Linux printing and scanning In this Ask Ubuntu question it is asked: - What should one install to make Ubuntu fully support the HP printer and/or scanner? The answer there is to use: sudo apt-get install hplip hplip-gui However the full answer is more complicated than just the simple command If you can't get help direct from HP you can try using `wine` to run the Windows application inside Linux: - How to Use a Printer Through Wine",
+   "author": "WinEunuuchs2Unix",
+   "url": "https://askubuntu.com/a/1158217",
    "site": "askubuntu.com"
   }
  ],
  "homework": [
   {
-   "id": "lap51-1",
-   "topic": "Slow computers",
-   "question": "My PC with Ubuntu 18.04 keeps freezing randomly. I know, it's very often topic. I've tried multiple nvidia-xxx versions, with no luck. ubuntu-drivers devices - == /sys/devices/pci0000:00/0000:00:01.0/0000:01:00.0 == - modalias : pci:v000010DEd00000611sv00001458sd00003468bc03sc00i00 - vendor : NVIDIA Corporation - model : G92 [GeForce 8800 GT] - driver : nvidia-304 - third-party free - driver : nvidia-340 - distro non-free recommended - driver : xserver-xorg-video-nouveau - distro free builtin Last time it worked with Ubuntu 16.04 + nvidia-304_304.135. After upgrade do to 17.10 it was freezing too. Upgrade to 18.04 did not helped either. nvidia-304_304.135 - old - does not boot to login screen - it's in black screen loop (some booting text is shown, but refreshed every 3 seconds) nvidia-304.137 - third-party free - it's the same as 304.135 nvidia-340 - distro non-free recommended (ubuntu-drivers autoinstall) - freezing (even 2 times, when I wrote this question) - rendering works nice and smooth xserver-xorg-video-nouveau - distro free builtin - does not freeze - it has terrible slow rendering nvidia-390 (from ppa:graphics-drivers/ppa) - does not seems to work, because it's slow as nouveau I don't need nvidia driver, I can live with nouveau (with repaired rendering). Any tips to how to get further? (repair nouveau rendering or get non-freezing driver working?)",
-   "fixer_answer": "I had a similar problem on Ubuntu 18.04. The only solution I found was to downgrade from `18.04` to `18.10`. I used the following commands to make sure I'm using the latest driver. sudo add-apt-repository ppa:graphics-drivers/ppa sudo apt update sudo apt install nvidia-driver-440 After installing the driver, I rebooted my computer and it was all good again.",
-   "real_answer": "I had a problem with radomly freezes on Ubuntu 18.04 but with `Geforce 9600M GT` graphics but only with proprietary driver 340. Problem was in Adaptive Mode. This graphics have three or four clock levels. When I set up only full performance mode on boot I had never more any freeze. Try adding this to autorun: nvidia-settings -a [gpu:0]/GpuPowerMizerMode=1",
-   "author": "Marcin",
-   "url": "https://askubuntu.com/a/1229040",
-   "site": "askubuntu.com"
+   "id": "lap55-1",
+   "topic": "Phones and tablets",
+   "question": "I run Linux (Ubuntu 12.04), and I have a Galaxy Nexus running Android 4.0.4. (Purchased in December 2011.) When I plug the phone in to the PC via USB there is no detection whatsoever. Tailing /var/log/syslog when plugging or unplugging the phone there is ZERO activity in the logs. The phone however will charge. Plugging the phone into a Windows 7 machine, same deal. Phone charges off USB but Windows never prompts to say the device has been detected. Also same on MAC. Using the same micro USB cable, and an HTC One X. Linux, Windows and Mac all detect the HTC phone AND the phone charges. I have been to `Settings -> Storage` and changed the phone from PTP to MTP, still no change. From memory this is the first time I have ever wanted to plug the phone into the PC. So it may have never worked. Is there something I am missing (like a setting or something?) or can I assume that the phone is faulty?",
+   "fixer_answer": "If you are using a Nokia N900 phone you may need to disable USB debugging on your computer. You can do this by going to Settings > General > USB debugging, then uncheck the box next to \"USB debugging\" and click OK.",
+   "real_answer": "It turned out it was a faulty USB port on the phone. I have since purchased a new phone and everything works as expected on the new one.",
+   "author": "thepearson",
+   "url": "https://android.stackexchange.com/a/46706",
+   "site": "android.stackexchange.com"
   },
   {
-   "id": "lap51-2",
-   "topic": "Slow computers",
-   "question": "What filesystem best suits my needs? 1. Thousands or even millions of files in one directory. 2. Good (ext4 & ntfs level or close) reliability (incl. fault tolerance) and access speed. 3. No directories actually needed, as well as descriptive names, just a dictionary-like structure of id-blob pairs is all I need. 4. No links, attributes, and access control features needed. 5. Having storage-level closed-key data encryption (so that if the hard drive is lost or stolen, no one can make any use of its content) would be cool. The purpose is a file storage where all the metadata (data describing all the facts about what the file actually contains and who can access it) is stored in a MySQL database. As far as I know common filesystems like NTFS and ext3/4 can go dead-slow if there are too many files placed in one directory - that's why I ask.",
-   "fixer_answer": "If you're going to be using a lot of files in one directory, then I strongly recommend using `rsync` with a few options for safety. I have used rsync for years and I'm always very happy with it. It's quite powerful and allows you to keep track of all the files in the directory tree without having to go through each individual file. It also has a built-in backup utility.",
-   "real_answer": "- The problem is not so much the file system (NTFS actually is ok with some hundred thousands) - it is all the tools around. Don't even DARE opening the directory in windows explorer. Shell scripts will take ages if a dir returns 2 million etc. Better in a folder hierarchy. Give every file a 16 byte hex code - Make folders / File names in 4 char segments, So a file would maybe be in affc/2548/2224.... etc. Keeps the directories shorter AND you may be able to implement mount points here (though a 4 symbol file level is too wide for that). DO not forget, too, you need to possibly backup/restore that",
-   "author": "TomTom",
-   "url": "https://serverfault.com/a/140793",
-   "site": "serverfault.com"
+   "id": "lap55-2",
+   "topic": "Phones and tablets",
+   "question": "Is it possible to sync only some folders of Dropbox? I have 5GB+ files on Dropbox cloud, but only want a few folders to be synced to my Galaxy Tab 7.7.",
+   "fixer_answer": "If you are using Android 10, you can use the adb shell command in adb shell. 1. `adb shell ls /data/local/` 2. `adb shell ls /data/local/ -R` 3. `cd /data/local/` 4. `adb shell ls /data/local/ -R` 5. `cd /data/local/home/` 6. `adb shell ls -R /data/local/ -R` 7. `cd /data/local/share/` 8. `adb shell ls -R /data/local/ -R`",
+   "real_answer": "Yes there's a way. It's called Foldersync. It allows you to set up folder pairs to sync and the full version even allows you to sync on changes. It also supports several other cloud services.",
+   "author": "R R",
+   "url": "https://android.stackexchange.com/a/26729",
+   "site": "android.stackexchange.com"
   },
   {
-   "id": "lap51-3",
-   "topic": "Slow computers",
-   "question": "I have two servers: one that runs Apache and another one just for MySQL. I don't have any monitoring tools installed on any of them. Every once in a while it appears that my SQL queries are running very very slow (queries that would normally run in 0.3 seconds now take 20 seconds). I don't know if this is a MySQL issue, a CPU issue, or even a networking one, as it usually happens when no one is around to check, so I am looking for a monitoring solution that would help me pinpoint the source of the problem. Thank you.",
-   "fixer_answer": "If you're using a database server but you're not using an Apache server, then you may be running into the following issues: - You'll need to monitor the system for errors before you start to see the problem. If you're seeing the same kind of errors, then you should be able to find out where the bottleneck is. - If your system is failing because of a disk failure, you might want to try to determine the cause of the disk failure. If you can't find the cause of the disk failure, then you probably aren't using the right tool to diagnose the problem. - If you're using a firewall, you may want to look at disabling the firewall",
-   "real_answer": "The first thing to check is your slow query log. You may have to configure it, as I am not sure it is configured by default in all versions of MySQL. The default setting usually is to log all queries that run longer than 3 seconds. It could well be that you have a particular query that runs very long and locks the tables for a lot of other queries, this should show up in the slow query log very clearly. If this is the case, then the next steps are: 1. run the query through `EXPLAIN` to see what the engine is doing 2. find out from where the query is run. If your slow query log doesn't show anything, then it's time to look elsewhere. You could use nagios, cacti or mrtg to monitor things like data throughput on ethernet interfaces, interface status, disk transfers etc. These tools can easily be configured to either provide graphs (cacti, mrtg) or send alert messages (cacti, nagios) when certain thresholds are exceeded.",
-   "author": "wolfgangsz",
-   "url": "https://serverfault.com/a/181347",
-   "site": "serverfault.com"
+   "id": "lap55-3",
+   "topic": "Phones and tablets",
+   "question": "It takes a few minutes to shut down and restart the phone, it would sometimes be handy to be able to swap batteries without shutting down (i.e. swap in a fully charged battery before going out). Will the phone operate without a battery while connected to a wall charger? Is it safe to swap the battery without shutting down?",
+   "fixer_answer": "If you are using an iPhone, you can turn off the power if you don't need it. You can also change the charger from a USB to a battery, but this is not recommended as it will cause a problem. If you have a Mac, you can use the Apple Wireless Charger app to charge your phone. This is a paid app that allows you to swap the charging cord between the charger and the device.",
+   "real_answer": "I just tried this on two phones, a Samsung Galaxy 551 and a Samsung Galaxy S. It doesn't work. The phones typically just shut off. However, one time the Galaxy S didn't shut off right away but I wasn't able to put the battery back in before it shut off. My Google Nexus S is made so that you can't even take the back cover off without unplugging it. I suspect that this is simply not a supported feature in most phones and that you're not likely to find that it works anywhere. Not to mention the fact that power-loss may damage components or corrupt data. This is one reason why the phone monitors the battery life and shuts down if there isn't enough battery power.",
+   "author": "Mr. Shiny and New 安宇",
+   "url": "https://android.stackexchange.com/a/23979",
+   "site": "android.stackexchange.com"
   }
  ],
  "leads": [
-  {
-   "for": "Internet drops at the same time every night",
-   "question": "I have a virtual DC running DNS and Routing and Remote Access, that routes ALL workstations Internet traffic out to the Internet, this works fine but noticed that the Internet drops occasionally. I've checked with our service provider (Managed Communications) and they are adamant that it's not their fault. The Internet drops seem to affect everyone. We also have a server configured to use the same Internet service on a different network over a site-to-site VPN connection which also ...",
-   "answer": "It appears it was the ISP, managed comms after all. Turned out to be a faulty bonding device. It took 3 months to admit it was their fault.",
-   "author": "stead1984",
-   "url": "https://serverfault.com/a/270093",
-   "site": "serverfault.com"
-  },
-  {
-   "for": "Internet drops at the same time every night",
-   "question": "For the past few months, my connection has been dropping for six to twelve hours per day almost every day and I can't tell if it's me, Comcast, or something else. We tried customer support, but of course, they diagnosed it as perfectly fine. I live in south-eastern Pennsylvania, and there's massive SEPTA train construction going on. We live a few blocks away from a station, so we tried asking if this was the culprit but didn't get a straight answer. The lights look like this when the ...",
-   "answer": "The possible culprit is that your network might not be available when the system is processing the fstab. I believe `auto` is the default but would encourage you to add it. Also add `delay_connect` to give time for the network to come fully up. According to the mount manual the `defaults` options are `rw, suid, dev, exec, auto, nouser, and async`. So you can replace what you have and itemize the defaults while adding the `delay_connect` option. 123.234.123.234:/folder /home nfs rw,suid,dev,exec,auto,nouser,async,delay_connect 0 1",
-   "author": "L. D. James",
-   "url": "https://askubuntu.com/a/825053",
-   "site": "askubuntu.com"
-  },
-  {
-   "for": "Internet drops at the same time every night",
-   "question": "I'm a Ubuntu 12.04 LTS user, and I want something that disconnect the Internet at a specific time. Here in this answer, there was an option in modem manager to `disconnect the internet at specific time` but unfortunately this has not worked for me. Why I'm asking for such software Sometimes I use night pack, my night pack time limit is 0000 hr - 0600 hr. So I start to download something e.g. a movie and then I go to sleep. One time it happened that I woke up at 0800 hr, the download ...",
-   "answer": "There's a variety of ways to do this. More preferred and automated way is to use `cron`. My choice would be a neat scheduling program called `at` (not installed by default, you have to get it with `sudo apt-get install at` ). It allows scheduling commands to be executed at specific time. In your particular case, it would be used as such: `echo \" nmcli networking off \" | at 6:00` The good thing here is that `nmcli` doesn't require `sudo`. Downside is that you'd have to run it manually. To automate it, you can add that command as an autostart entry so that it schedules the command each time you log in. There's a variety of ways to do that as well - `.desktop` files, `/etc/rc.local` script,etc. And there's a variety of commands that you can schedule - `sudo service network-manager ...",
-   "author": "Sergiy Kolodyazhnyy",
-   "url": "https://askubuntu.com/a/652730",
-   "site": "askubuntu.com"
-  },
   {
    "for": "Game console says NAT type strict or double NAT",
    "question": "I have a NAT type of D on my Nintendo Switch that won't resolve regardless of my router settings. My fixed wireless ISP claims that this is because of a firewall on their end, and that I would need to buy a static IP in order to fix this issue. I did end up buying one, and the technician came to my house to set it up. He couldn't, so I ended up cancelling. My question is, is a static IP strictly necessary, or should I try something else?",
@@ -124,14 +100,6 @@
   },
   {
    "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
-   "question": "I just saw the video about Chromecast and I am interested in knowing how can I enable this on my Ubuntu PC. My TV has an HDMI port.",
-   "answer": "This was tested using Ubuntu 18.04+ There are several ways of sharing and streaming using either Chromecast or Chromecasr Ultras: 1. Using Google Chrome with the Videostream App) 2. Using SMPlayer or VLC, both of which have the option to Stream to Chromecast SMPlayer VLC 1. Using Youtube (In Google Chrome): This helps a lot when you are managing multiple rooms, kids, NetFlix accounts and more. Do note that if Chromecast is not detected, 99% of the time is the network configuration. You can find a lot of helpful advice at the Chromecast Help Page or going to the Troubleshooting Guide. You can also share your desktop by using the Cast option in Google Chrome: And after selecting any of the Chromecasts you would see something like this:",
-   "author": "Luis Alvarado",
-   "url": "https://askubuntu.com/a/1081031",
-   "site": "askubuntu.com"
-  },
-  {
-   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
    "question": "I just set up a Google Chromecast using the Google Home app on my iPhone. Then I tried the Cast feature in the Chrome browser on my Windows 10 laptop PC, which is connected to the same Wi-Fi network as the Chromecast, and got a \"No devices found\" error in the Cast tab. How do I get Chrome on my PC to find my Chromecast?",
    "answer": "I resolved the error by right-clicking on the casting icon and clicking on the \"Optimize fullscreen videos\" option. Now the Cast tab displays my Chromecast device. Another thing that may cause the \"No devices found\" error is if you are connected to a VPN.",
    "author": "pacoverflow",
@@ -140,14 +108,190 @@
   },
   {
    "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
+   "question": "I just saw the video about Chromecast and I am interested in knowing how can I enable this on my Ubuntu PC. My TV has an HDMI port.",
+   "answer": "This was tested using Ubuntu 18.04+ There are several ways of sharing and streaming using either Chromecast or Chromecasr Ultras: 1. Using Google Chrome with the Videostream App) 2. Using SMPlayer or VLC, both of which have the option to Stream to Chromecast SMPlayer VLC 1. Using Youtube (In Google Chrome): This helps a lot when you are managing multiple rooms, kids, NetFlix accounts and more. Do note that if Chromecast is not detected, 99% of the time is the network configuration. You can find a lot of helpful advice at the Chromecast Help Page or going to the Troubleshooting Guide. You can also share your desktop by using the Cast option in Google Chrome: And after selecting any of the Chromecasts you would see something like this:",
+   "author": "Luis Alvarado",
+   "url": "https://askubuntu.com/a/1081031",
+   "site": "askubuntu.com"
+  },
+  {
+   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
    "question": "On the prior version of Chromium the Chromecast extension could find my Google Chromecast v2 devices. Now it can't and it says it can not find any devices when I try to cast. What's going on and how to I fix it?",
    "answer": "Works at least with Version 55.0 (the version shipped with 16.10). So there are two ways to cast to Chromecast - one of them is with the extension - the other one is with the native functionality. This should work natively with Google Chrome. I do not believe Chromium supports the native cast. Disabling this native feature opens up the ability to use the extension. Or you can use Google Chrome. 1. Open up `chrome://flags/#media-router`, it should say Media Router Mac, Windows, Linux, Chrome OS: Enables Chrome to access external presentation-type displays and use them for presenting web content. #media-router 2. Change it from `Default` to `Disabled` 3. Restart chromium-browser 4. Install Google Cast extension if necessary This should work. There is a Launchpad bug opened here. ...",
    "author": "Evan Carroll",
    "url": "https://askubuntu.com/a/825904",
    "site": "askubuntu.com"
+  },
+  {
+   "for": "Phone app can't find devices on the home network (local network permission)",
+   "question": "In systems like Alexa or Sonos, the mobile app asks for location access and from there it tries to find the device. After that one is prompted to enter the wifi details and attach the device with the local network. What is actually going on behind the scenes? How does the app discover a hardware device without it first being in the network itself? What I was doing till now was advertising a Wifi AP, which needs to be connected from the app, enter the details and reconnect back to my ...",
+   "answer": "Android 6 and later needs location permission before they can see the list of access points found in the most recent scan: https://developer.android.com/reference/android/net/wifi/WifiManager#getScanResults() Then the app can then see the names of any wifi devices that are broadcasting their SSID's. It can: - See all wifi SSID's that the phone can see, and their signal strengths, without connecting to any wifi network. - Show you this list of access points, and you can select one - Connect to a specific wifi network, using the SSID you chose",
+   "author": "Francois Stark",
+   "url": "https://raspberrypi.stackexchange.com/a/88135",
+   "site": "raspberrypi.stackexchange.com"
+  },
+  {
+   "for": "Phone app can't find devices on the home network (local network permission)",
+   "question": "Just got hold of the Meizu MX4 which comes pre-installed with Ubuntu Touch. I have been using the Ubuntu SDK for some time now, today I tried to deploy a simple app onto the device. However, several of my computers (all running Ubuntu 14.04) are unable to connect to the phone. What I mean by this is, when I connect the phone to the desktop via USB, Ubuntu SDK will not list the device in the devices tab. Things I have tried: - 'adb devices' will show no listed devices (I have tried ...",
+   "answer": "As suggested by @Maarten Klop, adding the vendor ID to adb_usb.ini seems to help: mat@ACA80164:~$ cat .android/adb_usb.ini # ANDROID 3RD PARTY USB VENDOR ID LIST -- DO NOT EDIT. # USE 'android update adb' TO GENERATE. # 1 USB VENDOR ID PER LINE. 0x2a45 After doing that: mat@ACA80164:~$ adb devices List of devices attached 750ABLMPX44Y device mat@ACA80164:~$ adb shell phablet@ubuntu-phablet:~$ ls Documents Downloads Music Pictures Videos This works on my MacBook, but it isn't working nearly as well for me on my Ubuntu Raspberry Pi.",
+   "author": "Matthew Exon",
+   "url": "https://askubuntu.com/a/644336",
+   "site": "askubuntu.com"
+  },
+  {
+   "for": "Phone app can't find devices on the home network (local network permission)",
+   "question": "I have an Android phone. Can I share files on my smartphone with all devices on the home network? Which app will let me do this?",
+   "answer": "File expert app can do this using both HTTP and FTP.",
+   "author": "sickgemini",
+   "url": "https://android.stackexchange.com/a/12473",
+   "site": "android.stackexchange.com"
   }
  ],
  "learned": [
+  {
+   "lap": 55,
+   "topic": "Phones and tablets",
+   "question": "The battery percentage on my tablet has reached 30%, which is still reporting as about 11 hours left before it goes flat. However, my Dropbox app has stopped uploading files reporting: Camera Upload (x left): Low battery, charge to resume I'm not anywhere near anything I can use to start it but I want it to continue uploading screenshots I take in the mean time. How can I force Dropbox to upload even if the charge is low?",
+   "answer": "Currently the official Dropbox app doesn't support automatic camera upload if you have charge less than 30%. You can do it manually though or through a browser. Only 3rd party apps like DropSync can upload when it is at low charge.",
+   "author": "Karan Raj Baruah",
+   "url": "https://android.stackexchange.com/a/59407",
+   "site": "android.stackexchange.com"
+  },
+  {
+   "lap": 55,
+   "topic": "Phones and tablets",
+   "question": "My Samsung Galaxy S6 with Android 6.0.1 always dims the screen when hitting 5% remaining battery. This is very bad in bright sunlight because the screen gets so dark that it's impossible to use the phone and pure guesswork to brighten it again. This “feature“ seems to override both auto and manual brightness setting. It also happens irrespective of power saving mode on/off. How can I stop it from doing this?",
+   "answer": "That feature is built into the kernel. You would need an unlocked boot loader and a custom recovery. Then you could flash a different kernel or custom rom to achieve this.",
+   "author": "4in6",
+   "url": "https://android.stackexchange.com/a/234607",
+   "site": "android.stackexchange.com"
+  },
+  {
+   "lap": 55,
+   "topic": "Phones and tablets",
+   "question": "I use tunein radio app in the morning. After my use, I close it via exit button, and don't use it for rest of the day. But hours after the use, I have observed it draining over 10% of my battery. I have tried options like force stop, and even reboot - but issue still persists. Notifications for this app are turned off. No other alarms / reminders set. I'm on kitkat 4.4.4 / CyanogenMod 11s",
+   "answer": "One more way- Install AIO Toolbox, its a nice tool, freely available. From there remove the app from startup/boot list. Use your radio app only when you need. Also you have to clean up your memory on regular interval for refreshing RAM. Update: Not sure but might be a help. Download JRummy Rom Toolbox and from there goto StartUp Manager. From there You can see the threads opened by the radio app. Disable all threads. I am not sure , If free version of the app has feature as I am using paid version, downloaded from BlackMart.",
+   "author": "See-Sharp",
+   "url": "https://android.stackexchange.com/a/82985",
+   "site": "android.stackexchange.com"
+  },
+  {
+   "lap": 55,
+   "topic": "Phones and tablets",
+   "question": "I have Xolo x900 phone. I have settings to set the processor frequency. It is defaulted to 600mhz, yet my phone has a maximum of 1.6Ghz. Can I change to 1.6 GHz? What would be the side effects of increasing the frequency? Will it overheat, drain my battery? Also, would like to know what would be the advantages on increased frequency.",
+   "answer": "Setting frequency to high end may cause problems like. 1.Heating up phone. 2.burn battery. 3.Even you may damage your phone completely. Over-clocking frequency will speed up your phone's performance.",
+   "author": "Akhil",
+   "url": "https://android.stackexchange.com/a/33436",
+   "site": "android.stackexchange.com"
+  },
+  {
+   "lap": 54,
+   "topic": "Printers and scanners",
+   "question": "I'm using Samsung XPress 2070FW over WiFi and I cannot get the printer to scan using the on-the-printer scan to pc function. The error message is \"Scan to PC not available\". However, scanning using the PC (sane) works fine. The driver is the unified one for the model, but there's no interface like the one of windows so I cannot tweak scanning on Ubuntu. Anyone encountered a similar problem?",
+   "answer": "Your best bet is to ask HP to release an application similar to Windows for Linux. This is a good place to start: - HP Developers - HP Linux printing and scanning In this Ask Ubuntu question it is asked: - What should one install to make Ubuntu fully support the HP printer and/or scanner? The answer there is to use: sudo apt-get install hplip hplip-gui However the full answer is more complicated than just the simple command If you can't get help direct from HP you can try using `wine` to run the Windows application inside Linux: - How to Use a Printer Through Wine",
+   "author": "WinEunuuchs2Unix",
+   "url": "https://askubuntu.com/a/1158217",
+   "site": "askubuntu.com"
+  },
+  {
+   "lap": 54,
+   "topic": "Printers and scanners",
+   "question": "I recently got a Canon PIXMA MG6320 printer and I love it, but I can't seem to get it to print on Ubuntu 12.10. I went through the standard setup, and it connected fine, until time came to print. I looked online for drivers, but there were none for Ubuntu or Linux in general. Thanks in advance, Rain",
+   "answer": "This site is from Canon Australia and it has both scan and print drivers for Canon MG6300 series printers. For Ubuntu choose the Debian drivers. MG6360 printer driver download page - Australia MG6340 printer driver download page - UK It has been my experience that Canon USA doesn't support Linux, but often you can find suitable Linux drivers at other Canon locations.",
+   "author": "explorer716",
+   "url": "https://askubuntu.com/a/259725",
+   "site": "askubuntu.com"
+  },
+  {
+   "lap": 54,
+   "topic": "Printers and scanners",
+   "question": "I installed 12.04LTS and have a DeskJet 1125C connected through USB. The problem: Sometimes it does not print - in print jobs is status Pending/Processing but print does not start. I discovered if I print some documents then next document simply doesn't print with status processing or status pending. The only way is to disconnect printer from USB and immediately reconnect then works OK some times.",
+   "answer": "In case it helps anyone, I have these same symptoms (print jobs go to pending and never print) unless my printer is turned on after Ubuntu starts up. Therefore, if I have print jobs pending, turning the printer off and then on again is enough to get them going.",
+   "author": "Josh Johnson",
+   "url": "https://askubuntu.com/a/271198",
+   "site": "askubuntu.com"
+  },
+  {
+   "lap": 54,
+   "topic": "Printers and scanners",
+   "question": "I have a HP LaserJet P1102, I am trying to install it connected via USB cable to my NAS, I can not find my P1102 in my Mac, instead it was showing \"usbprinter1@diskstation\". If this printer is selected the printing window shows sending and printing but the printer does not print at all. Any help is more than welcome",
+   "answer": "Got HP LaserJet Pro P1102 connected to Synology DS110j to print from Mac through LPD. Download and install driver pack from Apple (https://support.apple.com/kb/DL907). System Preferences, Printers & Scanners, \"+\", Add Printer or Scanner..., IP tab. Address - IP address or network name of DiskStation, Protocol - Line Printer Daemon - LPD, Queue - usbprinter1 (queue name can be found in DS's control panel, external devices, printers, name). Name, Location - choose by yourself. Use - Select software..., HP LaserJet Professional P1100, 6.9. That's all, print test page and enjoy.",
+   "author": "Aleksey Blokhin",
+   "url": "https://superuser.com/a/1133126",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 53,
+   "topic": "Overheating and fan noise",
+   "question": "This morning I noticed that my laptop fan was cycling on and off faster than normal.. then I noticed that I had forgotten to plug in the AC charger. Is is possible that running off a battery makes the laptop run hotter? I guess my question is: are the various PSUs and regulators in the laptop working harder when I run off battery or AC, or should it make no difference? I'm using an HP Elitebook 8570p.",
+   "answer": "Yes, running off a battery can make a laptop run hotter (but it is equally likely that more aggressive power management causing the fan to be \"more responsive\" to heat buildups for short periods) It is possible that as you are discharging it, the battery is getting hot (because of the internal resistance of the battery), so more cooling is necessary. The PSU's and regulators are not working as hard when you are running off battery as when you are running of mains - If you think about it, if a battery is not fully charged the PSU needs to draw MORE power when running on mains as it needs to charge the battery.",
+   "author": "davidgo",
+   "url": "https://superuser.com/a/564545",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 53,
+   "topic": "Overheating and fan noise",
+   "question": "I am removing the fan from the notebook listed above due to annoying fan noise. Will the computer boot with the fan unplugged? The tachometer of the fan is not sending any signals.",
+   "answer": "The laptop will probably not start because of a Fan Error. That is common. Do NOT remove a laptop Fan as that will cause the CPU to overheat.",
+   "author": "John",
+   "url": "https://superuser.com/a/1634848",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 53,
+   "topic": "Overheating and fan noise",
+   "question": "I wonder which case is more harmful: high percentage of usage (>90%) vs high temperature (> 70 or 80 celcius degree), both for several hours? I only know high temperature is bad, but I am not sure about high percentage of CPU usage. If one can choose between \"higher usage and lower temperature\" vs \"lower usage and higher temperature\", by for example scaling CPU frequency and using command cpulimit in Ubuntu, what is the recommendation for choice?",
+   "answer": "High percentage of CPU usage should not be harmful, since CPUs does not have any moving parts, that degrade after some amount of usage. Theoretically it could, but I've yet to see a failed CPU because of high usage. (You can even safely use them 24/7/365.) Heat is another problem which will reduce CPU life. (Another one is overclocking.) It correlates with usage and the more heat is produced, the shorter the lifetime. But again, appropriate cooling that keeps temperatures in the „middle region” of the specification range will enable continuous usage. In my opinion it boils down to this: if you can keep the temperature low, the percentage of the usage does not matter.",
+   "author": "lgarzo",
+   "url": "https://superuser.com/a/432386",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 53,
+   "topic": "Overheating and fan noise",
+   "question": "I have a VPCF111FX VAIO laptop. Since I first bought it, even during low CPU usage, very hot air is blowing from its fan. The fan is also very noisy. Sony published some BIOS update for it, and I installed it but it was not effective. Is there any solution?",
+   "answer": "You laptop is properly got too much dust in the cooler. 1st purchase some thermal paste (Cooling paste...). 2nd, dissemble you laptop I think yours is also unibody like my Vaio, it's easy to dissemble it. 3rd, take out the fan and the cooler, rust off the dust from the cooler you should use a vacuum cleaner to clean it. 4th, scrape off the old thermal paste from the cooler, cpu and the chipset - graphics card with a credit card and rust of by apply some isopropyl alcohol, after that apply thermal paste to your cpu and chipset. 5th, install your fan and cooler then resemble your laptop. Check your fan is working properly or not.",
+   "author": "Nam Phung",
+   "url": "https://superuser.com/a/543675",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 52,
+   "topic": "Heating and cooling",
+   "question": "We have a 30 gal water heater in our garage. The unit was turned off three+ years ago but the water was left inside. - Can mold, etc. grow inside it? - Do we need to replace it before using it again? - If not, do we have to sanitize it?",
+   "answer": "If the water supplied to your house is potable, there really isn't much in there to grow. That's the point of water supply treatment, followed by water distribution at sufficient pressure that leaks go out of the pipe, not into it. While a good flush is reasonable, there probably isn't much to get excited about in there in the first place, (it had clean, potable water in it, from the supply to your house - not ditchwater) and if the temperature is set correctly you'll kill anything in there (i.e. sanitize) with heat, anyway.",
+   "author": "Ecnerwal",
+   "url": "https://diy.stackexchange.com/a/265625",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 52,
+   "topic": "Heating and cooling",
+   "question": "When I turn my thermostat to the off position and my fan from auto to on the fan does not turn on. I have a Goodman electric furnace. Is this normal? The fan will run if I call for heat or cooling but not when I have system off. I was told the fan should come on when I switch from auto to run even if I am not calling for heat or cooling?",
+   "answer": "It depends on how many wires your thermostat has. If you only have 2 or 3 wires it is 100% normal for there to be No connection to turn on the fan. If you have more then it would be common to have a fan connected to the thermostat. It also depends on the model of Goodman some are only 2 wire units. A bypass switch can be added at the furnace location quite easily I have done this many times.",
+   "author": "Ed Beal",
+   "url": "https://diy.stackexchange.com/a/213692",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 52,
+   "topic": "Heating and cooling",
+   "question": "We bought our home in Dec. 2014, ten year old house. It started making a rumbling noises, as though it was thundering outside, and it seems to happen in the evening. However, sometimes during the day. We had the entire heating and air system checked out. We also just had a new 80 gallon water heater installed in February 2015. We just can't seem to figure out what is causing this noise?",
+   "answer": "I recently experienced the same issue. We just found out what it was and had it fixed. Apparently, there is a pipe that sticks out of the house from the HVAC system underneath the house that releases water that is formed during the cooling and evaporation process. We found out we needed to have the trap (device that collects debris) checked and cleaned annually. Because the trap was full of debris, water couldn’t leak out of the HVAC system and out the pipe causing the build up of pressure in the HVAC system (cause of the rumbling noise underneath the house). Eventually what happened was, our central air unit had pressure problem and could barely pumped out any AC. Once we had the trap cleaned, ever thing started to work again and the noise went away.",
+   "author": "Steve",
+   "url": "https://diy.stackexchange.com/a/144194",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 52,
+   "topic": "Heating and cooling",
+   "question": "My water heater is leaking from the top around the copper fittings. It seems to be filled to capacity. Will adjusting my pressure relief valve stop my water heater from leaking? I turned the main water valve off. I also opened the faucet near bottom of tank to drain.",
+   "answer": "Water heaters do not live forever. Start shopping. While it is possible that you have a leaky fitting near the water heater, (which could be fixed) the most common cause for a leaky water heater is that the water heater itself has started to fail, and the only option there is replacement, as the corroded tank is not a replaceable part. Depending where you are, there are some pretty good deals on more-efficient water heaters available in some areas. Most temperature and pressure relief valves are not adjustable, and in any case the pressure inside should just be the water pressure of your house, so if you could lower the relief pressure, it would leak all the time.",
+   "author": "Ecnerwal",
+   "url": "https://diy.stackexchange.com/a/55239",
+   "site": "diy.stackexchange.com"
+  },
   {
    "lap": 51,
    "topic": "Slow computers",
