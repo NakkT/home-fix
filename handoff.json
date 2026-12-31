@@ -1,102 +1,86 @@
 {
  "note": "Written by Fixer, a small experimental home-made AI. Its homework answers can be wrong or unsafe. They are for grading only, never advice.",
- "created": "2026-12-29T17:30:23-08:00",
- "lap": 56,
- "topic": "Appliances",
+ "created": "2026-12-30T22:10:44-08:00",
+ "lap": 60,
+ "topic": "Clogged drains",
  "lessons": [
   {
-   "lap": 55,
-   "topic": "Phones and tablets",
-   "question": "The battery percentage on my tablet has reached 30%, which is still reporting as about 11 hours left before it goes flat. However, my Dropbox app has stopped uploading files reporting: Camera Upload (x left): Low battery, charge to resume I'm not anywhere near anything I can use to start it but I want it to continue uploading screenshots I take in the mean time. How can I force Dropbox to upload even if the charge is low?",
-   "answer": "Currently the official Dropbox app doesn't support automatic camera upload if you have charge less than 30%. You can do it manually though or through a browser. Only 3rd party apps like DropSync can upload when it is at low charge.",
-   "author": "Karan Raj Baruah",
-   "url": "https://android.stackexchange.com/a/59407",
-   "site": "android.stackexchange.com"
-  },
-  {
-   "lap": 54,
-   "topic": "Printers and scanners",
-   "question": "I'm using Samsung XPress 2070FW over WiFi and I cannot get the printer to scan using the on-the-printer scan to pc function. The error message is \"Scan to PC not available\". However, scanning using the PC (sane) works fine. The driver is the unified one for the model, but there's no interface like the one of windows so I cannot tweak scanning on Ubuntu. Anyone encountered a similar problem?",
-   "answer": "Your best bet is to ask HP to release an application similar to Windows for Linux. This is a good place to start: - HP Developers - HP Linux printing and scanning In this Ask Ubuntu question it is asked: - What should one install to make Ubuntu fully support the HP printer and/or scanner? The answer there is to use: sudo apt-get install hplip hplip-gui However the full answer is more complicated than just the simple command If you can't get help direct from HP you can try using `wine` to run the Windows application inside Linux: - How to Use a Printer Through Wine",
-   "author": "WinEunuuchs2Unix",
-   "url": "https://askubuntu.com/a/1158217",
+   "lap": 58,
+   "topic": "Slow computers",
+   "question": "I have downloaded UBUNTU 13.10 32 Bit version and installed it. I would like to have it in the German language but dont't know how to change the language. Prior to that I had the 64 Bit version in German installed, but had to uninstall it because the computer ist too slow. If there is no other way, I can use it in English too, but it would be more comfortable for me to use the German language. Thank for any help! Bringfried",
+   "answer": "Open your control center: gnome-control-center & Find the Language Support tool (under Personal settings). Click on Install/Remove Languages.... Find German and select it. Click Apply Changes After the procedure you will be able to select German as the primary language.",
+   "author": "Danatela",
+   "url": "https://askubuntu.com/a/462194",
    "site": "askubuntu.com"
   },
   {
-   "lap": 55,
-   "topic": "Phones and tablets",
-   "question": "My Samsung Galaxy S6 with Android 6.0.1 always dims the screen when hitting 5% remaining battery. This is very bad in bright sunlight because the screen gets so dark that it's impossible to use the phone and pure guesswork to brighten it again. This “feature“ seems to override both auto and manual brightness setting. It also happens irrespective of power saving mode on/off. How can I stop it from doing this?",
-   "answer": "That feature is built into the kernel. You would need an unlocked boot loader and a custom recovery. Then you could flash a different kernel or custom rom to achieve this.",
-   "author": "4in6",
-   "url": "https://android.stackexchange.com/a/234607",
-   "site": "android.stackexchange.com"
+   "lap": 59,
+   "topic": "Network cables",
+   "question": "I am planning to use Cat.6 RJ45 pass through connectors in an office network with around 70 LAN cables. I am worrying if the copper wire endings open in air will have any problems when humidity is high. The humidity in my region may be between 60% to 85%. Would anyone please kindly share your experience in the stability and performance on using this kind of plugs? Many thanks!",
+   "answer": "I found the specification from one of the manufacturer of Cat.6 RJ45 pass through connectors. It stated that the relative humidity of operation environment has to be under 60% and no water vapor condensation. The climate in my region is too humid to use this pass through connectors. Thank you very much for Ron and Zac67 expert advice!",
+   "author": "Christina Fung",
+   "url": "https://networkengineering.stackexchange.com/a/74260",
+   "site": "networkengineering.stackexchange.com"
   },
   {
-   "lap": 54,
-   "topic": "Printers and scanners",
-   "question": "I recently got a Canon PIXMA MG6320 printer and I love it, but I can't seem to get it to print on Ubuntu 12.10. I went through the standard setup, and it connected fine, until time came to print. I looked online for drivers, but there were none for Ubuntu or Linux in general. Thanks in advance, Rain",
-   "answer": "This site is from Canon Australia and it has both scan and print drivers for Canon MG6300 series printers. For Ubuntu choose the Debian drivers. MG6360 printer driver download page - Australia MG6340 printer driver download page - UK It has been my experience that Canon USA doesn't support Linux, but often you can find suitable Linux drivers at other Canon locations.",
-   "author": "explorer716",
-   "url": "https://askubuntu.com/a/259725",
+   "lap": 58,
+   "topic": "Slow computers",
+   "question": "I have a hp notebook(2015 model) 1.4 Ghz processor dual core 4gb ram 500 GB hard disk using ubuntu 14.04 and tried running applications like android studio and blender but all don't work well(android studio is slow and at times returns no result in the emulator[google nexus] blender has trouble rendering like objects in motion).what kind of linux os can i use to have the best out of this laptop?",
+   "answer": "Underlying issue here is 1.4 GHz dual core is a pretty slow computer by today's standards. Lubuntu might help a bit, and if the computer has a GPU, loading the appropriate driver will help some, but the baseline is, you've got a computer with 2006 specs, even though it was made in 2015. It's not going to do well with high load programs like Blender.",
+   "author": "Zeiss Ikon",
+   "url": "https://askubuntu.com/a/888848",
    "site": "askubuntu.com"
+  },
+  {
+   "lap": 58,
+   "topic": "Slow computers",
+   "question": "my laptop's internal harddrive is a bit slow. I looked at the drive properties and there are two options: [X] Enable write caching on the device [ ] Turn off windows write-cache buffer flushing on the device As you can see, the first option is checked already, but the second option isn't. I've heard the second option can really speed things up, but it also sounds very risky. Is it safe to do on a laptop that rarely is off of AC power? (but still has battery as well)",
+   "answer": "Yes it is safe. Windows never uses up all of the battery power. When the battery level reaches a certain minimum (~6-7%), it automatically flushes drive caches and hibernates. It does this before the battery level is too low to hibernate which requires a certain amount of “juice” to spin the hard-drive long enough to copy the RAM to disk.",
+   "author": "Synetech",
+   "url": "https://superuser.com/a/467428",
+   "site": "superuser.com"
   }
  ],
  "homework": [
   {
-   "id": "lap56-1",
-   "topic": "Appliances",
-   "question": "On a Fisher & Paykel Aerocare dryer #DE7027J1US0: our dryer gets into an error state where Code \"151\" is displayed on the control panel, and the drum motor turns when the door is closed. The drum stops spinning when the door is open, but the drum turns ON again as soon as the door is closed (even when the dryer is not \"on\".) Local appliance company has quoted $300 for a new circuit-board and $200 for a service call. Is there a fix that costs less than $500?",
-   "fixer_answer": "It's a problem with the dryer that is causing the drum to stop spinning. I would start by replacing the dryer, and see if it starts working again. If it doesn't, then you need to replace the circuit board. If it does, then you need to replace the drum. If it still doesn't work, then you're probably on your own.",
-   "real_answer": "The same problem appears to affect both DE7027J1 and DE7027G1 models. In my case, my dryer already had the main circuit-board replaced ($200) and the same problem happened after a few years, on the new circuit-board. According to online postings, the problem is caused by a stuck relay on the main circuit board -- a $3 part. You may not even need to replace the $3 part. You also don't need to replace the $200-300 circuit board. A relay is a mechanical switch. Temporary Fix 1. Pull the dryer away from the wall. Unplug the dryer. 2. Open the control panel using two screws at the rear. 3. Set the control panel upside down on top of the dryer. There should be a yellow slip of paper taped to the inside of the panel. This has some service information for the repair technician, including troubleshooting tips, the error code and an electrical wiring diagram. According to this piece of paper, Code 151 is DRUM FAILURE. We already knew that. 1. Look at the control board, surrounded by white plastic box and attached to the dryer with two screws. Take a photo of the wire harnesses with your camera phone. 2. Carefully remove all the wiring harnesses from the control board. Most of the wiring plugs use rocker-style \"latches\" and need to be pinched in order to remove. 3. Remove the two screws holding down the control board & cover. Set aside (these should be shorter than the first screws, keep ...",
-   "author": "whiskeychief",
-   "url": "https://diy.stackexchange.com/a/238275",
+   "id": "lap60-1",
+   "topic": "Clogged drains",
+   "question": "I have a shower drain that was snaked a few months ago and has started having a very light back up again. After maybe 5 seconds of unenthusiastic plunger work, it clears up just fine. But come back an hour later, run the water again, and it backs up again - even if no one has actually used the shower. Draino and the like haven't resolved anything. We snaked a second shower at the same time, but haven't had a problem with it since then. No other drains seem to back up. We also got an external drain cover to capture more hair, etc after the snaking to try to keep the clogs down so I would hope it's not more hair. So it's making me think maybe something with the waste line for this shower? Are there some ways to test this? If that is the problem, is there anything to be done without getting into the walls?",
+   "fixer_answer": "It sounds like you may have a leak somewhere. If this is the case, make sure your drain lines are clear so that excess water can flow out. The drain line should be connected to the drain and the vent pipe. If it's not clear to see the vent line, you'll need to replace the drain line.",
+   "real_answer": "Not an immediate danger, but quite a few problems According to the spec sheet, this dryer is rated for 240V, 30A. Running it on \"120V outlet\" in the US normally means either 15A or 20A. Thanks to Ohm's law, if you run it on a 20A circuit you are probably safe. If you run it on a 15A circuit, there may be a safety issue. But in any case, there are plenty of other problems. A dryer has three main power consuming sections - controls, drum motor and resistance heating elements. Typically (but can't tell for sure on any particular dryer without checking the schematics or the actual wiring), the controls & drum motor require 120V (Hot-Neutral) and the resistance heating requires 240V (Hot-Hot). If you manage to get the dryer working on 120V, then presumably you have everything working on Hot-Neutral. As numerous others have pointed out, thanks to Ohm's law, if you cut the voltage in 1/2 and keep the resistance the same, the current will also be cut in 1/2 and the power produced by 1/4 (power = current x voltage). The result is nominally 4x the drying time. But due to other related factors, my gut feeling is that the drying time may actually increase by MORE than 4x. But we'll go with 4x. Assume for the moment that the dryer uses, normally, 22A @ 240V for heating. That is now cut to 11A @ 120V and instead of 5,280 watts it is only 1,320 watts. However, the drum motor (controls are ...",
+   "author": "manassehkatz-Moving 2 Codidact",
+   "url": "https://diy.stackexchange.com/a/145734",
    "site": "diy.stackexchange.com"
   },
   {
-   "id": "lap56-2",
-   "topic": "Appliances",
-   "question": "For the second time in a month, I found that my washing machine had flooded the kitchen floor (and part of the basement via the hole for the water line to the fridge). The first time, I only noticed it at the end of the wash. This time, I know it happened during the spin cycle because I had just been in the kitchen a few minutes earlier and hadn't seen anything out of the ordinary. The washer is a Maytag LAT9706AAE and is at least eight years old (I bought it with the house) but has been reliable until this. The load size was set between medium and large (it's on a continuous slider); Extra Rinse (which uses more water in the rinse cycle) was turned off and Extra Spin (which causes it to spin for longer) was turned on. Why would it leak only during the spin cycle? Is this something I could repair easily, or is it time for a new washer?",
-   "fixer_answer": "It sounds like you have a drain line that is not properly connected to the washer. If this is the case, you need to get a new drain line from your washer manufacturer. You can also look up the washer manufacturer's website for their instructions on how to do this.",
-   "real_answer": "You have a crack somewhere in the drainage system. The most likely reason that it's leaking on the spin cycle is the vibration caused by the spin cycle is opening the crack to let the leaking occur.",
-   "author": "Cody C",
-   "url": "https://diy.stackexchange.com/a/9150",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "id": "lap56-3",
-   "topic": "Appliances",
+   "id": "lap60-2",
+   "topic": "Clogged drains",
    "question": "I have what I think is a standard plumbing set up in my kitchen, with the laundry machine and dishwasher drains merging with the sink evacuation drain. There have been instances of water backing up. To prevent flooding of the kitchen I'm looking to fit the drain with a backwater valve. The specifications on the drain are: Tubular F 409 PP 1 1/2 tubular. Does there exist such backwater valves for this specification? UPDATE #1: Water is backing up due to a common drain problem. When that happens, it doesn't get fixed immediately. In the interim, one needs a fix UPDATE #2: I just spoke with a plumber who said it's trivial to install a check valve.",
-   "fixer_answer": "It's not like they have a \"backflow\" valve, which could be installed. They're not designed to handle back flow, but they can't handle back flow. For the bathtub, you'd need a \"backflow\" valve. That would be an \"inverse\" design, where the drain line would be connected to the main sink, and then the tub would be connected to the tub. The fact that the home was built in 2006 for your local building inspector suggests that the backflow valve is a \"backflow\" valve. They're designed for a common situation, and they can't handle back flow. So, if",
+   "fixer_answer": "If your drain is not connected to the drain line then you may need to install a \"back-flow\" valve at the bottom of the drain line. This will allow water to flow from the drain and out the faucet. The connection to the back-flow valve is to the trap. The drain will be connected to the trap and the trap is connected to the faucet. If you have a french drain or a pvc drain then you can connect the trap to the drain line. If you don't have a trap then you may need to install a \"back-flow\" valve to redirect the water to the trap.",
    "real_answer": "I have what I think is a standard plumbing set up It appears that you have the dishwasher drain hose plumbed directly to the disposal instead of to an air gap. ALSO you have a washing machine plumbed to a tail piece with a dishwasher stub, Both are not \"standard\". (In the USA) Washing machines pump water at a significant rate and may be overwhelming your 1 1/2\" sink plumbing, 2\" is code for washing machine drains. Adding a check valve is not the correct solution. The first step it to plumb it properly and then if you still have the issue diagnose the problem.",
    "author": "Alaska Man",
    "url": "https://diy.stackexchange.com/a/219586",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "id": "lap60-3",
+   "topic": "Clogged drains",
+   "question": "I am working through the layout of the framing for my basement and would appreciate some help identifying the rough-ins. I do not plan on putting a shower in the basement, only a powder room as my grandma used to call it. What are some of the better options for cutting and capping the shower drain once identified so that I can finish the floor. I was considering just busting up the concrete around it, cutting and capping it below grade and then pouring fresh concrete on it but that is just my gut instinct on how to solve this particular problem. The pipe on the far left of the image is ~14.5\" from the wall. I am framing with 2x6 and am already contending with a 12\" intrusion into the room against the same wall from a radon mitigation system exhaust so if the far left is for the sink, I will just bring the framing out another couple of inches and have it come through the center of the studs. Note: The temporary wall in the picture is not part of the framing for the basement, it has been torn out, was there during the picture only",
+   "fixer_answer": "You're going to need to use a reciprocating saw to cut the concrete. There's a few ways to do this. - Cut with a circular saw. You'll want a circular saw that has a blade designed for cutting concrete. - Cut a circle of the same diameter as the hole. I'd recommend using a laser cutter (I like the ones on the market) to cut a narrow strip at the right angle. - Use a hand plane and a hacksaw. This is the most expensive way to do it, but it works. - If you don't have a circular saw (which I think you do), you can buy a cutting table saw (you may",
+   "real_answer": "The one on the left appears to be a for a vanity sink. Though sinks usually connect to 1-1/2\" pipe, anything below slab level is usually upsized to 2\" for clog avoidance and easier cleaning. You'd reduce it above floor level. It's positioned to be either in the wall or in the cabinet. The center is the toilet. 4\" stubs are often used so that you can install an inside (hub) flange, reducing the inlet to a standard 3\" toilet connection. You'd cut it off and install a cement-in flange over your flooring. It's positioned to be centered 12\" off your finished wall surface. The right one is for a shower. They're typically left with a box around them so you can fine-tune position for the pan or tub you select by adding a trap assembly. The pail is simply a concrete form/barrier. If you're going to eliminate the shower, just cut the stub below floor level, cap it, and fill in the boxed area with concrete. There's nothing to bust up. Disclaimer: Plumbing is like a box of chocolates. You never know.... The pipe on the left could be a vent for the toilet. I'd run some water in each, with them all opened up, and see what you see (or hear).",
+   "author": "isherwood",
+   "url": "https://diy.stackexchange.com/a/197163",
    "site": "diy.stackexchange.com"
   }
  ],
  "leads": [
   {
-   "for": "Game console says NAT type strict or double NAT",
-   "question": "I have a NAT type of D on my Nintendo Switch that won't resolve regardless of my router settings. My fixed wireless ISP claims that this is because of a firewall on their end, and that I would need to buy a static IP in order to fix this issue. I did end up buying one, and the technician came to my house to set it up. He couldn't, so I ended up cancelling. My question is, is a static IP strictly necessary, or should I try something else?",
-   "answer": "@romen answer is not wrong but is not the full picture. If the ISP is using Carrier Grade NAT for non-static IP accounts - which is becoming common - then they are correct. Its not so much all jat you need a static IP as much as you need a *world-reachable\" IP address on your router. The ISP likely gas a policy/internal technical requirement to provision world-reachable IPs as statics, which makes a lot of sense for an always on connection as it makes your life easier at no disadvantage to the ISP [over allocating it as part if a pool] To be clear, Carrier Grade NAT (cgn) takes the concept of NAT and extends it into the ISP's network. This means that the IP address used by your connection is shared with others and inbound connection can't practically/reliably be uniquely mapped ...",
-   "author": "davidgo",
-   "url": "https://superuser.com/a/1618505",
+   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
+   "question": "I just set up a Google Chromecast using the Google Home app on my iPhone. Then I tried the Cast feature in the Chrome browser on my Windows 10 laptop PC, which is connected to the same Wi-Fi network as the Chromecast, and got a \"No devices found\" error in the Cast tab. How do I get Chrome on my PC to find my Chromecast?",
+   "answer": "I resolved the error by right-clicking on the casting icon and clicking on the \"Optimize fullscreen videos\" option. Now the Cast tab displays my Chromecast device. Another thing that may cause the \"No devices found\" error is if you are connected to a VPN.",
+   "author": "pacoverflow",
+   "url": "https://superuser.com/a/1512791",
    "site": "superuser.com"
-  },
-  {
-   "for": "Game console says NAT type strict or double NAT",
-   "question": "I have been playing Call of Duty MW3 on the PC. I'm connected wirelessly and when I do this my NAT type is open. When I disable my wireless and connect using an Ethernet cable to same router, the NAT type is strict. I have uPnP enabled on the router. Is there any reason why wireless would be open and wired strict? It's the same router so I imagine it should be the same NAT type no matter how you connect to it.",
-   "answer": "While MW3's UPnP compatibility with various routers is indeed spotty at best, the question does not contain enough details about the router settings to provide an authoritative answer. Based on my best guess from what little information provided, as it seems unlikely for the UPnP to treat the two connections differently in and of itself, it would seem that you have different settings for one of your connections than the other. This could be the case if you setup a static IP and/or port forwarding for your wireless adapter, but did not do so for your wired adapter. Your wireless and wired connections will have different physical addresses on the adapters and as such will be treated differently by your router. You will need to have the \"same\" settings for both in the router in ...",
-   "author": "Community",
-   "url": "https://superuser.com/a/461890",
-   "site": "superuser.com"
-  },
-  {
-   "for": "Game console says NAT type strict or double NAT",
-   "question": "I have played a couple of games using the online games options in Watch Dogs, however today whenever I try to join a game I get the error \"Unable to connect to public sessions. Please check your NAT type\" as follows; My current network configuration is with me behind a router with UPnP enabled but for diagnostic purposes I have tested this both with my PC in the DMZ with no firewall enabled and using PPPOA with no firewall enabled so this doesn't seem to be an issue on my end. Since ...",
-   "answer": "I disabled every network adapter I had installed except for the one required for internet access. I had VMWare Workstation installed, the adapters of which seemed to be the culprit. I don't recommend forwarding ports unless you're aware of the security implementations of doing such (especially :80 and :443).",
-   "author": "Mark Henderson",
-   "url": "https://gaming.stackexchange.com/a/170076",
-   "site": "gaming.stackexchange.com"
   },
   {
    "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
@@ -105,14 +89,6 @@
    "author": "Luis Alvarado",
    "url": "https://askubuntu.com/a/1081031",
    "site": "askubuntu.com"
-  },
-  {
-   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
-   "question": "I just set up a Google Chromecast using the Google Home app on my iPhone. Then I tried the Cast feature in the Chrome browser on my Windows 10 laptop PC, which is connected to the same Wi-Fi network as the Chromecast, and got a \"No devices found\" error in the Cast tab. How do I get Chrome on my PC to find my Chromecast?",
-   "answer": "I resolved the error by right-clicking on the casting icon and clicking on the \"Optimize fullscreen videos\" option. Now the Cast tab displays my Chromecast device. Another thing that may cause the \"No devices found\" error is if you are connected to a VPN.",
-   "author": "pacoverflow",
-   "url": "https://superuser.com/a/1512791",
-   "site": "superuser.com"
   },
   {
    "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
@@ -145,9 +121,177 @@
    "author": "sickgemini",
    "url": "https://android.stackexchange.com/a/12473",
    "site": "android.stackexchange.com"
+  },
+  {
+   "for": "Mesh Wi-Fi and the provider's router both handing out addresses (bridge mode)",
+   "question": "My cable provider shipped a new modem which includes WLAN, and thus also a router. It hands out 192.168.0.X adresses via DHCP. My Airport's WAN side is connected to this router, and gets an address out of the above range. The ISP's router has no address reservation facility, so the address that the Airport gets can vary. The Airport is configured to hand out 192.168.243.X addresses via it's own DHCP server. As expected it complains about \"double NAT\". For the moment I have fixed the ...",
+   "answer": "Out of the box, the Airport (and Apple's Time Capsule) insist that there not be two NAT/DHCP devices chained in a row. You're trying to do this, one being your broadband router, and the other your Airport. In this situation, the Airport will insist on being in bridging mode and letting the broadband router be the DHCP server. The Airport detects this situation by looking at the IP address it gets. If it is one in a number of known ranges like 192.168.x.x, 172.x.x.x, or 10.x.x.x, it will balk. So the way you get around this is by having your broadband router give out addresses in a range that's safe but not knows as a \"private\" address range. I found an article [1] recommending a block of addresses designated for \"testing\" purposes in the Amateur Packet Radio network (AMPRNet). ...",
+   "author": "thinkling",
+   "url": "https://apple.stackexchange.com/a/262980",
+   "site": "apple.stackexchange.com"
+  },
+  {
+   "for": "Mesh Wi-Fi and the provider's router both handing out addresses (bridge mode)",
+   "question": "I am interested if there is any practical difference between a mesh network, and setting the router to Access Point mode as described here: https://wiki.dd-wrt.com/wiki/index.php/Wireless_access_point Basically having two routers connected by wire with the main router as DHCP server. What will happen if I set the same SSID/password on both and set each network on different channel? Will that be the same or similar to having a mesh network? Any undesired consequences or disadvantages? ...",
+   "answer": "In Excel 2013, the following array formula should work: I1: =INDEX($A1:$G1,1,AGGREGATE(15,6,1/(LEN($A1:$G1)>0)*COLUMN($A1:H$1),COLUMN(INDEX($1:$1,1):INDEX($1:$1,COUNTA($A1:$G1))))) The `AGGREGATE` function returns an array of the column numbers that contain data (and the function has an argument to exclude errors, so we don't return the empty columns), and the `INDEX` function returns the value in those columns. In Excel 2013, you may need to \"confirm\" this array-formula (after selecting `I1:O1`) by holding down ctrl + shift while hitting enter. If you do this correctly, Excel will place braces `{...}` around the formula as observed in the formula bar, and you should see all the results You can then fill down as far as needed. NOTE If you don't want to use a CSE formula, you can ...",
+   "author": "Ron Rosenfeld",
+   "url": "https://superuser.com/a/1615863",
+   "site": "superuser.com"
+  },
+  {
+   "for": "Mesh Wi-Fi and the provider's router both handing out addresses (bridge mode)",
+   "question": "If I put a router in bridge mode, my understanding is that the dhcp function in that router is disabled and the IP address that we receive is actually being assigned by the main router. My question is if the main router acts as DHCP server for the bridged router, can the wifi broadcast protocol(802.11b/g/n/a/ac) also be taken from the main router? If not, how does wifi devices connected to the bridged router obtain ip address that are in subnet of main router as DHCP is disabled in ...",
+   "answer": "can the wifi broadcast protocol(802.11b/g/n/a/ac) also be taken from the main router? No, that doesn't make sense. It isn't a data protocol – it actually defines the how the radio signals are generated, so it's hardware-dependent and each Wi-Fi radio transmitter has its own setting for that, because older ones might be physically incapable of using newer modes. (So it is completely normal to have a \"mixed\" Wi-Fi network where newer APs use 802.11ac but older ones use 802.11n for example.) The 802.11 mode also has no relation whatsoever to IP address assignment. It just carries data; it doesn't even care whether it's carrying IP in the first place. If not, how does wifi devices connected to the bridged router obtain ip address that are in subnet of main router as DHCP is disabled ...",
+   "author": "user1686",
+   "url": "https://superuser.com/a/1507943",
+   "site": "superuser.com"
   }
  ],
  "learned": [
+  {
+   "lap": 60,
+   "topic": "Clogged drains",
+   "question": "Our shower drain appears to be clogged and is draining slowly. What product can I use to safely clear the drain without damaging our septic system? According to Drano's site (http://www.drano.com/unclog-drain/), they're septic safe but I'm still a little skeptical... -M",
+   "answer": "I stay away from chemical solutions all together. I have had reasonably good luck with using a drain snare to snag most of the hair in my tub drain. Every few months, I will shoot one down the drain if I see it getting a little slow. This will normally clear things up without any further intervention. When that fails, I usually move towards using a hand crank drain auger. This will allow you to get further down and (usually) past the trap. If that fails, then there is something more serious going on, and pouring a bunch of caustic chemicals down the drain isn't going to help the situation (especially if you need to eventually open up the pipe to inspect further).",
+   "author": "James Van Huis",
+   "url": "https://diy.stackexchange.com/a/3105",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 60,
+   "topic": "Clogged drains",
+   "question": "If I wash my tools (knives and mud pan) in my laundry tub/sink after use, will the drywall mud clog my drain pipes?",
+   "answer": "I think it would depend on the amount of compound you're putting down the drain, what size drain, how much water is used to flush the tools, and probably a few other factors I haven't thought of. Though typically it's not a problem, as long as you're not pouring a whole tray of mud down the drain. Scoop out any left over mud from your tray/hawk, and throw it away. Then rinse all the tools thoroughly. NOTE: If you're using premixed compound, never put unused mud back in the bucket. Once the mud is out of the bucket, either use it, or toss it.",
+   "author": "Tester101",
+   "url": "https://diy.stackexchange.com/a/75718",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 60,
+   "topic": "Clogged drains",
+   "question": "I have a garage disposal installed in my kitchen double sink. The pipe that comes out of the garbage disposal is horizontal to the main vertical pipe before it goes to the p trap. The t joint is baffled, and I am not a fan of this arrangement since it clogs quite often. (once in 6 months) This causes a big problem for me since the dish waster is connected to the garbage disposal. How could I reconfigure this plumbing without the baffled t?",
+   "answer": "When I am doing a disposal install (non professional but at least 10 for friends and family) I do a double 90 right away and slope drain down a bit from there. After doing the double 90s you don't need that much slope but given you will potentially have food items I would maybe go 1/2\" down overall on your straight into the T. Also BMitch is right. The AAV I think by code is supposed to be on the surface but that is another question.",
+   "author": "DMoore",
+   "url": "https://diy.stackexchange.com/a/31084",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 60,
+   "topic": "Clogged drains",
+   "question": "A little too eager I bought a drain auger in order to clear out a constantly / randomly backing up toilet. After I got it home I thought I should then do research and I realized there is a completely different auger just for toilets. So, can I use a drain auger on a toilet clog?",
+   "answer": "The toilet auger is designed to protect the visible finish at the bottom of your toilet where a drain auger could leave scratch marks. It's also possible for a drain auger to get twisted inside of the large diameter of the toilet drain. Given the issues with the drain auger, I'd recommend going back and getting one designed for the toilet.",
+   "author": "BMitch",
+   "url": "https://diy.stackexchange.com/a/16797",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 59,
+   "topic": "Network cables",
+   "question": "I am planning to use Cat.6 RJ45 pass through connectors in an office network with around 70 LAN cables. I am worrying if the copper wire endings open in air will have any problems when humidity is high. The humidity in my region may be between 60% to 85%. Would anyone please kindly share your experience in the stability and performance on using this kind of plugs? Many thanks!",
+   "answer": "I found the specification from one of the manufacturer of Cat.6 RJ45 pass through connectors. It stated that the relative humidity of operation environment has to be under 60% and no water vapor condensation. The climate in my region is too humid to use this pass through connectors. Thank you very much for Ron and Zac67 expert advice!",
+   "author": "Christina Fung",
+   "url": "https://networkengineering.stackexchange.com/a/74260",
+   "site": "networkengineering.stackexchange.com"
+  },
+  {
+   "lap": 59,
+   "topic": "Network cables",
+   "question": "I am thinking of using CAT6 cable to send video and power to CCTV cameras. I know that CAT6 cable can carry the video signal, but I want to know if I can also pass the power to cameras via one pair of wires of the Ethernet cable.",
+   "answer": "Yes, as long as your device supports PoE (Power over Ethernet). You'll also need a switch that supports PoE or you'll need to add PoE to the line with an adapter.",
+   "author": "Frazell Thomas",
+   "url": "https://superuser.com/a/433210",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 59,
+   "topic": "Network cables",
+   "question": "What's the physical difference between category 5 and 6 patch panel? Do the connectors are different? Why they are more expensive? Can I use cat. 5 rated patch panel with category 6 cabling? I'm talking about unshielded network.",
+   "answer": "The only difference between the two are that one has better shielding than the other and has been tested to higher specifications (up to 10 Gbit / s)",
+   "author": "RayQuang",
+   "url": "https://serverfault.com/a/210842",
+   "site": "serverfault.com"
+  },
+  {
+   "lap": 59,
+   "topic": "Network cables",
+   "question": "I have a wireless router on the first floor of my building and I want to extend it to use the internet on the third floor of the same building, I am thinking to get a log network cable from it till the third floor, but what is the device i will need to run the wireless in the third floor, should i buy a new wireless router and attach to it or what?",
+   "answer": "You need a wireless access point. You don't need a router as that has software to control the network which you don't need in this case, though you can use one if that's what you already have. The access point just connects to the network cable you run up from your router. It may even come with other network ports so you can use it as a wired switch as well. The access point should have the same SSID as your main wireless network, but should operate on a different frequency so it doesn't interfere with your main wireless router.",
+   "author": "ChrisF",
+   "url": "https://superuser.com/a/555263",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 58,
+   "topic": "Slow computers",
+   "question": "I have downloaded UBUNTU 13.10 32 Bit version and installed it. I would like to have it in the German language but dont't know how to change the language. Prior to that I had the 64 Bit version in German installed, but had to uninstall it because the computer ist too slow. If there is no other way, I can use it in English too, but it would be more comfortable for me to use the German language. Thank for any help! Bringfried",
+   "answer": "Open your control center: gnome-control-center & Find the Language Support tool (under Personal settings). Click on Install/Remove Languages.... Find German and select it. Click Apply Changes After the procedure you will be able to select German as the primary language.",
+   "author": "Danatela",
+   "url": "https://askubuntu.com/a/462194",
+   "site": "askubuntu.com"
+  },
+  {
+   "lap": 58,
+   "topic": "Slow computers",
+   "question": "I have a hp notebook(2015 model) 1.4 Ghz processor dual core 4gb ram 500 GB hard disk using ubuntu 14.04 and tried running applications like android studio and blender but all don't work well(android studio is slow and at times returns no result in the emulator[google nexus] blender has trouble rendering like objects in motion).what kind of linux os can i use to have the best out of this laptop?",
+   "answer": "Underlying issue here is 1.4 GHz dual core is a pretty slow computer by today's standards. Lubuntu might help a bit, and if the computer has a GPU, loading the appropriate driver will help some, but the baseline is, you've got a computer with 2006 specs, even though it was made in 2015. It's not going to do well with high load programs like Blender.",
+   "author": "Zeiss Ikon",
+   "url": "https://askubuntu.com/a/888848",
+   "site": "askubuntu.com"
+  },
+  {
+   "lap": 58,
+   "topic": "Slow computers",
+   "question": "my laptop's internal harddrive is a bit slow. I looked at the drive properties and there are two options: [X] Enable write caching on the device [ ] Turn off windows write-cache buffer flushing on the device As you can see, the first option is checked already, but the second option isn't. I've heard the second option can really speed things up, but it also sounds very risky. Is it safe to do on a laptop that rarely is off of AC power? (but still has battery as well)",
+   "answer": "Yes it is safe. Windows never uses up all of the battery power. When the battery level reaches a certain minimum (~6-7%), it automatically flushes drive caches and hibernates. It does this before the battery level is too low to hibernate which requires a certain amount of “juice” to spin the hard-drive long enough to copy the RAM to disk.",
+   "author": "Synetech",
+   "url": "https://superuser.com/a/467428",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 58,
+   "topic": "Slow computers",
+   "question": "I have a Lenovo Yoga 2. The specs are the following: - Intel i7 Processor (2.6 GHz) - 225GB SSD, 25GB Hard drive - Windows 10 - 8GB RAM I want to dual boot a good version of Ubuntu. I had the following questions. 1. Given the specs, will dual booting slow down my computer in any way? 2. Any suggestions on the best Ubuntu image to use? 3. How much resources on my computer will this use up?",
+   "answer": "First of all I suggest you to test Ubuntu 14.04 Long Term Support in a USB live stick. If everything is fine go ahead and install it. If you have minor problem testing it, you can ask here for help or google the problem to solve it. I have installed it with plenty of software and games and it uses right now 10 GB of HD space. Making dual boot the only resource it use is the HDD space. When you boot in windows, Ubuntu doesn't use RAM or anything. The little added time the PC takes is when you have to decide on which OS you want to boot.",
+   "author": "Orange Beret",
+   "url": "https://askubuntu.com/a/751743",
+   "site": "askubuntu.com"
+  },
+  {
+   "lap": 57,
+   "topic": "Smart home, cameras and doorbells",
+   "question": "So I've been replacing most of the switches at home to smart switches and ran into one I can't figure out. It's wired like this: Here's a pic of the switch (Circled in drawing) Can I even put a smartswitch here? There is a ground wire, but it's grounded to the box the switch is in. When I disconnect the switch, I have no power to either outlet and obviously the light and ceiling fan. TIA!",
+   "answer": "The 2 blacks at the bottom will be the live from the breaker and the live to the outlets. There will be another place where the wire continues to the other outlet. The red and black are going to the fan/light. The reason for 2 wires being switched is to allow easy upgrade from single switch to a combo switch that controls the light and fan separately. The whites are the neutral. So the smart switch will take line in from the bottom black which will need to be wirenutted and pigtailed if the switch doesn't allow 2 wires per connection. The neutral will be an addition white in the bundle of neutrals. And the switched out will be the red/black combo (again wirenut as needed).",
+   "author": "ratchet freak",
+   "url": "https://diy.stackexchange.com/a/164738",
+   "site": "diy.stackexchange.com"
+  },
+  {
+   "lap": 57,
+   "topic": "Smart home, cameras and doorbells",
+   "question": "In the \"Come Fly With Me\" quest chain, I just finished clearing the basement of nightkin and sent Harland away. After going back upstairs, I can't open the research labs door to talk to the ghoul Jason again because I don't have the key. Using the intercom only allows me to be told \"stop messing around with the intercom\". (Also, the lock is not pick-able.)",
+   "answer": "According to the comments, the 3-day trick does not work here. You've definitely hit a glitch, one which is now accounted for on the Wiki. Thus, you're probably looking at reloading a saved game from before starting the quest, if you have one available. Sorry.",
+   "author": "John Rudy",
+   "url": "https://gaming.stackexchange.com/a/11656",
+   "site": "gaming.stackexchange.com"
+  },
+  {
+   "lap": 57,
+   "topic": "Smart home, cameras and doorbells",
+   "question": "I have a network where a router connects an IP camera and a Windows 11 host machine. The host machine contains a VMware virtual machine Linux NAS server (shown below). The NAS could only find IP cameras in its local network. How could I connect the camera to the virtual machine NAT network adapter network to let the virtual machine see it as a local device? (The VMWare network has to be set to NAT mode for other applications.)",
+   "answer": "Another possible solution is to set all the devices on the 192.168.x.x ranges with a subnet mask of 255.255.0.0. This should allow all the devices to see each using Layer 2 and their MAC addresses so it shouldn't require special routing or gateway changes.",
+   "author": "spaceman-spiff",
+   "url": "https://superuser.com/a/1688787",
+   "site": "superuser.com"
+  },
+  {
+   "lap": 57,
+   "topic": "Smart home, cameras and doorbells",
+   "question": "I must find some documentation for a Surecom EP-824DX-CS (24-Port 100/10M N-Way 19\" Rach-Mount Smart Switch) in order to find the capabilities of the device, but the most important is the console port pinout (DB-9 male). Also, the device has some sort of administration method (telnet/http) ?",
+   "answer": "I found an FTP repository that has all their manuals: ftp://ftp.ral.ro/Public/Support/surecom/Manual/ More specifically, the EP-824DX-CS manual is split in the two following files: - ftp://ftp.ral.ro/Public/Support/surecom/Manual/824DXCS-1.pdf - ftp://ftp.ral.ro/Public/Support/surecom/Manual/824DXCS-2.pdf",
+   "author": "T0xicCode",
+   "url": "https://serverfault.com/a/585005",
+   "site": "serverfault.com"
+  },
   {
    "lap": 56,
    "topic": "Appliances",
@@ -183,114 +327,6 @@
    "author": "Nathan",
    "url": "https://diy.stackexchange.com/a/47925",
    "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 55,
-   "topic": "Phones and tablets",
-   "question": "The battery percentage on my tablet has reached 30%, which is still reporting as about 11 hours left before it goes flat. However, my Dropbox app has stopped uploading files reporting: Camera Upload (x left): Low battery, charge to resume I'm not anywhere near anything I can use to start it but I want it to continue uploading screenshots I take in the mean time. How can I force Dropbox to upload even if the charge is low?",
-   "answer": "Currently the official Dropbox app doesn't support automatic camera upload if you have charge less than 30%. You can do it manually though or through a browser. Only 3rd party apps like DropSync can upload when it is at low charge.",
-   "author": "Karan Raj Baruah",
-   "url": "https://android.stackexchange.com/a/59407",
-   "site": "android.stackexchange.com"
-  },
-  {
-   "lap": 55,
-   "topic": "Phones and tablets",
-   "question": "My Samsung Galaxy S6 with Android 6.0.1 always dims the screen when hitting 5% remaining battery. This is very bad in bright sunlight because the screen gets so dark that it's impossible to use the phone and pure guesswork to brighten it again. This “feature“ seems to override both auto and manual brightness setting. It also happens irrespective of power saving mode on/off. How can I stop it from doing this?",
-   "answer": "That feature is built into the kernel. You would need an unlocked boot loader and a custom recovery. Then you could flash a different kernel or custom rom to achieve this.",
-   "author": "4in6",
-   "url": "https://android.stackexchange.com/a/234607",
-   "site": "android.stackexchange.com"
-  },
-  {
-   "lap": 55,
-   "topic": "Phones and tablets",
-   "question": "I use tunein radio app in the morning. After my use, I close it via exit button, and don't use it for rest of the day. But hours after the use, I have observed it draining over 10% of my battery. I have tried options like force stop, and even reboot - but issue still persists. Notifications for this app are turned off. No other alarms / reminders set. I'm on kitkat 4.4.4 / CyanogenMod 11s",
-   "answer": "One more way- Install AIO Toolbox, its a nice tool, freely available. From there remove the app from startup/boot list. Use your radio app only when you need. Also you have to clean up your memory on regular interval for refreshing RAM. Update: Not sure but might be a help. Download JRummy Rom Toolbox and from there goto StartUp Manager. From there You can see the threads opened by the radio app. Disable all threads. I am not sure , If free version of the app has feature as I am using paid version, downloaded from BlackMart.",
-   "author": "See-Sharp",
-   "url": "https://android.stackexchange.com/a/82985",
-   "site": "android.stackexchange.com"
-  },
-  {
-   "lap": 55,
-   "topic": "Phones and tablets",
-   "question": "I have Xolo x900 phone. I have settings to set the processor frequency. It is defaulted to 600mhz, yet my phone has a maximum of 1.6Ghz. Can I change to 1.6 GHz? What would be the side effects of increasing the frequency? Will it overheat, drain my battery? Also, would like to know what would be the advantages on increased frequency.",
-   "answer": "Setting frequency to high end may cause problems like. 1.Heating up phone. 2.burn battery. 3.Even you may damage your phone completely. Over-clocking frequency will speed up your phone's performance.",
-   "author": "Akhil",
-   "url": "https://android.stackexchange.com/a/33436",
-   "site": "android.stackexchange.com"
-  },
-  {
-   "lap": 54,
-   "topic": "Printers and scanners",
-   "question": "I'm using Samsung XPress 2070FW over WiFi and I cannot get the printer to scan using the on-the-printer scan to pc function. The error message is \"Scan to PC not available\". However, scanning using the PC (sane) works fine. The driver is the unified one for the model, but there's no interface like the one of windows so I cannot tweak scanning on Ubuntu. Anyone encountered a similar problem?",
-   "answer": "Your best bet is to ask HP to release an application similar to Windows for Linux. This is a good place to start: - HP Developers - HP Linux printing and scanning In this Ask Ubuntu question it is asked: - What should one install to make Ubuntu fully support the HP printer and/or scanner? The answer there is to use: sudo apt-get install hplip hplip-gui However the full answer is more complicated than just the simple command If you can't get help direct from HP you can try using `wine` to run the Windows application inside Linux: - How to Use a Printer Through Wine",
-   "author": "WinEunuuchs2Unix",
-   "url": "https://askubuntu.com/a/1158217",
-   "site": "askubuntu.com"
-  },
-  {
-   "lap": 54,
-   "topic": "Printers and scanners",
-   "question": "I recently got a Canon PIXMA MG6320 printer and I love it, but I can't seem to get it to print on Ubuntu 12.10. I went through the standard setup, and it connected fine, until time came to print. I looked online for drivers, but there were none for Ubuntu or Linux in general. Thanks in advance, Rain",
-   "answer": "This site is from Canon Australia and it has both scan and print drivers for Canon MG6300 series printers. For Ubuntu choose the Debian drivers. MG6360 printer driver download page - Australia MG6340 printer driver download page - UK It has been my experience that Canon USA doesn't support Linux, but often you can find suitable Linux drivers at other Canon locations.",
-   "author": "explorer716",
-   "url": "https://askubuntu.com/a/259725",
-   "site": "askubuntu.com"
-  },
-  {
-   "lap": 54,
-   "topic": "Printers and scanners",
-   "question": "I installed 12.04LTS and have a DeskJet 1125C connected through USB. The problem: Sometimes it does not print - in print jobs is status Pending/Processing but print does not start. I discovered if I print some documents then next document simply doesn't print with status processing or status pending. The only way is to disconnect printer from USB and immediately reconnect then works OK some times.",
-   "answer": "In case it helps anyone, I have these same symptoms (print jobs go to pending and never print) unless my printer is turned on after Ubuntu starts up. Therefore, if I have print jobs pending, turning the printer off and then on again is enough to get them going.",
-   "author": "Josh Johnson",
-   "url": "https://askubuntu.com/a/271198",
-   "site": "askubuntu.com"
-  },
-  {
-   "lap": 54,
-   "topic": "Printers and scanners",
-   "question": "I have a HP LaserJet P1102, I am trying to install it connected via USB cable to my NAS, I can not find my P1102 in my Mac, instead it was showing \"usbprinter1@diskstation\". If this printer is selected the printing window shows sending and printing but the printer does not print at all. Any help is more than welcome",
-   "answer": "Got HP LaserJet Pro P1102 connected to Synology DS110j to print from Mac through LPD. Download and install driver pack from Apple (https://support.apple.com/kb/DL907). System Preferences, Printers & Scanners, \"+\", Add Printer or Scanner..., IP tab. Address - IP address or network name of DiskStation, Protocol - Line Printer Daemon - LPD, Queue - usbprinter1 (queue name can be found in DS's control panel, external devices, printers, name). Name, Location - choose by yourself. Use - Select software..., HP LaserJet Professional P1100, 6.9. That's all, print test page and enjoy.",
-   "author": "Aleksey Blokhin",
-   "url": "https://superuser.com/a/1133126",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 53,
-   "topic": "Overheating and fan noise",
-   "question": "This morning I noticed that my laptop fan was cycling on and off faster than normal.. then I noticed that I had forgotten to plug in the AC charger. Is is possible that running off a battery makes the laptop run hotter? I guess my question is: are the various PSUs and regulators in the laptop working harder when I run off battery or AC, or should it make no difference? I'm using an HP Elitebook 8570p.",
-   "answer": "Yes, running off a battery can make a laptop run hotter (but it is equally likely that more aggressive power management causing the fan to be \"more responsive\" to heat buildups for short periods) It is possible that as you are discharging it, the battery is getting hot (because of the internal resistance of the battery), so more cooling is necessary. The PSU's and regulators are not working as hard when you are running off battery as when you are running of mains - If you think about it, if a battery is not fully charged the PSU needs to draw MORE power when running on mains as it needs to charge the battery.",
-   "author": "davidgo",
-   "url": "https://superuser.com/a/564545",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 53,
-   "topic": "Overheating and fan noise",
-   "question": "I am removing the fan from the notebook listed above due to annoying fan noise. Will the computer boot with the fan unplugged? The tachometer of the fan is not sending any signals.",
-   "answer": "The laptop will probably not start because of a Fan Error. That is common. Do NOT remove a laptop Fan as that will cause the CPU to overheat.",
-   "author": "John",
-   "url": "https://superuser.com/a/1634848",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 53,
-   "topic": "Overheating and fan noise",
-   "question": "I wonder which case is more harmful: high percentage of usage (>90%) vs high temperature (> 70 or 80 celcius degree), both for several hours? I only know high temperature is bad, but I am not sure about high percentage of CPU usage. If one can choose between \"higher usage and lower temperature\" vs \"lower usage and higher temperature\", by for example scaling CPU frequency and using command cpulimit in Ubuntu, what is the recommendation for choice?",
-   "answer": "High percentage of CPU usage should not be harmful, since CPUs does not have any moving parts, that degrade after some amount of usage. Theoretically it could, but I've yet to see a failed CPU because of high usage. (You can even safely use them 24/7/365.) Heat is another problem which will reduce CPU life. (Another one is overclocking.) It correlates with usage and the more heat is produced, the shorter the lifetime. But again, appropriate cooling that keeps temperatures in the „middle region” of the specification range will enable continuous usage. In my opinion it boils down to this: if you can keep the temperature low, the percentage of the usage does not matter.",
-   "author": "lgarzo",
-   "url": "https://superuser.com/a/432386",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 53,
-   "topic": "Overheating and fan noise",
-   "question": "I have a VPCF111FX VAIO laptop. Since I first bought it, even during low CPU usage, very hot air is blowing from its fan. The fan is also very noisy. Sony published some BIOS update for it, and I installed it but it was not effective. Is there any solution?",
-   "answer": "You laptop is properly got too much dust in the cooler. 1st purchase some thermal paste (Cooling paste...). 2nd, dissemble you laptop I think yours is also unibody like my Vaio, it's easy to dissemble it. 3rd, take out the fan and the cooler, rust off the dust from the cooler you should use a vacuum cleaner to clean it. 4th, scrape off the old thermal paste from the cooler, cpu and the chipset - graphics card with a credit card and rust of by apply some isopropyl alcohol, after that apply thermal paste to your cpu and chipset. 5th, install your fan and cooler then resemble your laptop. Check your fan is working properly or not.",
-   "author": "Nam Phung",
-   "url": "https://superuser.com/a/543675",
-   "site": "superuser.com"
   }
  ]
 }
