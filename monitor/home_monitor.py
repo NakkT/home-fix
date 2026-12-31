@@ -540,6 +540,9 @@ def make_handler(monitor):
     site = SITE_DIR if SITE_DIR.exists() else None
 
     class Handler(SimpleHTTPRequestHandler):
+        # Windows can label these wrongly, and then the browser refuses to run them.
+        extensions_map = {**SimpleHTTPRequestHandler.extensions_map, ".js": "text/javascript", ".mjs": "text/javascript", ".wasm": "application/wasm"}
+
         def __init__(self, *a, **kw):
             super().__init__(*a, directory=str(site or SITE_DIR), **kw)
 

@@ -21,11 +21,14 @@ each day.
 # (what this step is, the files that do it, how it works)
 STEPS = [
     ('The guides',
-     ['fix/data.js'],
+     ['fix/data.py'],
      'Every hand-written guide is plain data: urgency, safety warnings, quick checks, steps and tips. Adding a guide means adding one entry.'),
     ('The website',
-     ['fix/index.html', 'fix/app.js', 'fix/style.css'],
+     ['fix/index.html', 'fix/app.py', 'fix/style.css'],
      'One page with no build step. The part after # in the address picks the screen. Search scores each guide by matching words, with titles counting most.'),
+    ('Running Python in the browser',
+     ['fix/boot.js', 'fix/vendor/micropython/micropython.wasm'],
+     'Browsers only run JavaScript by themselves. boot.js loads MicroPython, a small Python built to run in web pages, hands it the .py files and imports them.'),
     ('Working offline',
      ['fix/sw.js', 'fix/manifest.webmanifest'],
      "A service worker saves the site in the browser, so it still opens when the internet is down. The agent's notes are fetched fresh first."),

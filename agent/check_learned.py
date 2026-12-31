@@ -10,6 +10,7 @@ problem and exits 1, including advice that looks unsafe to do yourself
 Uses only the Python standard library.
 """
 
+import ast
 import json
 import re
 import sys
@@ -18,7 +19,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LEARNED = ROOT / "fix" / "learned.json"
-DATA = ROOT / "fix" / "data.js"
+DATA = ROOT / "fix" / "data.py"
 
 CATS = {"net", "elec", "plumb", "hvac", "appl", "house"}
 URGENCY = {"now", "soon", "whenever"}
@@ -49,6 +50,14 @@ RED_FLAGS = [
 ]
 
 errors, warnings = [], []
+
+
+def builtin_guide_ids():
+    """The ids in data.py's GUIDES list, read without running the file."""
+    for node in ast.parse(DATA.read_text(encoding="utf-8")).body:
+        if isinstance(node, ast.Assign) and getattr(node.targets[0], "id", "") == "GUIDES":
+            return {g["id"] for g in ast.literal_eval(node.value)}
+    return set()
 
 
 def err(where, msg):
@@ -274,9 +283,9 @@ def main():
         return 1
     if len(raw) > 1_000_000:
         err("fix/learned.json", "is over 1 MB; keep entries short")
-    builtin = set(re.findall(r'^\s*id: "([a-z0-9-]+)",', DATA.read_text(encoding="utf-8"), re.M))
+    builtin = builtin_guide_ids()
     if len(builtin) < 10:
-        err("fix/data.js", "couldn't read the built-in guide ids")
+        err("fix/data.py", "couldn't read the built-in guide ids")
 
     shapes = {"agent": dict, "queue": list, "log": list, "checks": list, "fixer_lessons": list, "guides": list, "updates": list}
     for key, typ in shapes.items():

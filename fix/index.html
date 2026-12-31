@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <!-- Only this site's own script files may run. connect-src is wide because a home monitor can be at any home address. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' http: https:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' http: https:; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Something broke at home? Check your home network, find the problem, and follow plain-language fixes that real people use.">
 <meta name="theme-color" content="#14532d">
@@ -41,7 +41,6 @@
   <p>These guides are general advice for common problems. When a step involves gas, high voltage or anything you're not comfortable with, call a licensed pro. In an emergency, call 911.</p>
   <p id="offline-note" class="muted"></p>
 </footer>
-<script src="data.js"></script>
-<script src="app.js"></script>
+<script type="module" src="boot.js" data-heap="16" data-py="data.py app.py" data-main="app"></script>
 </body>
 </html>
