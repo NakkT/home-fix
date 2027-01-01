@@ -15,6 +15,7 @@ Pages (all in the URL hash, so they work on GitHub Pages):
   #/p/<id>      one fix guide
   #/agent       everything the AI agent has learned
   #/house       my house notes (saved on this device only)
+  #/thermostats Nest thermostats (only on the page the home monitor serves)
   #/how         how this site works
 """
 
@@ -992,6 +993,8 @@ def page_how():
         </ol>
         <p>The first broken link explains everything after it. Router silent and internet silent? Then the router is the problem, not the internet. Router answers but the internet doesn't? Then it's the modem or provider. If everything answers, the page says there are no major problems.</p>
         <p>The monitor also keeps a history of every problem with when it started and ended, which is exactly what your internet provider asks for.</p>
+        <h2>Nest thermostats</h2>
+        <p>The home monitor can also show your Google Nest thermostats and change their temperature. It keeps your Google sign-in on that computer and talks to Google for you, so this public website never sees your thermostats. Phones on your Wi-Fi need a one-time code from that computer first, and other websites are always refused.</p>
         <h2>“What people say worked”</h2>
         <p>Each guide has the fixes homeowners report most often in communities like r/HomeNetworking, r/Plumbing and r/hvacadvice, written in plain language, with links straight to real threads and videos about the same problem.</p>
         <h2>The AI agents</h2>
@@ -1249,6 +1252,277 @@ def not_found():
 
 
 # --------------------------------------------------------------------
+# Nest thermostats. Only the page served by the home monitor can use
+# them: the monitor holds the Google sign-in and does the talking
+# (monitor/nest.py). The public website never asks for them.
+# --------------------------------------------------------------------
+
+AT_HOME = js.location.protocol == "http:"
+MODE_NAMES = {"HEAT": "Heat", "COOL": "Cool", "HEATCOOL": "Heat and cool"}
+DOING = {"HEATING": ("Heating now", "u-now"), "COOLING": ("Cooling now", "u-ai"), "OFF": ("Idle", "u-low")}
+
+
+class nest:
+    data = None
+    wanted = {}     # thermostat id: {"heat": shown degrees, "cool": ...} not sent yet
+    busy = False
+    message = ""    # the last problem
+    code = None     # a phone code to show
+    edit = False    # filling in the three Google values again
+    drawn = None
+
+
+async def nest_get():
+    try:
+        res = await fetch_timeout("/api/nest", 25000, redirect="error")
+        data = from_browser(await res.json()) if res.ok else None
+    except Exception:
+        data = None
+    nest.data = data if isinstance(data, dict) else {"state": "offline"}
+
+
+async def refresh_nest():
+    if nest.busy or find("#nest") is None:
+        return
+    await nest_get()
+    draw_nest()
+
+
+async def nest_send(action, **values):
+    """Ask the monitor to do something. Returns its answer, or None if it didn't work."""
+    if nest.busy:
+        return None
+    nest.busy, nest.message = True, ""
+    draw_nest()
+    answer = None
+    try:
+        headers = js.Object.new()
+        js.Reflect.set(headers, "Content-Type", "application/json")
+        res = await fetch_timeout("/api/nest/" + action, 25000, method="POST", headers=headers, body=json.dumps(values))
+        data = from_browser(await res.json())
+        if res.ok:
+            answer = data
+        else:
+            nest.message = text_of(data.get("error")) or "That didn't work."
+    except Exception:
+        nest.message = "The home monitor didn't answer. Is it still running?"
+    await nest_get()
+    nest.busy = False
+    draw_nest()
+    return answer
+
+
+def shown(celsius, scale):
+    """Degrees the way the thermostat shows them: whole °F or half °C."""
+    return rounded(celsius * 9 / 5 + 32) if scale == "F" else rounded(celsius * 2) / 2
+
+
+def to_celsius(degrees, scale):
+    return (degrees - 32) * 5 / 9 if scale == "F" else degrees
+
+
+def degrees(value):
+    return str(int(value)) if value == int(value) else str(value)
+
+
+def nest_goal(t, which):
+    """The setting on screen: what you've picked, or what the thermostat has."""
+    picked = nest.wanted.get(t["id"], {}).get(which)
+    return picked if picked is not None else shown(number(t[which]), t["scale"])
+
+
+def thermostat_html(t):
+    scale = "C" if t.get("scale") == "C" else "F"
+    key = esc(t["id"])
+    off = "disabled" if nest.busy else ""
+    now = "–" if t.get("now") is None else degrees(shown(number(t["now"]), scale)) + "°"
+    label, style = DOING.get(t.get("doing"), DOING["OFF"])
+    facts = MODE_NAMES.get(t.get("mode"), "Off")
+    if t.get("humidity") is not None:
+        facts += f" · {number(t['humidity'])}% humidity"
+    goals = [(w, n) for w, n in (("heat", "Heat to"), ("cool", "Cool to")) if t.get(w) is not None]
+    if not t.get("online"):
+        label, style = "Offline", "u-now"
+        controls = '<p>This thermostat isn\'t connected to Wi-Fi, so it can\'t be changed from here. <a href="#/p/smart-device-offline">How to fix it</a></p>'
+    elif t.get("eco"):
+        kept = " and ".join([f"{n.lower()} {degrees(shown(number(t[w]), scale))}°" for w, n in goals])
+        kept = f" ({kept})" if kept else ""
+        controls = f'<p>Eco is on{kept}. Turn it off to set a temperature.</p><button class="btn small" id="on-{key}" data-act="nest-on" data-id="{key}" data-mode="" {off}>Turn off Eco</button>'
+    elif t.get("mode") == "OFF":
+        buttons = "".join([f'<button class="btn small" id="on-{key}-{esc(m)}" data-act="nest-on" data-id="{key}" data-mode="{esc(m)}" {off}>{MODE_NAMES[m]}</button>' for m in strs(t.get("modes")) if m in MODE_NAMES])
+        controls = f'<p>It\'s turned off. Turn it on to set a temperature:</p><div class="actions">{buttons}</div>'
+    else:
+        rows = []
+        for which, name in goals:
+            value = degrees(nest_goal(t, which))
+            rows.append(f"""<div class="dial" role="group" aria-label="{name}">
+              <span class="dial-name">{name}</span>
+              <button class="step" id="down-{which}-{key}" data-act="nest-step" data-id="{key}" data-which="{which}" data-by="-1" aria-label="Lower" {off}>−</button>
+              <output class="dial-now">{value}°</output>
+              <button class="step" id="up-{which}-{key}" data-act="nest-step" data-id="{key}" data-which="{which}" data-by="1" aria-label="Higher" {off}>+</button>
+            </div>""")
+        changed_it = t["id"] in nest.wanted
+        sending = "Sending…" if nest.busy and changed_it else "Set temperature"
+        controls = "".join(rows) + (f"""<div class="actions">
+              <button class="btn" id="set-{key}" data-act="nest-set" data-id="{key}" {off}>{sending}</button>
+              <button class="btn ghost" id="undo-{key}" data-act="nest-undo" data-id="{key}" {off}>Cancel</button>
+            </div>""" if changed_it else "")
+    return f"""
+      <section class="panel stat">
+        <div class="stat-head"><h2>{esc(t.get("name"))}</h2><span class="badge {style}">{label}</span></div>
+        <p class="stat-now"><strong>{now}</strong> <span class="muted">inside now · {facts}</span></p>
+        {controls}
+      </section>"""
+
+
+NEST_FIELDS = [("project_id", "Project ID", "text", "from the Device Access page"),
+               ("client_id", "Client ID", "text", "ends in .apps.googleusercontent.com"),
+               ("client_secret", "Client secret", "password", "shown next to the client ID")]
+
+
+def nest_setup_html(d):
+    boxes = "".join([f'<label><span>{label} <span class="muted small">{hint}</span></span><input name="{name}" type="{kind}" autocomplete="off" autocapitalize="off" spellcheck="false"></label>' for name, label, kind, hint in NEST_FIELDS])
+    link = lambda url, text: f'<a href="https://{url}" target="_blank" rel="noopener">{text}</a>'  # noqa: E731
+    return f"""
+      <section class="panel">
+        <h2>Connect your Nest thermostats</h2>
+        <p>You do this once. Google charges a <strong>one-time US$5 fee</strong>, which it doesn't refund. Use the same personal Google account as your Nest app. A work or school account won't do, and neither will an old Nest account that was never moved to Google.</p>
+        <ol class="setup">
+          <li>Open {link("console.nest.google.com/device-access", "Google's Device Access page")}, accept the terms and pay the $5. Leave that page open.</li>
+          <li>In {link("console.cloud.google.com/projectcreate", "Google Cloud")}, create a project called <em>Home Fix</em>. Then {link("console.cloud.google.com/apis/library/smartdevicemanagement.googleapis.com", "turn on the Smart Device Management API")} for it.</li>
+          <li>Open {link("console.cloud.google.com/auth/overview", "the sign-in settings")} and fill in the app name and your email. Choose <strong>External</strong>. Under <strong>Audience</strong>, add your own email as a test user.</li>
+          <li>Under <strong>Clients</strong>, create a client of type <strong>Web application</strong>. Add this as an authorized redirect URI, exactly:<br><code>{esc(d.get("redirect"))}</code></li>
+          <li>Back on the Device Access page, create a project and paste in the client ID. You can leave events off. It then shows a project ID.</li>
+          <li>Paste the three values here. They're saved on this computer only, so don't send them to anyone.</li>
+        </ol>
+        <form class="house" id="nest-setup">{boxes}</form>
+        <p class="actions"><button class="btn" data-act="nest-setup" {"disabled" if nest.busy else ""}>Save and continue</button></p>
+      </section>"""
+
+
+def nest_html():
+    d = nest.data
+    if not AT_HOME:
+        return """<section class="panel"><p>This is the public website, so thermostats can't be seen or changed here.</p>
+          <p>On the computer that runs your home monitor, open <a href="http://localhost:8765/#/thermostats">your own copy of this page</a>.</p></section>"""
+    if d is None:
+        return '<p class="muted">Looking for your thermostats…</p>'
+    off = "disabled" if nest.busy else ""
+    problem = nest.message or text_of(d.get("error"))
+    top = f'<p class="nest-problem" role="alert">{esc(problem)}</p>' if problem else ""
+    state = d.get("state")
+    if state == "offline":
+        return top + '<section class="panel"><p>The home monitor isn\'t answering. Check that it\'s running and up to date, then reload this page.</p></section>'
+    if state == "locked":
+        return top + f"""<section class="panel"><h2>Let this device change the thermostats</h2>
+          <p>On the computer that runs the home monitor, open <strong>Nest</strong> at the top and press <strong>Add a phone</strong>. Then type the code it shows:</p>
+          <form class="house" id="nest-pair"><label><span>Code</span><input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6"></label></form>
+          <p class="actions"><button class="btn" data-act="nest-pair" {off}>Use this code</button></p></section>"""
+    if state in ("setup", "signin") and not d.get("here"):
+        return top + '<section class="panel"><p>The thermostats need a Google sign-in. Open this page on the computer that runs the home monitor to do that.</p></section>'
+    if state == "setup" or nest.edit:
+        return top + nest_setup_html(d)
+    forget = f'<button class="link" data-act="nest-forget" {off}>Disconnect Nest</button>'
+    if state == "signin":
+        return top + f"""<section class="panel"><h2>Sign in with Google</h2>
+          <p>Switch on <strong>every thermostat</strong> Google lists. Google may warn that it hasn't verified the app. That's your own app, so choose Advanced and continue.</p>
+          <p class="actions"><button class="btn" data-act="nest-signin" {off}>Sign in with Google</button></p>
+          <p class="muted small">Asked to do this every week? Your Google app is still set to “Testing”. Under <a href="https://console.cloud.google.com/auth/audience" target="_blank" rel="noopener">Audience</a>, press Publish app, then sign in once more. Some people find that button greyed out. If so, the weekly sign-in stays.</p>
+          <p class="small"><button class="link" data-act="nest-edit">Change the three values</button> · {forget}</p></section>"""
+    found = dicts(d.get("thermostats"))
+    demo = '<p><span class="badge u-soon">demo</span> These are pretend thermostats. Nothing in your house changes.</p>' if d.get("pretend") else ""
+    body = "".join([thermostat_html(t) for t in found])
+    if not found and not problem:
+        body = '<section class="panel"><p>Google didn\'t list any thermostats. Sign in again and switch each one on.</p></section>'
+    foot = ""
+    if d.get("here"):
+        code = f'<p>Type this on the phone within 10 minutes. It works once.</p><p class="code">{esc(nest.code)}</p>' if nest.code else ""
+        again = "" if d.get("pretend") else f' · <button class="link" data-act="nest-signin" {off}>Sign in again</button> · {forget}'
+        foot = f'<section class="panel">{code}<p class="small"><button class="link" data-act="nest-code" {off}>Add a phone</button>{again}</p></section>'
+    return top + demo + body + foot
+
+
+def draw_nest():
+    """Redraw only when something changed, so typing isn't lost, and keep the keyboard's place."""
+    box = find("#nest")
+    if box is None:
+        return
+    html = nest_html()
+    if html == nest.drawn:
+        return
+    at = js.document.activeElement
+    place = at.id if at is not None and box.contains(at) else ""
+    typed = [(i.name, i.value) for i in find_all("#nest input")]
+    box.innerHTML = nest.drawn = html
+    for name, value in typed:
+        field = find(f'#nest input[name="{name}"]')
+        if field is not None:
+            field.value = value
+    back = js.document.getElementById(place) if place else None
+    if back is not None:
+        back.focus()
+
+
+def page_thermostats():
+    nest.drawn = None
+    return """
+      <p class="crumb"><a href="#/">Home</a> › Thermostats</p>
+      <h1>Thermostats</h1>
+      <div id="nest"></div>"""
+
+
+def nest_step(t, which, by):
+    """Move a setting by one step on screen. Nothing is sent until Set temperature is pressed."""
+    scale = t["scale"]
+    low, high, step = (50, 90, 1) if scale == "F" else (9, 32, 0.5)
+    both = {w: nest_goal(t, w) for w in ("heat", "cool") if t.get(w) is not None}
+    both[which] = min(high, max(low, both[which] + by * step))
+    if len(both) == 2 and both["heat"] >= both["cool"]:
+        return
+    if all([value == shown(number(t[w]), scale) for w, value in both.items()]):
+        nest.wanted.pop(t["id"], None)
+    else:
+        nest.wanted[t["id"]] = both
+
+
+async def nest_act(act, button):
+    """The buttons on the thermostat page."""
+    key = button.getAttribute("data-id")
+    t = next((x for x in dicts((nest.data or {}).get("thermostats")) if x["id"] == key), None)
+    fields = {i.name: i.value for i in find_all("#nest input")}
+    if act == "nest-step" and t:
+        nest_step(t, button.getAttribute("data-which"), int(button.getAttribute("data-by")))
+    elif act == "nest-undo":
+        nest.wanted.pop(key, None)
+    elif act == "nest-set" and t and key in nest.wanted:
+        goal = {which: to_celsius(value, t["scale"]) for which, value in nest.wanted[key].items()}
+        if await nest_send("set", id=key, **goal) is not None:
+            nest.wanted.pop(key, None)
+    elif act == "nest-on":
+        nest.wanted.pop(key, None)
+        await nest_send("on", id=key, mode=button.getAttribute("data-mode"))
+    elif act == "nest-pair":
+        await nest_send("pair", code=fields.get("code"))
+    elif act == "nest-setup":
+        if await nest_send("setup", **fields) is not None:
+            nest.edit = False
+    elif act == "nest-edit":
+        nest.edit = True
+    elif act == "nest-code":
+        answer = await nest_send("code")
+        nest.code = answer.get("code") if answer else None
+    elif act == "nest-signin":
+        answer = await nest_send("signin")
+        if answer:
+            js.location.assign(answer["url"])
+    elif act == "nest-forget":
+        if js.confirm("Forget the Google sign-in and every phone you added?"):
+            nest.code, nest.edit, nest.wanted = None, False, {}
+            await nest_send("disconnect")
+    draw_nest()
+
+
+# --------------------------------------------------------------------
 # Router: the part of the address after # picks the page
 # --------------------------------------------------------------------
 
@@ -1258,6 +1532,7 @@ query_input = find("#q")
 class timers:
     poll = None
     agent = None
+    nest = None
     search = None
     save = None
 
@@ -1297,6 +1572,8 @@ def route(fresh=True):
         html = page_house()
     elif page == "how":
         html = page_how()
+    elif page == "thermostats":
+        html = page_thermostats()
     elif page == "agent":
         html = page_agent()
     else:
@@ -1313,6 +1590,12 @@ def route(fresh=True):
 
     js.clearInterval(timers.poll)
     js.clearInterval(timers.agent)
+    js.clearInterval(timers.nest)
+    if find("#nest") is not None:
+        draw_nest()
+        if AT_HOME:
+            start(refresh_nest())
+            timers.nest = every(30000, refresh_nest)
     if find("#fixer-part") is not None:
         start(refresh_fixer())
         timers.agent = every(10000, refresh_fixer)
@@ -1353,6 +1636,8 @@ def clicked(event):
     if button is None:
         return
     act = button.getAttribute("data-act")
+    if act.startswith("nest-"):
+        start(nest_act(act, button))
     if act == "recheck":
         start(refresh_network(True))
     if act == "set-monitor":
@@ -1418,7 +1703,8 @@ async def learn():
     agent.status = "ok" if d else "error"
     if d:
         merge_agent(d)
-    route(False)
+    if find("#nest") is None:  # that page shows no notes, and a redraw would wipe what's being typed
+        route(False)
 
 
 def offline_saved(registration):
@@ -1432,6 +1718,17 @@ async def save_for_offline():
         pass
 
 
+def submitted(event):
+    """Enter in a form presses its button. (The page itself never sends forms.)"""
+    event.preventDefault()
+    button = event.target.parentElement.querySelector("button[data-act]")
+    if button is not None:
+        button.click()
+
+
+if AT_HOME:
+    find("#nest-link").hidden = False
+main.addEventListener("submit", submitted)
 query_input.addEventListener("input", typed_search)
 query_input.addEventListener("keydown", search_key)
 main.addEventListener("click", clicked)

@@ -38,8 +38,11 @@ import sys
 import threading
 import time
 import urllib.request
+from http.cookies import CookieError, SimpleCookie
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+
+from nest import Nest, NestError
 
 VERSION = "1.0"
 HERE = Path(__file__).resolve().parent
@@ -536,7 +539,7 @@ class Monitor:
             time.sleep(self.interval)
 
 
-def make_handler(monitor):
+def make_handler(monitor, nest):
     site = SITE_DIR if SITE_DIR.exists() else None
 
     class Handler(SimpleHTTPRequestHandler):
@@ -549,7 +552,10 @@ def make_handler(monitor):
         def end_headers(self):
             # Let the online copy of the site, and no other website, read the status.
             self.send_header("Vary", "Origin")
-            if self.headers and self.headers.get("Origin") == ONLINE_SITE:
+            # No other website may show this page inside its own and trick you into a click.
+            self.send_header("X-Frame-Options", "DENY")
+            # Thermostats are left out: not even the online copy may read or change those.
+            if self.headers and self.headers.get("Origin") == ONLINE_SITE and not self.path.startswith("/api/nest"):
                 self.send_header("Access-Control-Allow-Origin", ONLINE_SITE)
                 self.send_header("Access-Control-Allow-Private-Network", "true")
             super().end_headers()
@@ -564,6 +570,86 @@ def make_handler(monitor):
                 return True
             self.send_error(403, "Open this page by its address")
             return False
+
+        def send_json(self, data, status=200, headers=()):
+            body = json.dumps(data).encode()
+            self.send_response(status)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(body)))
+            for name, value in headers:
+                self.send_header(name, value)
+            self.end_headers()
+            self.wfile.write(body)
+
+        # ---- Nest thermostats (see nest.py) ----
+
+        def same_computer(self):
+            return self.client_address[0] == self.connection.getsockname()[0]
+
+        def nest_allowed(self):
+            try:
+                token = SimpleCookie(self.headers.get("Cookie") or "").get("homefix_nest")
+            except CookieError:
+                token = None
+            return nest.allowed(self.same_computer(), token.value if token else None)
+
+        def nest_callback(self, query):
+            """Google sends the browser here at the end of the sign-in."""
+            if not self.same_computer():
+                self.send_error(403)
+                return
+            try:
+                nest.finish_sign_in(query)
+            except NestError as e:
+                self.send_error(e.status, "Sign-in not finished", str(e))
+                return
+            self.send_response(302)
+            self.send_header("Location", "/#/thermostats")
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+
+        def do_POST(self):
+            """Changes. Browsers always say which website a POST comes from, so only this page's count."""
+            self.close_connection = True
+            if not self.host_ok():
+                return
+            size = self.headers.get("Content-Length") or ""
+            if (self.headers.get("Origin") != "http://" + self.headers["Host"]
+                    or self.headers.get("Content-Type") != "application/json"
+                    or not size.isdecimal() or int(size) > 4000):
+                self.send_error(403)
+                return
+            try:
+                asked = json.loads(self.rfile.read(int(size)))
+                if not isinstance(asked, dict):
+                    raise ValueError
+            except ValueError:
+                self.send_error(400)
+                return
+            action = self.path[len("/api/nest/"):] if self.path.startswith("/api/nest/") else ""
+            try:
+                self.nest_action(action, asked)
+            except NestError as e:
+                self.send_json({"error": str(e)}, e.status)
+
+        def nest_action(self, action, asked):
+            if action == "pair":
+                token = nest.pair(asked.get("code"))
+                self.send_json({}, headers=[("Set-Cookie",
+                               f"homefix_nest={token}; Path=/api/nest; Max-Age=31536000; HttpOnly; SameSite=Strict")])
+                return
+            # Anything about the Google account happens on this computer only.
+            private = {"setup": lambda: nest.set_up(asked.get("project_id"), asked.get("client_id"), asked.get("client_secret")),
+                       "signin": nest.start_sign_in, "code": nest.new_code, "disconnect": nest.disconnect}
+            shared = {"set": lambda: nest.set_temperature(asked.get("id"), asked.get("heat"), asked.get("cool")),
+                      "on": lambda: nest.turn_on(asked.get("id"), asked.get("mode"))}
+            if action in private and self.same_computer():
+                self.send_json(private[action]() or {})
+            elif action in shared and self.nest_allowed():
+                self.send_json(shared[action]() or {})
+            else:
+                self.send_json({"error": "Not allowed from this device."}, 403)
 
         def do_HEAD(self):
             if not self.host_ok():
@@ -583,7 +669,7 @@ def make_handler(monitor):
         def do_GET(self):
             if not self.host_ok():
                 return
-            path = self.path.split("?")[0]
+            path, _, query = self.path.partition("?")
             if path in ("/api/status", "/api/check"):
                 fresh = path == "/api/check" or monitor.status is None
                 status = monitor.recent(REUSE_SECONDS) if fresh else monitor.status
@@ -601,6 +687,12 @@ def make_handler(monitor):
                 self.send_header("Cache-Control", "no-store")
                 self.end_headers()
                 self.wfile.write(body)
+                return
+            if path == "/api/nest":
+                self.send_json(nest.status(self.same_computer()) if self.nest_allowed() else {"state": "locked", "thermostats": []})
+                return
+            if path == "/nest/callback":
+                self.nest_callback(query)
                 return
             if path == "/" and not site:
                 self.send_response(302)
@@ -638,7 +730,7 @@ def main():
     ap.add_argument("--once", action="store_true", help="run one check, print it, and exit")
     ap.add_argument("--json", action="store_true", help="with --once, print raw JSON")
     ap.add_argument("--simulate", choices=["ok", "router-down", "internet-down", "dns", "unstable", "device-offline", "weak-wifi"],
-                    help="show a pretend problem (for demos and testing)")
+                    help="show a pretend problem and pretend thermostats (for demos and testing)")
     args = ap.parse_args()
     if args.phones:
         args.host = "0.0.0.0"
@@ -652,7 +744,8 @@ def main():
         sys.exit(0 if r["level"] == "ok" else 1)
 
     threading.Thread(target=mon.loop, daemon=True).start()
-    server = ThreadingHTTPServer((args.host, args.port), make_handler(mon))
+    nest = Nest(args.port, pretend=bool(args.simulate))
+    server = ThreadingHTTPServer((args.host, args.port), make_handler(mon, nest))
     ip = local_ip() or "localhost"
     print(f"Home Network Doctor is watching your network (every {args.interval}s).")
     if args.host in ("0.0.0.0", "127.0.0.1", "localhost"):

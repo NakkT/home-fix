@@ -255,3 +255,18 @@ section.agent > .report { margin-top: 0; }
 .lesson-help { display: block; margin-top: 4px; font-size: .85rem; font-weight: 600; color: var(--ai); }
 .taught-tip { color: var(--ink); font-size: .96rem; }
 .taught-links { font-size: .9rem; }
+
+/* Thermostats */
+#nest .house + .actions { margin-top: 14px; }
+.stat-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.stat-head h2 { margin: 0; }
+.stat-now { margin: 4px 0 12px; }
+.stat-now strong { font-size: 2.1rem; line-height: 1.2; }
+.dial { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.dial-name { flex: 1; font-weight: 600; }
+.dial-now { min-width: 3.2em; text-align: center; font-size: 1.5rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.step { width: 52px; height: 52px; border: 0; border-radius: 50%; background: var(--rule); color: var(--ink); font: inherit; font-size: 1.6rem; line-height: 1; cursor: pointer; }
+.step:disabled, .btn:disabled { opacity: .55; cursor: default; }
+.house input { font: inherit; font-weight: 400; color: var(--ink); background: var(--bg); border: 1px solid var(--rule); border-radius: 10px; padding: 10px; min-width: 0; }
+.nest-problem { background: var(--warn-bg); color: var(--ink); border-left: 4px solid var(--warn); border-radius: 10px; padding: 10px 14px; margin-top: 16px; }
+.code { font-size: 2.2rem; font-weight: 750; letter-spacing: .15em; }

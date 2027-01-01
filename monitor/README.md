@@ -35,6 +35,31 @@ Copy `netdoctor.example.json` to `netdoctor.json` and put in your devices' addre
 (find them in your router's app under "connected devices"). Types: `mesh`, `printer`,
 `camera`, `smart`, `tv`, `computer`, `phone`, `other`.
 
+## Nest thermostats
+
+Open **Nest** at the top of the monitor's page to see each thermostat and change its
+temperature. Try it first with pretend ones, which can't change anything in your house:
+
+```
+py home_monitor.py --simulate ok --port 8766       # then open http://localhost:8766/#/thermostats
+```
+
+For your real ones, that page walks you through the setup. Google charges a one-time,
+non-refundable US$5 fee, and you need the personal Google account your Nest app uses.
+The Nest Learning Thermostat 1st and 2nd generation can't be used: Google ended support
+in October 2025.
+
+- **Your sign-in stays on this computer**, in `%LOCALAPPDATA%\HomeFix\nest.json` (Windows)
+  or `~/.config/HomeFix/nest.json`. It's outside this folder, so it can't be uploaded with it.
+  Don't share that file.
+- **Phones** need `--phones`, then a code: press **Add a phone** on this computer and type
+  the code on the phone. It works once. Your Wi-Fi page isn't encrypted, so use this only on
+  a network you trust.
+- **Asked to sign in every week?** Google does that while your Google app is set to "Testing".
+- **Away from home** the page isn't reachable. Use the Google Home or Nest app.
+
+`py test_nest.py` checks the code without touching Google or a real thermostat.
+
 ## The AI agent box
 
 The site's "AI agent training about errors and fixes" box shows Fixer, a home-made AI that
@@ -52,7 +77,7 @@ The monitor only reads that file and serves it at `/api/agent`.
 ```
 --once                 run one check, print a report, exit
 --simulate router-down show a pretend problem (also: ok, internet-down, dns,
-                       unstable, device-offline, weak-wifi)
+                       unstable, device-offline, weak-wifi). Thermostats are pretend too
 --phones               let phones and laptops on your Wi-Fi open the page
 --interval 30          seconds between checks
 --port 8765            web page port
