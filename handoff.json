@@ -1,103 +1,79 @@
 {
  "note": "Written by Fixer, a small experimental home-made AI. Its homework answers can be wrong or unsafe. They are for grading only, never advice.",
- "created": "2026-12-30T22:10:44-08:00",
- "lap": 60,
- "topic": "Clogged drains",
+ "created": "2027-01-01T10:56:30-08:00",
+ "lap": 62,
+ "topic": "Phones and tablets",
  "lessons": [
   {
-   "lap": 58,
-   "topic": "Slow computers",
-   "question": "I have downloaded UBUNTU 13.10 32 Bit version and installed it. I would like to have it in the German language but dont't know how to change the language. Prior to that I had the 64 Bit version in German installed, but had to uninstall it because the computer ist too slow. If there is no other way, I can use it in English too, but it would be more comfortable for me to use the German language. Thank for any help! Bringfried",
-   "answer": "Open your control center: gnome-control-center & Find the Language Support tool (under Personal settings). Click on Install/Remove Languages.... Find German and select it. Click Apply Changes After the procedure you will be able to select German as the primary language.",
-   "author": "Danatela",
-   "url": "https://askubuntu.com/a/462194",
-   "site": "askubuntu.com"
+   "lap": 61,
+   "topic": "Mesh and Wi-Fi range",
+   "question": "Logically I can use 2, 3 terminal junction boxes, or a single 6 terminal junction box to extend a ring main (inserting a loop to the new socket(s) I am installing). However are there any practical issues with a 6 terminal junction box – e.g. space for the cables? What would anyone inspecting the wiring expect to see? (Note ring mains are not normal outside of the UK)",
+   "answer": "Chris is on the right track. A single a pane window is R1, the most expensive double pane window money can buy is R2.4. Not much difference, huh? Glass gets cold, excessive moisture in the room is condensing on the glass, that simple. Either stop breathing or get some air moving through the room or lower the humidity in the house or that room with a dehumidifier.",
+   "author": "shirlock homes",
+   "url": "https://diy.stackexchange.com/a/4210",
+   "site": "diy.stackexchange.com"
   },
   {
-   "lap": 59,
-   "topic": "Network cables",
-   "question": "I am planning to use Cat.6 RJ45 pass through connectors in an office network with around 70 LAN cables. I am worrying if the copper wire endings open in air will have any problems when humidity is high. The humidity in my region may be between 60% to 85%. Would anyone please kindly share your experience in the stability and performance on using this kind of plugs? Many thanks!",
-   "answer": "I found the specification from one of the manufacturer of Cat.6 RJ45 pass through connectors. It stated that the relative humidity of operation environment has to be under 60% and no water vapor condensation. The climate in my region is too humid to use this pass through connectors. Thank you very much for Ron and Zac67 expert advice!",
-   "author": "Christina Fung",
-   "url": "https://networkengineering.stackexchange.com/a/74260",
-   "site": "networkengineering.stackexchange.com"
+   "lap": 61,
+   "topic": "Mesh and Wi-Fi range",
+   "question": "I need to boost the cell phone signal into a basement office. We are in a fringe area of the AT&T network, and can usually get two bars outside, but zero bars in the below grade offices. Anyone have opinions on any of these devices (or something similar): - Wireless Extenders YX 500-Pcs Cellular Phone Signal Booster - Wireless Extenders YX510-PCS-CEL Dual-Band Cell Phone Signal Booster BTW: This is for use with iPhones primarily, if it matters.",
+   "answer": "AT&T is currently running trials for their MicroCell network extender that, when introduced, will let you make calls on your iPhone through your broadband connection. No word on when it will be available though.",
+   "author": "Kyle Cronin",
+   "url": "https://serverfault.com/a/42559",
+   "site": "serverfault.com"
   },
   {
-   "lap": 58,
-   "topic": "Slow computers",
-   "question": "I have a hp notebook(2015 model) 1.4 Ghz processor dual core 4gb ram 500 GB hard disk using ubuntu 14.04 and tried running applications like android studio and blender but all don't work well(android studio is slow and at times returns no result in the emulator[google nexus] blender has trouble rendering like objects in motion).what kind of linux os can i use to have the best out of this laptop?",
-   "answer": "Underlying issue here is 1.4 GHz dual core is a pretty slow computer by today's standards. Lubuntu might help a bit, and if the computer has a GPU, loading the appropriate driver will help some, but the baseline is, you've got a computer with 2006 specs, even though it was made in 2015. It's not going to do well with high load programs like Blender.",
-   "author": "Zeiss Ikon",
-   "url": "https://askubuntu.com/a/888848",
-   "site": "askubuntu.com"
-  },
-  {
-   "lap": 58,
-   "topic": "Slow computers",
-   "question": "my laptop's internal harddrive is a bit slow. I looked at the drive properties and there are two options: [X] Enable write caching on the device [ ] Turn off windows write-cache buffer flushing on the device As you can see, the first option is checked already, but the second option isn't. I've heard the second option can really speed things up, but it also sounds very risky. Is it safe to do on a laptop that rarely is off of AC power? (but still has battery as well)",
-   "answer": "Yes it is safe. Windows never uses up all of the battery power. When the battery level reaches a certain minimum (~6-7%), it automatically flushes drive caches and hibernates. It does this before the battery level is too low to hibernate which requires a certain amount of “juice” to spin the hard-drive long enough to copy the RAM to disk.",
-   "author": "Synetech",
-   "url": "https://superuser.com/a/467428",
+   "lap": 61,
+   "topic": "Mesh and Wi-Fi range",
+   "question": "I have dual monitor setup and I was wondering if there's a way to specifiy an overlap between the 2 displays. Ideally, the area where the 2 monitors cross over would be repeated on both monitors (ven diagram-ish). Currently the display settings can only work when they're adjacent. On a side note, is it possible to seperate the monitors so that there's an assumed space between the displays? I'm currently running windows 7.",
+   "answer": "I don't think it's possible to specify an overlap, other than using cloned displays (in which the entire display is cloned) or zoom (your specific video drivers might support this). I'm pretty certain there's no way to configure an assumed space between the displays, because if a dialog or window opened up in the assumed space, you would have no way of noticing it or using it.",
+   "author": "rob",
+   "url": "https://superuser.com/a/92891",
    "site": "superuser.com"
+  },
+  {
+   "lap": 62,
+   "topic": "Phones and tablets",
+   "question": "I have an Android phone (Moto Z) and for some reason the buttons stopped responding. This wasn't an actual issue until one night I let the battery die... the phone accepts the charger AND charges but since the buttons don't work I can't turn it on. When I plug the phone into my computer, and I can see it as a USB device (lsblk). What now? Is there a way to issue a command to the device from my computer (Arch Linux) telling it to turn on?",
+   "answer": "There're apps like VirtualApp, VirtualXposed and Parallel Space that can clone your apps into a \"sandbox\" environment. I've just tested cloning my root management app SuperSU into VirtualXposed and it didn't detect the device has been rooted. I guess that banking apps may also fail to detect root, but it's not guaranteed. All those apps can be used free and VirtualApp was open sourced. VirtualXposed won't be available for you because banking apps detect not only root but also xposed. But anyway keep in mind that sandbox apps are always able to see all app's private data inside it.",
+   "author": "Meow Cat 2012",
+   "url": "https://android.stackexchange.com/a/194428",
+   "site": "android.stackexchange.com"
   }
  ],
  "homework": [
   {
-   "id": "lap60-1",
-   "topic": "Clogged drains",
-   "question": "I have a shower drain that was snaked a few months ago and has started having a very light back up again. After maybe 5 seconds of unenthusiastic plunger work, it clears up just fine. But come back an hour later, run the water again, and it backs up again - even if no one has actually used the shower. Draino and the like haven't resolved anything. We snaked a second shower at the same time, but haven't had a problem with it since then. No other drains seem to back up. We also got an external drain cover to capture more hair, etc after the snaking to try to keep the clogs down so I would hope it's not more hair. So it's making me think maybe something with the waste line for this shower? Are there some ways to test this? If that is the problem, is there anything to be done without getting into the walls?",
-   "fixer_answer": "It sounds like you may have a leak somewhere. If this is the case, make sure your drain lines are clear so that excess water can flow out. The drain line should be connected to the drain and the vent pipe. If it's not clear to see the vent line, you'll need to replace the drain line.",
-   "real_answer": "Not an immediate danger, but quite a few problems According to the spec sheet, this dryer is rated for 240V, 30A. Running it on \"120V outlet\" in the US normally means either 15A or 20A. Thanks to Ohm's law, if you run it on a 20A circuit you are probably safe. If you run it on a 15A circuit, there may be a safety issue. But in any case, there are plenty of other problems. A dryer has three main power consuming sections - controls, drum motor and resistance heating elements. Typically (but can't tell for sure on any particular dryer without checking the schematics or the actual wiring), the controls & drum motor require 120V (Hot-Neutral) and the resistance heating requires 240V (Hot-Hot). If you manage to get the dryer working on 120V, then presumably you have everything working on Hot-Neutral. As numerous others have pointed out, thanks to Ohm's law, if you cut the voltage in 1/2 and keep the resistance the same, the current will also be cut in 1/2 and the power produced by 1/4 (power = current x voltage). The result is nominally 4x the drying time. But due to other related factors, my gut feeling is that the drying time may actually increase by MORE than 4x. But we'll go with 4x. Assume for the moment that the dryer uses, normally, 22A @ 240V for heating. That is now cut to 11A @ 120V and instead of 5,280 watts it is only 1,320 watts. However, the drum motor (controls are ...",
-   "author": "manassehkatz-Moving 2 Codidact",
-   "url": "https://diy.stackexchange.com/a/145734",
-   "site": "diy.stackexchange.com"
+   "id": "lap62-1",
+   "topic": "Phones and tablets",
+   "question": "For a specific website, I clicked on \"Show desktop version\" link. Unfortunately the desktop version is so broken I cannot use it even to click on \"Mobile version\" link. Because the website remembers the setting using cookies, I need to clear that specific cookie to get mobile version of the website back. When I use \"Guest mode\" in Firefox, the website works which confirms my hypothesis that cookie causes my problems. Therefore the question: How to delete one specific cookie in firefox on android? I tried installing some plugins, but all I got was \"Installation failed\" toast message on screen.",
+   "fixer_answer": "You can try to disable the Guest session by going to `about:config` in `[link removed] You can also set a different profile for each site you visit. For example, if you are using an Android device, go to `Settings > Applications > Manage applications > Application Manager`. You should see an entry for `Android Device`, which says: - `Android Device` - `Android System` - `Android Platform` - `Android Framework` This will allow you to choose between the `Android Device` and the `Android Platform`. You can also change the `User Data` profile for your phone by going to `",
+   "real_answer": "Firefox for Android stores Cookies in `/data/data/org.mozilla.firefox/files/mozilla/{YOUR_PROFILE}/cookies.sqlite`. You can't peek into Firefox's data directory without having elevated privileges than what is granted to a normal user, call it superuser access. If you have root access then simply pull that file into PC and open it in an SQLite viewer. Search the Cookies using domain name and purge the ones bothering you. Save the changes and push the file back to its location. When doing that, make sure to delete the files `cookies.sqlite-shm` and `cookies.sqlite-wal` in the data directory of Firefox. They are temporary files created when `cookies.sqlite` is opened. For a non-rooted device, you may consider pulling the data directory using `adb backup`. Extract the backup using ABE. Make the changes, pack the directory into a backup file and restore it in the device. I don't guarantee that restore would work. There are some addons here which you may try and tell us if they work. They should work regardless of superuser access.",
+   "author": "Firelord",
+   "url": "https://android.stackexchange.com/a/120476",
+   "site": "android.stackexchange.com"
   },
   {
-   "id": "lap60-2",
-   "topic": "Clogged drains",
-   "question": "I have what I think is a standard plumbing set up in my kitchen, with the laundry machine and dishwasher drains merging with the sink evacuation drain. There have been instances of water backing up. To prevent flooding of the kitchen I'm looking to fit the drain with a backwater valve. The specifications on the drain are: Tubular F 409 PP 1 1/2 tubular. Does there exist such backwater valves for this specification? UPDATE #1: Water is backing up due to a common drain problem. When that happens, it doesn't get fixed immediately. In the interim, one needs a fix UPDATE #2: I just spoke with a plumber who said it's trivial to install a check valve.",
-   "fixer_answer": "If your drain is not connected to the drain line then you may need to install a \"back-flow\" valve at the bottom of the drain line. This will allow water to flow from the drain and out the faucet. The connection to the back-flow valve is to the trap. The drain will be connected to the trap and the trap is connected to the faucet. If you have a french drain or a pvc drain then you can connect the trap to the drain line. If you don't have a trap then you may need to install a \"back-flow\" valve to redirect the water to the trap.",
-   "real_answer": "I have what I think is a standard plumbing set up It appears that you have the dishwasher drain hose plumbed directly to the disposal instead of to an air gap. ALSO you have a washing machine plumbed to a tail piece with a dishwasher stub, Both are not \"standard\". (In the USA) Washing machines pump water at a significant rate and may be overwhelming your 1 1/2\" sink plumbing, 2\" is code for washing machine drains. Adding a check valve is not the correct solution. The first step it to plumb it properly and then if you still have the issue diagnose the problem.",
-   "author": "Alaska Man",
-   "url": "https://diy.stackexchange.com/a/219586",
-   "site": "diy.stackexchange.com"
+   "id": "lap62-2",
+   "topic": "Phones and tablets",
+   "question": "It takes a few minutes to shut down and restart the phone, it would sometimes be handy to be able to swap batteries without shutting down (i.e. swap in a fully charged battery before going out). Will the phone operate without a battery while connected to a wall charger? Is it safe to swap the battery without shutting down?",
+   "fixer_answer": "You can't swap the battery without the battery being disconnected from the wall. If you have a new battery, you can safely remove the battery from your phone, but it's not recommended. The USB port is only designed for charging and not for powering the device. It is not safe to use the USB port as a temporary solution to power the device. If you're using a new battery, you will need to disconnect the battery from the wall. The only way to go about this is if you have an old phone that has a battery that you want to replace. If you do have an old phone, you might be able to buy a replacement battery that is compatible with your phone.",
+   "real_answer": "I just tried this on two phones, a Samsung Galaxy 551 and a Samsung Galaxy S. It doesn't work. The phones typically just shut off. However, one time the Galaxy S didn't shut off right away but I wasn't able to put the battery back in before it shut off. My Google Nexus S is made so that you can't even take the back cover off without unplugging it. I suspect that this is simply not a supported feature in most phones and that you're not likely to find that it works anywhere. Not to mention the fact that power-loss may damage components or corrupt data. This is one reason why the phone monitors the battery life and shuts down if there isn't enough battery power.",
+   "author": "Mr. Shiny and New 安宇",
+   "url": "https://android.stackexchange.com/a/23979",
+   "site": "android.stackexchange.com"
   },
   {
-   "id": "lap60-3",
-   "topic": "Clogged drains",
-   "question": "I am working through the layout of the framing for my basement and would appreciate some help identifying the rough-ins. I do not plan on putting a shower in the basement, only a powder room as my grandma used to call it. What are some of the better options for cutting and capping the shower drain once identified so that I can finish the floor. I was considering just busting up the concrete around it, cutting and capping it below grade and then pouring fresh concrete on it but that is just my gut instinct on how to solve this particular problem. The pipe on the far left of the image is ~14.5\" from the wall. I am framing with 2x6 and am already contending with a 12\" intrusion into the room against the same wall from a radon mitigation system exhaust so if the far left is for the sink, I will just bring the framing out another couple of inches and have it come through the center of the studs. Note: The temporary wall in the picture is not part of the framing for the basement, it has been torn out, was there during the picture only",
-   "fixer_answer": "You're going to need to use a reciprocating saw to cut the concrete. There's a few ways to do this. - Cut with a circular saw. You'll want a circular saw that has a blade designed for cutting concrete. - Cut a circle of the same diameter as the hole. I'd recommend using a laser cutter (I like the ones on the market) to cut a narrow strip at the right angle. - Use a hand plane and a hacksaw. This is the most expensive way to do it, but it works. - If you don't have a circular saw (which I think you do), you can buy a cutting table saw (you may",
-   "real_answer": "The one on the left appears to be a for a vanity sink. Though sinks usually connect to 1-1/2\" pipe, anything below slab level is usually upsized to 2\" for clog avoidance and easier cleaning. You'd reduce it above floor level. It's positioned to be either in the wall or in the cabinet. The center is the toilet. 4\" stubs are often used so that you can install an inside (hub) flange, reducing the inlet to a standard 3\" toilet connection. You'd cut it off and install a cement-in flange over your flooring. It's positioned to be centered 12\" off your finished wall surface. The right one is for a shower. They're typically left with a box around them so you can fine-tune position for the pan or tub you select by adding a trap assembly. The pail is simply a concrete form/barrier. If you're going to eliminate the shower, just cut the stub below floor level, cap it, and fill in the boxed area with concrete. There's nothing to bust up. Disclaimer: Plumbing is like a box of chocolates. You never know.... The pipe on the left could be a vent for the toilet. I'd run some water in each, with them all opened up, and see what you see (or hear).",
-   "author": "isherwood",
-   "url": "https://diy.stackexchange.com/a/197163",
-   "site": "diy.stackexchange.com"
+   "id": "lap62-3",
+   "topic": "Phones and tablets",
+   "question": "I run Linux (Ubuntu 12.04), and I have a Galaxy Nexus running Android 4.0.4. (Purchased in December 2011.) When I plug the phone in to the PC via USB there is no detection whatsoever. Tailing /var/log/syslog when plugging or unplugging the phone there is ZERO activity in the logs. The phone however will charge. Plugging the phone into a Windows 7 machine, same deal. Phone charges off USB but Windows never prompts to say the device has been detected. Also same on MAC. Using the same micro USB cable, and an HTC One X. Linux, Windows and Mac all detect the HTC phone AND the phone charges. I have been to `Settings -> Storage` and changed the phone from PTP to MTP, still no change. From memory this is the first time I have ever wanted to plug the phone into the PC. So it may have never worked. Is there something I am missing (like a setting or something?) or can I assume that the phone is faulty?",
+   "fixer_answer": "You can try to connect your phone to the computer with a USB cable. If you don't see any sign of the phone working, then you may have a hardware issue. Try booting the phone in safe mode and see if it works. If you do find the phone to work, then you should be able to diagnose the problem by looking for signs of hardware trouble. If you still have problems, then the next step would be to check the phone's battery. Many phones have a built-in battery indicator. If you have one, then you can use the phone as a replacement until the battery goes dead.",
+   "real_answer": "It turned out it was a faulty USB port on the phone. I have since purchased a new phone and everything works as expected on the new one.",
+   "author": "thepearson",
+   "url": "https://android.stackexchange.com/a/46706",
+   "site": "android.stackexchange.com"
   }
  ],
  "leads": [
-  {
-   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
-   "question": "I just set up a Google Chromecast using the Google Home app on my iPhone. Then I tried the Cast feature in the Chrome browser on my Windows 10 laptop PC, which is connected to the same Wi-Fi network as the Chromecast, and got a \"No devices found\" error in the Cast tab. How do I get Chrome on my PC to find my Chromecast?",
-   "answer": "I resolved the error by right-clicking on the casting icon and clicking on the \"Optimize fullscreen videos\" option. Now the Cast tab displays my Chromecast device. Another thing that may cause the \"No devices found\" error is if you are connected to a VPN.",
-   "author": "pacoverflow",
-   "url": "https://superuser.com/a/1512791",
-   "site": "superuser.com"
-  },
-  {
-   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
-   "question": "I just saw the video about Chromecast and I am interested in knowing how can I enable this on my Ubuntu PC. My TV has an HDMI port.",
-   "answer": "This was tested using Ubuntu 18.04+ There are several ways of sharing and streaming using either Chromecast or Chromecasr Ultras: 1. Using Google Chrome with the Videostream App) 2. Using SMPlayer or VLC, both of which have the option to Stream to Chromecast SMPlayer VLC 1. Using Youtube (In Google Chrome): This helps a lot when you are managing multiple rooms, kids, NetFlix accounts and more. Do note that if Chromecast is not detected, 99% of the time is the network configuration. You can find a lot of helpful advice at the Chromecast Help Page or going to the Troubleshooting Guide. You can also share your desktop by using the Cast option in Google Chrome: And after selecting any of the Chromecasts you would see something like this:",
-   "author": "Luis Alvarado",
-   "url": "https://askubuntu.com/a/1081031",
-   "site": "askubuntu.com"
-  },
-  {
-   "for": "Phone or TV can't find the Chromecast or AirPlay speaker",
-   "question": "On the prior version of Chromium the Chromecast extension could find my Google Chromecast v2 devices. Now it can't and it says it can not find any devices when I try to cast. What's going on and how to I fix it?",
-   "answer": "Works at least with Version 55.0 (the version shipped with 16.10). So there are two ways to cast to Chromecast - one of them is with the extension - the other one is with the native functionality. This should work natively with Google Chrome. I do not believe Chromium supports the native cast. Disabling this native feature opens up the ability to use the extension. Or you can use Google Chrome. 1. Open up `chrome://flags/#media-router`, it should say Media Router Mac, Windows, Linux, Chrome OS: Enables Chrome to access external presentation-type displays and use them for presenting web content. #media-router 2. Change it from `Default` to `Disabled` 3. Restart chromium-browser 4. Install Google Cast extension if necessary This should work. There is a Launchpad bug opened here. ...",
-   "author": "Evan Carroll",
-   "url": "https://askubuntu.com/a/825904",
-   "site": "askubuntu.com"
-  },
   {
    "for": "Phone app can't find devices on the home network (local network permission)",
    "question": "In systems like Alexa or Sonos, the mobile app asks for location access and from there it tries to find the device. After that one is prompted to enter the wifi details and attach the device with the local network. What is actually going on behind the scenes? How does the app discover a hardware device without it first being in the network itself? What I was doing till now was advertising a Wifi AP, which needs to be connected from the app, enter the details and reconnect back to my ...",
@@ -145,187 +121,103 @@
    "author": "user1686",
    "url": "https://superuser.com/a/1507943",
    "site": "superuser.com"
+  },
+  {
+   "for": "Keep the internet up during a power outage (battery backup for the modem and router)",
+   "question": "If i power the modem (the gateway to the internet) with a UPS, will it prevent loss of internet connection during a power outage? Or is this not possible (I don't know what else needs to be powered on beyond the modem). The case assumes that the ISP also doesn't lose power/runs on a generator when power outage occurs.",
+   "answer": "Yes. Put your main modem, and main router, and (if possible) your desktop computer all on a decent UPS. In the event of a power failure, turn off the main computer after about 2 minutes of the failure, and a decent UPS should keep your network going for a couple of hours. I do precisely as above here in my home office. Laptops have batteries, I turn the Desktop Off, and I have Internet for a couple of hours. Very workable and having a UPS for this saves a lot of aggravation.",
+   "author": "John",
+   "url": "https://superuser.com/a/1601441",
+   "site": "superuser.com"
+  },
+  {
+   "for": "Keep the internet up during a power outage (battery backup for the modem and router)",
+   "question": "I live in an apartment building in Czech Republic, Europe. I have a cable internet connection with a static IP connected to an Ubuntu server I set up. Recently out building lost power, though the elevators and emergency lights continues functioning on some secondary emergency power supply. I was thinking of buying an UPS unit to keep my cable modem, router, and MiniITX Ubuntu server running during a power outage. I know that when I lived in the US, telephone(edit-removed: /DSL) ...",
+   "answer": "It is impossible for any of us to say. I have seen some places that have batteries in the cabinets, some that are powered from the exchange and some with no backup power what so ever. Without actually seeing it, I doubt you will be able to find out. If it is a small apartment, a solution may be to talk to the person in charge and ask to take a look at the cabinet - or even offer to pay for a UPS for it, but short of this, I doubt anyone else will be able to tell you.",
+   "author": "William Hilsum",
+   "url": "https://superuser.com/a/59022",
+   "site": "superuser.com"
+  },
+  {
+   "for": "Keep the internet up during a power outage (battery backup for the modem and router)",
+   "question": "Just curious, but does DSL service work in a power outage? From what I know, DSL uses regular phone lines to transmit digital rather than analog signals at a higher speed, and regular phone service works fine in an outage as power is sent through the lines from the phone company. If I use a VOIP service, and power the DSL modem and router off a generator (assuming that the phones lines aren't down), is it possible to make calls during an outage?",
+   "answer": "No. The equipment needed to run both DSL and VoIP (the modem and VoIP box) require an outside power source to function. Unlike traditional pots line VoIP and DSL cannot use the existing DC current on a circuit. Some areas offer the capability of plugging in an ordinary handset to these lines to reach emergency services in the event of a power outage. If you had battery backup or a generator, you'd be able to use your DSL and VoIP as the equipment on the other end would likely have an extensive battery backup as well.",
+   "author": "MaQleod",
+   "url": "https://superuser.com/a/722579",
+   "site": "superuser.com"
   }
  ],
  "learned": [
   {
-   "lap": 60,
-   "topic": "Clogged drains",
-   "question": "Our shower drain appears to be clogged and is draining slowly. What product can I use to safely clear the drain without damaging our septic system? According to Drano's site (http://www.drano.com/unclog-drain/), they're septic safe but I'm still a little skeptical... -M",
-   "answer": "I stay away from chemical solutions all together. I have had reasonably good luck with using a drain snare to snag most of the hair in my tub drain. Every few months, I will shoot one down the drain if I see it getting a little slow. This will normally clear things up without any further intervention. When that fails, I usually move towards using a hand crank drain auger. This will allow you to get further down and (usually) past the trap. If that fails, then there is something more serious going on, and pouring a bunch of caustic chemicals down the drain isn't going to help the situation (especially if you need to eventually open up the pipe to inspect further).",
-   "author": "James Van Huis",
-   "url": "https://diy.stackexchange.com/a/3105",
+   "lap": 62,
+   "topic": "Phones and tablets",
+   "question": "I have an Android phone (Moto Z) and for some reason the buttons stopped responding. This wasn't an actual issue until one night I let the battery die... the phone accepts the charger AND charges but since the buttons don't work I can't turn it on. When I plug the phone into my computer, and I can see it as a USB device (lsblk). What now? Is there a way to issue a command to the device from my computer (Arch Linux) telling it to turn on?",
+   "answer": "There're apps like VirtualApp, VirtualXposed and Parallel Space that can clone your apps into a \"sandbox\" environment. I've just tested cloning my root management app SuperSU into VirtualXposed and it didn't detect the device has been rooted. I guess that banking apps may also fail to detect root, but it's not guaranteed. All those apps can be used free and VirtualApp was open sourced. VirtualXposed won't be available for you because banking apps detect not only root but also xposed. But anyway keep in mind that sandbox apps are always able to see all app's private data inside it.",
+   "author": "Meow Cat 2012",
+   "url": "https://android.stackexchange.com/a/194428",
+   "site": "android.stackexchange.com"
+  },
+  {
+   "lap": 62,
+   "topic": "Phones and tablets",
+   "question": "I have a Samsung Galaxy Mini (GT-S5570) and the ROM I'm using is CM10.1, I was messing with the developer options and I saw an option called \"simulate second screen\" and I clicked that and selected 720 then it froze. I rebooted it and stops at the end of the boot animation and get stuck there. Any ideas please?",
+   "answer": "Did you try \"Volume Up + Menu Button + Power Button\"? That should get you to Recovery Mode and you should have an option there to Factory Reset your phone.",
+   "author": "Mihai",
+   "url": "https://android.stackexchange.com/a/46089",
+   "site": "android.stackexchange.com"
+  },
+  {
+   "lap": 62,
+   "topic": "Phones and tablets",
+   "question": "I have a Motorola Xoom 3G with Android 3.0 and use it with a bluetooth headset. I'd like to know what happens when the headphones run out of battery? Does the music just stop in the same way it does when I unplug wired headphones?",
+   "answer": "I go running with my Motorola Droid and a bluetooth set of headphones (Motorola ROKR S9-HD). When the headphones die, my phone will stop playing the music. So it basically acts the same way as removal of normal headphones. Do note, that this does depend on the app's behavior as the developer has to actually code in the listener for headphone removal. I know this because I have had to do it myself when writing a music app (radio reddit). But most music apps I've seen have implemented this behavior in their apps.",
+   "author": "Bryan Denny",
+   "url": "https://android.stackexchange.com/a/14151",
+   "site": "android.stackexchange.com"
+  },
+  {
+   "lap": 62,
+   "topic": "Phones and tablets",
+   "question": "I have been trying to start up and Android x86 (64-bit) on Hyper-V using the latest edition available from http://www.android-x86.org/releases/releasenote-6-0-r2http I have installed it with GRUB and created a bootable Partition during installation. Format drive to ext4. Every time I try to run the VM I am presented with the following image and it doesn't proceed to boot to the android screen. Anyone have an idea how to fix? I would greatly appreciate it.",
+   "answer": "The default screen resolution /color depth is not work. Need to be changed. A guide could be find here: How to Install Android x86 4.4 R2 on Hyper-V – Part 2: Configuration, Screen resolution and Network (Jan 2015)",
+   "author": "Lance M",
+   "url": "https://android.stackexchange.com/a/172662",
+   "site": "android.stackexchange.com"
+  },
+  {
+   "lap": 61,
+   "topic": "Mesh and Wi-Fi range",
+   "question": "Logically I can use 2, 3 terminal junction boxes, or a single 6 terminal junction box to extend a ring main (inserting a loop to the new socket(s) I am installing). However are there any practical issues with a 6 terminal junction box – e.g. space for the cables? What would anyone inspecting the wiring expect to see? (Note ring mains are not normal outside of the UK)",
+   "answer": "Chris is on the right track. A single a pane window is R1, the most expensive double pane window money can buy is R2.4. Not much difference, huh? Glass gets cold, excessive moisture in the room is condensing on the glass, that simple. Either stop breathing or get some air moving through the room or lower the humidity in the house or that room with a dehumidifier.",
+   "author": "shirlock homes",
+   "url": "https://diy.stackexchange.com/a/4210",
    "site": "diy.stackexchange.com"
   },
   {
-   "lap": 60,
-   "topic": "Clogged drains",
-   "question": "If I wash my tools (knives and mud pan) in my laundry tub/sink after use, will the drywall mud clog my drain pipes?",
-   "answer": "I think it would depend on the amount of compound you're putting down the drain, what size drain, how much water is used to flush the tools, and probably a few other factors I haven't thought of. Though typically it's not a problem, as long as you're not pouring a whole tray of mud down the drain. Scoop out any left over mud from your tray/hawk, and throw it away. Then rinse all the tools thoroughly. NOTE: If you're using premixed compound, never put unused mud back in the bucket. Once the mud is out of the bucket, either use it, or toss it.",
-   "author": "Tester101",
-   "url": "https://diy.stackexchange.com/a/75718",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 60,
-   "topic": "Clogged drains",
-   "question": "I have a garage disposal installed in my kitchen double sink. The pipe that comes out of the garbage disposal is horizontal to the main vertical pipe before it goes to the p trap. The t joint is baffled, and I am not a fan of this arrangement since it clogs quite often. (once in 6 months) This causes a big problem for me since the dish waster is connected to the garbage disposal. How could I reconfigure this plumbing without the baffled t?",
-   "answer": "When I am doing a disposal install (non professional but at least 10 for friends and family) I do a double 90 right away and slope drain down a bit from there. After doing the double 90s you don't need that much slope but given you will potentially have food items I would maybe go 1/2\" down overall on your straight into the T. Also BMitch is right. The AAV I think by code is supposed to be on the surface but that is another question.",
-   "author": "DMoore",
-   "url": "https://diy.stackexchange.com/a/31084",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 60,
-   "topic": "Clogged drains",
-   "question": "A little too eager I bought a drain auger in order to clear out a constantly / randomly backing up toilet. After I got it home I thought I should then do research and I realized there is a completely different auger just for toilets. So, can I use a drain auger on a toilet clog?",
-   "answer": "The toilet auger is designed to protect the visible finish at the bottom of your toilet where a drain auger could leave scratch marks. It's also possible for a drain auger to get twisted inside of the large diameter of the toilet drain. Given the issues with the drain auger, I'd recommend going back and getting one designed for the toilet.",
-   "author": "BMitch",
-   "url": "https://diy.stackexchange.com/a/16797",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 59,
-   "topic": "Network cables",
-   "question": "I am planning to use Cat.6 RJ45 pass through connectors in an office network with around 70 LAN cables. I am worrying if the copper wire endings open in air will have any problems when humidity is high. The humidity in my region may be between 60% to 85%. Would anyone please kindly share your experience in the stability and performance on using this kind of plugs? Many thanks!",
-   "answer": "I found the specification from one of the manufacturer of Cat.6 RJ45 pass through connectors. It stated that the relative humidity of operation environment has to be under 60% and no water vapor condensation. The climate in my region is too humid to use this pass through connectors. Thank you very much for Ron and Zac67 expert advice!",
-   "author": "Christina Fung",
-   "url": "https://networkengineering.stackexchange.com/a/74260",
-   "site": "networkengineering.stackexchange.com"
-  },
-  {
-   "lap": 59,
-   "topic": "Network cables",
-   "question": "I am thinking of using CAT6 cable to send video and power to CCTV cameras. I know that CAT6 cable can carry the video signal, but I want to know if I can also pass the power to cameras via one pair of wires of the Ethernet cable.",
-   "answer": "Yes, as long as your device supports PoE (Power over Ethernet). You'll also need a switch that supports PoE or you'll need to add PoE to the line with an adapter.",
-   "author": "Frazell Thomas",
-   "url": "https://superuser.com/a/433210",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 59,
-   "topic": "Network cables",
-   "question": "What's the physical difference between category 5 and 6 patch panel? Do the connectors are different? Why they are more expensive? Can I use cat. 5 rated patch panel with category 6 cabling? I'm talking about unshielded network.",
-   "answer": "The only difference between the two are that one has better shielding than the other and has been tested to higher specifications (up to 10 Gbit / s)",
-   "author": "RayQuang",
-   "url": "https://serverfault.com/a/210842",
+   "lap": 61,
+   "topic": "Mesh and Wi-Fi range",
+   "question": "I need to boost the cell phone signal into a basement office. We are in a fringe area of the AT&T network, and can usually get two bars outside, but zero bars in the below grade offices. Anyone have opinions on any of these devices (or something similar): - Wireless Extenders YX 500-Pcs Cellular Phone Signal Booster - Wireless Extenders YX510-PCS-CEL Dual-Band Cell Phone Signal Booster BTW: This is for use with iPhones primarily, if it matters.",
+   "answer": "AT&T is currently running trials for their MicroCell network extender that, when introduced, will let you make calls on your iPhone through your broadband connection. No word on when it will be available though.",
+   "author": "Kyle Cronin",
+   "url": "https://serverfault.com/a/42559",
    "site": "serverfault.com"
   },
   {
-   "lap": 59,
-   "topic": "Network cables",
-   "question": "I have a wireless router on the first floor of my building and I want to extend it to use the internet on the third floor of the same building, I am thinking to get a log network cable from it till the third floor, but what is the device i will need to run the wireless in the third floor, should i buy a new wireless router and attach to it or what?",
-   "answer": "You need a wireless access point. You don't need a router as that has software to control the network which you don't need in this case, though you can use one if that's what you already have. The access point just connects to the network cable you run up from your router. It may even come with other network ports so you can use it as a wired switch as well. The access point should have the same SSID as your main wireless network, but should operate on a different frequency so it doesn't interfere with your main wireless router.",
-   "author": "ChrisF",
-   "url": "https://superuser.com/a/555263",
+   "lap": 61,
+   "topic": "Mesh and Wi-Fi range",
+   "question": "I have dual monitor setup and I was wondering if there's a way to specifiy an overlap between the 2 displays. Ideally, the area where the 2 monitors cross over would be repeated on both monitors (ven diagram-ish). Currently the display settings can only work when they're adjacent. On a side note, is it possible to seperate the monitors so that there's an assumed space between the displays? I'm currently running windows 7.",
+   "answer": "I don't think it's possible to specify an overlap, other than using cloned displays (in which the entire display is cloned) or zoom (your specific video drivers might support this). I'm pretty certain there's no way to configure an assumed space between the displays, because if a dialog or window opened up in the assumed space, you would have no way of noticing it or using it.",
+   "author": "rob",
+   "url": "https://superuser.com/a/92891",
    "site": "superuser.com"
   },
   {
-   "lap": 58,
-   "topic": "Slow computers",
-   "question": "I have downloaded UBUNTU 13.10 32 Bit version and installed it. I would like to have it in the German language but dont't know how to change the language. Prior to that I had the 64 Bit version in German installed, but had to uninstall it because the computer ist too slow. If there is no other way, I can use it in English too, but it would be more comfortable for me to use the German language. Thank for any help! Bringfried",
-   "answer": "Open your control center: gnome-control-center & Find the Language Support tool (under Personal settings). Click on Install/Remove Languages.... Find German and select it. Click Apply Changes After the procedure you will be able to select German as the primary language.",
-   "author": "Danatela",
-   "url": "https://askubuntu.com/a/462194",
-   "site": "askubuntu.com"
-  },
-  {
-   "lap": 58,
-   "topic": "Slow computers",
-   "question": "I have a hp notebook(2015 model) 1.4 Ghz processor dual core 4gb ram 500 GB hard disk using ubuntu 14.04 and tried running applications like android studio and blender but all don't work well(android studio is slow and at times returns no result in the emulator[google nexus] blender has trouble rendering like objects in motion).what kind of linux os can i use to have the best out of this laptop?",
-   "answer": "Underlying issue here is 1.4 GHz dual core is a pretty slow computer by today's standards. Lubuntu might help a bit, and if the computer has a GPU, loading the appropriate driver will help some, but the baseline is, you've got a computer with 2006 specs, even though it was made in 2015. It's not going to do well with high load programs like Blender.",
-   "author": "Zeiss Ikon",
-   "url": "https://askubuntu.com/a/888848",
-   "site": "askubuntu.com"
-  },
-  {
-   "lap": 58,
-   "topic": "Slow computers",
-   "question": "my laptop's internal harddrive is a bit slow. I looked at the drive properties and there are two options: [X] Enable write caching on the device [ ] Turn off windows write-cache buffer flushing on the device As you can see, the first option is checked already, but the second option isn't. I've heard the second option can really speed things up, but it also sounds very risky. Is it safe to do on a laptop that rarely is off of AC power? (but still has battery as well)",
-   "answer": "Yes it is safe. Windows never uses up all of the battery power. When the battery level reaches a certain minimum (~6-7%), it automatically flushes drive caches and hibernates. It does this before the battery level is too low to hibernate which requires a certain amount of “juice” to spin the hard-drive long enough to copy the RAM to disk.",
-   "author": "Synetech",
-   "url": "https://superuser.com/a/467428",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 58,
-   "topic": "Slow computers",
-   "question": "I have a Lenovo Yoga 2. The specs are the following: - Intel i7 Processor (2.6 GHz) - 225GB SSD, 25GB Hard drive - Windows 10 - 8GB RAM I want to dual boot a good version of Ubuntu. I had the following questions. 1. Given the specs, will dual booting slow down my computer in any way? 2. Any suggestions on the best Ubuntu image to use? 3. How much resources on my computer will this use up?",
-   "answer": "First of all I suggest you to test Ubuntu 14.04 Long Term Support in a USB live stick. If everything is fine go ahead and install it. If you have minor problem testing it, you can ask here for help or google the problem to solve it. I have installed it with plenty of software and games and it uses right now 10 GB of HD space. Making dual boot the only resource it use is the HDD space. When you boot in windows, Ubuntu doesn't use RAM or anything. The little added time the PC takes is when you have to decide on which OS you want to boot.",
-   "author": "Orange Beret",
-   "url": "https://askubuntu.com/a/751743",
-   "site": "askubuntu.com"
-  },
-  {
-   "lap": 57,
-   "topic": "Smart home, cameras and doorbells",
-   "question": "So I've been replacing most of the switches at home to smart switches and ran into one I can't figure out. It's wired like this: Here's a pic of the switch (Circled in drawing) Can I even put a smartswitch here? There is a ground wire, but it's grounded to the box the switch is in. When I disconnect the switch, I have no power to either outlet and obviously the light and ceiling fan. TIA!",
-   "answer": "The 2 blacks at the bottom will be the live from the breaker and the live to the outlets. There will be another place where the wire continues to the other outlet. The red and black are going to the fan/light. The reason for 2 wires being switched is to allow easy upgrade from single switch to a combo switch that controls the light and fan separately. The whites are the neutral. So the smart switch will take line in from the bottom black which will need to be wirenutted and pigtailed if the switch doesn't allow 2 wires per connection. The neutral will be an addition white in the bundle of neutrals. And the switched out will be the red/black combo (again wirenut as needed).",
-   "author": "ratchet freak",
-   "url": "https://diy.stackexchange.com/a/164738",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 57,
-   "topic": "Smart home, cameras and doorbells",
-   "question": "In the \"Come Fly With Me\" quest chain, I just finished clearing the basement of nightkin and sent Harland away. After going back upstairs, I can't open the research labs door to talk to the ghoul Jason again because I don't have the key. Using the intercom only allows me to be told \"stop messing around with the intercom\". (Also, the lock is not pick-able.)",
-   "answer": "According to the comments, the 3-day trick does not work here. You've definitely hit a glitch, one which is now accounted for on the Wiki. Thus, you're probably looking at reloading a saved game from before starting the quest, if you have one available. Sorry.",
-   "author": "John Rudy",
-   "url": "https://gaming.stackexchange.com/a/11656",
-   "site": "gaming.stackexchange.com"
-  },
-  {
-   "lap": 57,
-   "topic": "Smart home, cameras and doorbells",
-   "question": "I have a network where a router connects an IP camera and a Windows 11 host machine. The host machine contains a VMware virtual machine Linux NAS server (shown below). The NAS could only find IP cameras in its local network. How could I connect the camera to the virtual machine NAT network adapter network to let the virtual machine see it as a local device? (The VMWare network has to be set to NAT mode for other applications.)",
-   "answer": "Another possible solution is to set all the devices on the 192.168.x.x ranges with a subnet mask of 255.255.0.0. This should allow all the devices to see each using Layer 2 and their MAC addresses so it shouldn't require special routing or gateway changes.",
-   "author": "spaceman-spiff",
-   "url": "https://superuser.com/a/1688787",
-   "site": "superuser.com"
-  },
-  {
-   "lap": 57,
-   "topic": "Smart home, cameras and doorbells",
-   "question": "I must find some documentation for a Surecom EP-824DX-CS (24-Port 100/10M N-Way 19\" Rach-Mount Smart Switch) in order to find the capabilities of the device, but the most important is the console port pinout (DB-9 male). Also, the device has some sort of administration method (telnet/http) ?",
-   "answer": "I found an FTP repository that has all their manuals: ftp://ftp.ral.ro/Public/Support/surecom/Manual/ More specifically, the EP-824DX-CS manual is split in the two following files: - ftp://ftp.ral.ro/Public/Support/surecom/Manual/824DXCS-1.pdf - ftp://ftp.ral.ro/Public/Support/surecom/Manual/824DXCS-2.pdf",
-   "author": "T0xicCode",
-   "url": "https://serverfault.com/a/585005",
-   "site": "serverfault.com"
-  },
-  {
-   "lap": 56,
-   "topic": "Appliances",
-   "question": "My refrigerator just today started periodically humming for about 10-15 seconds every 20 minutes or so (something low, 1kHz or lower, I'd wager, though I don't have an amazing ear), followed by a quiet pop. It has never done this before. Where should I start looking, and what can I do to diagnose this? The refrigerator is a Kenmore Coldspot (59592990). And no, the icemaker is not on. The noise appears to be coming from the rear of the fridge.",
-   "answer": "Our makes a weird noise when we have too much food in the freezer and it cannot circulate the air, causing the fan to run harder than normal. It also could be that the noise is a fan that needs to be cleaned out. There may be dust in it that has built up over the years. Pulling the fridge out and inspecting it would be the first thing to do.",
-   "author": "mohlsen",
-   "url": "https://diy.stackexchange.com/a/3227",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 56,
-   "topic": "Appliances",
-   "question": "My oven had mice in it and made a nest. So I took all the insulation out of it too look for the mouse. This was because it smelled like a dead animal every time I turned on the oven so I cleaned it out. I do not know if that was the problem in the first place, but due to the smell I was wondering if I can just throw away the insulation without putting it back. The old insulation is completely ruined due to mouse poop and their nest.",
-   "answer": "Um...in a word...ABSOLUTELY NOT!! You should without a doubt get the proper replacement insulation and put it back same as it came from the factory.",
-   "author": "Speedy Petey",
-   "url": "https://diy.stackexchange.com/a/49169",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 56,
-   "topic": "Appliances",
-   "question": "My dishwasher stopped working. I pulled it out and discovered a scorched plug with some carbon damage to the socket. Do you think this is a dishwasher fault? The socket still works... I want to know if it is worth going back to the shop I bought the dishwasher from -- it's only two months out of guarantee. Clearly, it's a worry.",
-   "answer": "Most likely, a poor connection in the plug has caused it to overheat. The 13A fuse gets warm in normal use. But if there is a bad connection, it can get really hot. The faulty plug has then damaged the socket. Both should be replaced. It doesn't indicate a fault in the dishwasher itself.",
-   "author": "Simon B",
-   "url": "https://diy.stackexchange.com/a/242980",
-   "site": "diy.stackexchange.com"
-  },
-  {
-   "lap": 56,
-   "topic": "Appliances",
-   "question": "My washer leaks when I use the hot water. I use cold water for both the wash and rinse cycles. I turned the hot water off at the faucet. This prevents the water from leaking out the water hose in the back. Can I safely use it this way? Or, is there a bigger problem that I haven't noticed yet? The machine is a Kenmore top loader and is approx. 15 years old. Thank you in advance.",
-   "answer": "It's fine to wash without hot water. Just set the setting on the machine for cold wash so it doesn't try an use hot water.",
-   "author": "Nathan",
-   "url": "https://diy.stackexchange.com/a/47925",
+   "lap": 61,
+   "topic": "Mesh and Wi-Fi range",
+   "question": "We need to splice or extend existing AWG 1 main service panel wires and the splice would be left open to rain. What kind of connectors that would create watertight waterproof splice? I have this (but putting tape all over it would not create waterproof splice because water can leak in:",
+   "answer": "I'd use a Burndy UGSKIT250 For this sort of outdoor/exposed-splice application (as you would find when splicing a triplex or quadruplex overhead feeder or service cable to riser wires in a mast), I would use a Burndy UGSKIT250 for the individual wire splices. This kit consists of a bare (uninsulated) mechnical splice suitable for 1AWG-250kcmil wire, either copper or aluminum, and a length of heavy wall heat shrink tubing to be shrunk over the top of the splice for waterproofing. It is UL listed for use outdoors (and even in direct burial applications), and does not require any sort of junction box.",
+   "author": "ThreePhaseEel",
+   "url": "https://diy.stackexchange.com/a/174228",
    "site": "diy.stackexchange.com"
   }
  ]
