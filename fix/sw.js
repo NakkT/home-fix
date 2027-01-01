@@ -1,7 +1,7 @@
 /* Keeps the site usable when the internet is down: the moment you need it most.
    Site files are served from the cache and refreshed in the background.
    Live status from the home monitor (/api/...) is never cached. */
-const CACHE = "homefix-v5";
+const CACHE = "homefix-v6";
 const FILES = ["./", "index.html", "style.css", "boot.js", "app.py", "data.py", "vendor/micropython/micropython.mjs", "vendor/micropython/micropython.wasm",
   "learned.json", "icon.svg", "manifest.webmanifest"];
 
