@@ -107,11 +107,11 @@
       "cat": "net"
     },
     {
-      "topic": "Phone charges over USB but the computer doesn't see it",
+      "topic": "Netflix can't cast from the phone to the TV any more",
       "cat": "net"
     },
     {
-      "topic": "Netflix can't cast from the phone to the TV any more",
+      "topic": "Move photos and files from a phone to a computer without a cable",
       "cat": "net"
     },
     {
@@ -292,6 +292,15 @@
       "result": "added",
       "guide": "cast-airplay-not-found",
       "summary": "Same Wi-Fi name, VPN off and the iPhone's Local Network switch come first; if devices keep vanishing after restarts, suspect the router. Fixer found one of the sources. Its new lessons were too old, too specialized or risky, so none were passed on."
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "Phone charges over USB but the computer doesn't see it",
+      "from": "fixer",
+      "fixer_leads": 0,
+      "result": "added",
+      "guide": "phone-usb-not-seen",
+      "summary": "Many cables only charge, so try a real data cable first, then choose File transfer or tap Trust on the phone. None of Fixer's new lessons were passed on: they were outdated, off topic, or the answer didn't match the question."
     }
   ],
   "checks": [
@@ -580,6 +589,38 @@
           "mark": "wrong",
           "note": "A valve doesn't cure it. Stop the washer when water rises and get the clog cleared. A washer pushes out water fast and normally needs its own 2-inch drain pipe, so ask a plumber to fix the piping first.",
           "url": "https://diy.stackexchange.com/a/219586"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "lap": 62,
+      "handoff": "2027-01-01T10:56:30-08:00",
+      "summary": "Fixer got 1 of 3 partly right and 2 wrong, all about phones. It should study simple checks first, such as another cable, a clean charging port and a site's own cookie button.",
+      "grades": [
+        {
+          "id": "lap62-1",
+          "topic": "Phones and tablets",
+          "question": "Firefox on an Android phone is stuck on a website's broken desktop version, and the owner wants to clear only that site's cookies.",
+          "mark": "wrong",
+          "note": "Today's Firefox can do this without special access. Open the site, tap the shield or lock icon in the address bar, then tap “Clear cookies and site data”. You may need to sign in to that site again. The linked older answer needed far harder steps.",
+          "url": "https://android.stackexchange.com/a/120476"
+        },
+        {
+          "id": "lap62-2",
+          "topic": "Phones and tablets",
+          "question": "Can a phone's battery be swapped while the phone is on and plugged into a charger?",
+          "mark": "partly",
+          "note": "Don't count on it. Most phones just shut off, and losing power suddenly can damage files. Turn the phone off and unplug the charger first, and only swap a battery that's made to be removed by hand.",
+          "url": "https://android.stackexchange.com/a/23979"
+        },
+        {
+          "id": "lap62-3",
+          "topic": "Phones and tablets",
+          "question": "A phone charges from a computer, but Windows, Mac and Linux all act as if nothing is plugged in, while another phone works on the same cable.",
+          "mark": "wrong",
+          "note": "If another phone works on the same cable and computer, suspect this phone's charging port. Check it for lint with the phone off, then have a repair shop test it. In this case the port had failed.",
+          "url": "https://android.stackexchange.com/a/46706"
         }
       ]
     }
@@ -2453,6 +2494,145 @@
         {
           "title": "Chrome on PC can't find Chromecast (Super User, found by Fixer)",
           "url": "https://superuser.com/a/1512791"
+        }
+      ]
+    },
+    {
+      "id": "phone-usb-not-seen",
+      "cat": "net",
+      "icon": "📱",
+      "title": "Phone charges over USB but the computer doesn't see it",
+      "summary": "You plug your phone into a computer to move photos or files. It charges, but the phone never shows up on the computer.",
+      "urgency": "whenever",
+      "difficulty": "Easy",
+      "time": "10–30 min",
+      "aliases": [
+        "phone not showing up on computer",
+        "computer doesn't recognize phone",
+        "pc won't detect phone",
+        "phone only charges",
+        "usb file transfer not working",
+        "iphone not showing up on pc",
+        "iphone not recognized by computer",
+        "android not showing on pc",
+        "trust this computer not showing",
+        "can't copy photos from phone",
+        "charge only cable"
+      ],
+      "safety": [
+        "Turn the phone off before cleaning its charging port. Never use metal, such as a pin or paper clip, which can scratch or break the parts inside.",
+        "If the phone warns about moisture, or the port got wet, unplug it and let it air dry fully before you plug it in again."
+      ],
+      "checks": [
+        "Is the phone unlocked, with its screen on? Look for a question on it, such as “Trust this computer?” or “Allow”.",
+        "Do you have another cable? Many cheap cables can only charge and can't carry files.",
+        "Android phone on a Mac? A Mac needs a separate app to see it, so nothing showing up may be normal. Windows doesn't need one."
+      ],
+      "steps": [
+        [
+          "Try a cable that carries data",
+          "Use the cable that came with the phone, or one sold for data as well as charging. Plug it straight into the computer. This is the easiest fix, so do it first."
+        ],
+        [
+          "Android: switch to File transfer",
+          "Most Android phones only charge until you say otherwise. Unlock the phone, swipe down from the top, tap the USB or charging message, and choose File transfer."
+        ],
+        [
+          "iPhone or iPad: tap Trust",
+          "Unlock it, plug it in and tap Trust. On a Mac, also click Allow if it asks, then look in the Finder sidebar. On Windows, open the Apple Devices app and look there."
+        ],
+        [
+          "iPhone never asks? Reset that question",
+          "Go to Settings, General, Transfer or Reset, Reset, then Reset Location & Privacy. Plug it in again and tap Trust. Your apps will ask again before using things like your location."
+        ],
+        [
+          "Restart both",
+          "Unplug the phone. Restart the phone and the computer, then plug in again and check the phone's screen for a question."
+        ],
+        [
+          "Find out which part is at fault",
+          "Plug something else, such as a USB stick, into the same computer port. Then try the phone on another computer. If the USB stick fails too, use another port. If the phone fails everywhere with a good cable, the problem is the phone."
+        ],
+        [
+          "Clean the phone's charging port",
+          "Turn the phone off and look inside with a bright light. Use short bursts of canned air, held upright. Then gently lift out lint with a wooden toothpick. Go slowly so it doesn't snap."
+        ],
+        [
+          "Install updates",
+          "Update the phone, then the computer. For an iPhone on Windows, update the Apple Devices app or iTunes too."
+        ],
+        [
+          "Windows: make it set up the phone again",
+          "With the phone plugged in, right-click the Start button and open Device Manager. Find the phone, right-click it and choose Uninstall device. Unplug the phone, restart the computer and plug it in again."
+        ]
+      ],
+      "tips": [
+        "One person had already tried a factory reset, other cables and a second computer. One more cable, a proper data one, fixed it. Try more than one cable before anything drastic.",
+        "Pocket lint in the port can cause this. One person cleared an old phone's port with a toothpick and the computer saw it again. Another person's computer also saw the phone after a cleaning, but the folders looked empty.",
+        "Phone shows up but the folders are empty? It may still be waiting for you to tap Allow or choose File transfer on its screen.",
+        "With iPhones on Windows, many people said that removing the iPhone in Device Manager and plugging it in again fixed it. Others had luck removing Apple's software and installing it again.",
+        "Some help pages suggest a factory reset. It erases the phone and can't mend a bad cable or port, so try another cable and another computer first."
+      ],
+      "pro": [
+        "The phone isn't seen by any computer, even with a good data cable and a clean port. The port may be worn out. One owner with this problem had the port replaced and it worked again.",
+        "The port is loose, bent, or has green crust in it.",
+        "Before paying, ask the price. On an older phone the repair can cost more than the phone. While it still charges, back up your photos over Wi-Fi."
+      ],
+      "subs": [
+        "techsupport",
+        "AndroidQuestions",
+        "iphone"
+      ],
+      "q": "phone charges but computer doesn't recognize it usb fix",
+      "added": "2027-01-02",
+      "sources": [
+        {
+          "title": "Transfer files between your computer and Pixel phone (Google)",
+          "url": "https://support.google.com/pixelphone/answer/2840804?hl=en"
+        },
+        {
+          "title": "If your computer doesn't recognize your iPhone or iPad (Apple)",
+          "url": "https://support.apple.com/en-la/108643"
+        },
+        {
+          "title": "About the “Trust This Computer” alert (Apple)",
+          "url": "https://support.apple.com/en-nz/109054"
+        },
+        {
+          "title": "Can't transfer files or connect USB to computer (Motorola)",
+          "url": "https://help.motorola.com/hc/3700/16/na/en-us/CGFP1708270747.html"
+        },
+        {
+          "title": "My phone won't connect to a computer (Nothing)",
+          "url": "https://support.nothing.tech/hc/en-us/articles/22754461740177-My-phone-won-t-connect-to-a-computer-What-can-I-do"
+        },
+        {
+          "title": "How to clean out your phone's charging port (Asurion)",
+          "url": "https://www.asurion.com/connect/tech-tips/how-to-clean-out-your-android-or-iphone-charging-port/"
+        },
+        {
+          "title": "How to transfer files from your Android phone to a Mac (Android Central)",
+          "url": "https://androidcentral.com/how-transfer-files-your-android-phone-mac"
+        },
+        {
+          "title": "My phone only charges and is not detected by PC (Android Central forum)",
+          "url": "https://forums.androidcentral.com/threads/my-phone-only-charges-ans-is-not-detected-by-pc.826007"
+        },
+        {
+          "title": "Why is my phone not connecting to my computer? (Android Central forum)",
+          "url": "https://forums.androidcentral.com/threads/why-is-my-phone-not-connecting-to-my-computer.971007/latest"
+        },
+        {
+          "title": "Galaxy Note 10 won't connect to computer (Samsung community)",
+          "url": "https://eu.community.samsung.com/t5/galaxy-note-series/galaxy-note-10-won-t-connect-to-computer/td-p/11303218"
+        },
+        {
+          "title": "iPhone isn't recognized by computer (iFixit answers)",
+          "url": "https://www.ifixit.com/Answers/View/237220/iPhone%20isn%27t%20recognized%20by%20computer%20as%20a%20device"
+        },
+        {
+          "title": "Connecting a Samsung Galaxy by USB (PPRuNe forum)",
+          "url": "https://www.pprune.org/computer-internet-issues-troubleshooting/printthread-650586-connecting-samsung-galaxy-usb.html"
         }
       ]
     }
